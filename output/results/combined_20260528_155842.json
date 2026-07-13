@@ -1,0 +1,152 @@
+{
+    "death_summaries": [],
+    "prescriptions": [
+        {
+            "prescription_number": "1967",
+            "date": "11/2/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "-10ml",
+            "route": "(1 AMPOLE)"
+        }
+    ],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "page_no": "2"
+        }
+    ],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mis. Lakshmi Somasani",
+                "diagnosis": "PSE2526035726",
+                "surgery": "Dr. Praveen Kumar Kulkarni"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "29/12 8:00pm",
+                    "drug_name": "INJ. MAGNESIUM ASPARTATE",
+                    "dose": "1gm",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "NEB BUDICORT",
+                    "dose": "BD",
+                    "route": "NEB",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. HYDROCORT",
+                    "dose": "200mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. 25% DEXTROSE + INSULIN 1000U/L",
+                    "dose": "1000U/L",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. CALCIUM GLUCONATE",
+                    "dose": "10ml",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. INDOPHOR",
+                    "dose": "1gm",
+                    "route": "W",
+                    "doctor_signature": "Dr. Adrian",
+                    "administered_by": "Kishne"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "SYP. ADABICARD",
+                    "dose": "30ml/hr",
+                    "route": "PO",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. ALBUMIN",
+                    "dose": "100ml",
+                    "route": "IM",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. NORAP",
+                    "dose": "10ml/hr",
+                    "route": "IM",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [
+        {
+            "date_time": "29122025 15:31:16",
+            "hospital": "KIMS HOSPITAL SEC-BAD",
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "ip_no": "IP2526005725",
+                "umr_no": "05 VENKATESA",
+                "doctor_name": "DR. P.M. KULAKARNI"
+            },
+            "measurements": {
+                "rate": "81 bpm",
+                "pr": "130 ms",
+                "qrsd": "84 ms",
+                "qt": "380 / 441 ms",
+                "qtc": "726 / 440 ms"
+            },
+            "axis": {
+                "p": "53 / 42",
+                "qrs": "34 degrees"
+            },
+            "lead_placement": "12 Lead; Standard Placement",
+            "diagnosis": "Sinus rhythm with marked sinus arrhythmia",
+            "interpretation_notes": [
+                "Otherwise normal ECG"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25 mm/sec",
+                "limb_mm_per_mv": "10 mm/mV",
+                "chest_mm_per_mv": "10.0 mm/mV",
+                "filter_hz": "0.04-20 Hz"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

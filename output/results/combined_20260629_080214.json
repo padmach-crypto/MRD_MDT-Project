@@ -1,0 +1,2870 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025 A 2 years old baby girl was admitted on 26th November 2025 with abdominal distension and not passing stools. USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine; X-ray erect abdomen was done s/o pneumoperitoneum. Paediatric surgeon opinion was taken and baby was taken for exploratory laparotomy with resection of gangrenous bowel and ileostomy was done. In view of clinical deterioration repeat blood culture, serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support. Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline) and bag and tube ventilation followed by maximal ventilatory and inotropic support. Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 07:24 AM on 4th December 2025.",
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "death_summary": {
+                "death_declared_on": "04th December 2025",
+                "death_declared_time": "07:24 AM"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date_time": "26-11-2025 20:00",
+                    "raw_note": "CASE HAND OVER TAKEN FROM RN SHIMA CASE VENTRICULAR SEPTAL DEFECT-PULMONARY ARTERY BANDING SURGERY VENTRICULAR SEPTAL DEFECT CLOSURE-PULMONARY ARTERY REBANDING ASSESS THE GENERAL CONDITION OF THE BABY BABY WAS SEMICOUNICOUS BABY WAS VENTILATOR SUPPORT VCV MODE FiO2 50 TV 65 RATE 28 I:E 1:2 PEEP 5 PMAX 45 ACCESS CENTRAL LINE ARTERIAL LINE PERIPHERAL LINE ET TUBE 5 UNCUFFED KEPT IN ORALLY INOTROPE SUPPORT INJ ADRENALINE 2 MLHR ON FLOW INJ DOBUTAMINE 1 MLHR ON FLOW INJ CALCIUM 1.2 MLHR ON FLOW INJ FENTANYL 1 MLHR ON FLOW INJ NORADRENALINE 1 MLHR ON FLOW INJ HEPARIN 0.6 MLHR ON FLOW IVF 14.5 MLHR ON FLOW MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART PERIPHERAL LINE FLUSHED RT FEEDS 10ML GIVEN 2 NO HOURLY"
+                },
+                {
+                    "date_time": "26-11-2025 22:00",
+                    "raw_note": "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER TAB ASPIRILACTONE 6.25 MG IV GIVEN INJ MEROPENUM 200 MG IV GIVEN INJ LEVIPIL IV GIVEN ABG SENT TO AN LAB REPORT COLLECTED"
+                },
+                {
+                    "date_time": "27-11-2025 00:00",
+                    "raw_note": "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER INJ PARACETOMAL IV GIVEN INJ COLISTIAN IV GIVEN GRBS CHECKED RT POSITION CHECKED RT FEEDS 10 ML GIVEN"
+                },
+                {
+                    "date_time": "27-11-2025 02:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nET-OS SUCTION DONE\nRT POSITION CHECKED\nRT FEEDS 10 ML GIVEN\nPOSITION CHANGED RIGHT LATERAL POSITION"
+                },
+                {
+                    "date_time": "27-11-2025 04:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nPOSITION CHANGED LEFT LATERAL POSITION\nBACK MASSAGE WAS GIVEN\nRT POSITION CHECKED\nRT FEEDS 10 ML GIVEN\nCBC SENT ON LAB\nUREA CREATINE SENT ON LAB"
+                },
+                {
+                    "date_time": "27-11-2025 20:01",
+                    "raw_note": "CASE HAND OVER TAKEN FROM RN VIJAYA CASE VENTRICULAR SEPTAL DEFECT-PULMONARY ARTERY BANDING SURGERY VENTRICULAR SEPTAL DEFECT PULMONARY ARTERY REBANDING ASSESS THE GENERAL CONDITION OF THE BABY BABY WAS SEMICOUNICOUS BABY WAS VENTILATOR SUPPORT VCV MODE FIO2 50 TV 58 RATE 26 I:E 1:2 PEEP-6 PMAX 45 ACCESS CENTRAL LINE ARTERIAL LINE PERIPHERAL LINE FOLEYS CATHER ET TUBE 5 UNCUFFED INOTROPESSUPPORT INJ ADRENALINE 2 MLHR ON FLOW INJ CALCIUM 1 MLHR ON FLOW INJ DOBUTAMINE 1 MLHR ON FLOW INJ NORADRENALINE 1 MLHR ON FLOW INJ HEPARIN 0.6 MLHR ON FLOW INJ FENTANYL 1 MLHR ON FLOW INJ FRUSEMIDE 0.8 MLHR ON FLOW IVF 7.6 MLHR ON FLOW MONITERED THE VITALS AND RECORDED POST OP AERTIVE CARDIAC THEROIC CHART PERIPHERAL LINE FLUSHED CHILD HAVING FULLBODY STIFFNESS"
+                },
+                {
+                    "date_time": "27-11-2025 22:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OP AERTIVE CARDIAC THEROIC CHART ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER RT POSITION CHECKED RT FEEDS 12 ML GIVEN TAB SPIROCLACTONE 6.25 MG IN RT GIVEN INJ MEROPENUM 200 MG IV GIVEN INJ LEVIPIL 100 MG IV GIVEN TIGECYCLINE 8 MG IV GIVEN POSITION CHANGED RIGHT LATERAL POSITION MGS04 DRESSING DONE LEGS AND HAND"
+                },
+                {
+                    "date_time": "28-11-2025 00:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nCHILD HAVING FULL BODY STIFFNESS\nSWELLING OVER LIMBS\nLIMB EXERCISE DOING\nMAGNESIUM SALT + GLYCERINE DRESSING APPLIED AS ADVISED BY DOCTOR\nBLUISH DISCOLORATION OVER LIMBS\nMOTION NOT PASSES\nSUCTION DONE\nRT POSITION CHECKED\nFEEDS GIVEN\nADMINISTERED THE MEDICATION AS PER THE DRUG CHART\nNJ PARACETAMOL 75MG IV"
+                },
+                {
+                    "date_time": "28-11-2025 00:01",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER\nNJ COLISTIAN IV GIVEN\nNJ PARACETOMAL IV GIVEN\nGRBS CHECKED\nPOSITION CHANGED\nRT POSITION CHECKED\nRT FEEDS 12 ML GIVEN\nOIL MASSAGE DONE\nLIMB EXERCISES DONE"
+                },
+                {
+                    "date_time": "28-11-2025 02:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nET OS SUCTION DONE\nRT POSITION CHECKED\nRT FEEDS 12 ML GIVEN\nLIMB EXERCISES DONE\nMGS04 APPLIED THE HAND AND LEG"
+                },
+                {
+                    "date_time": "28-11-2025 04:00",
+                    "raw_note": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART\nCBC SENT ON LAB\nAGB SENT ON LAB\nPOSITION CHANGED\nLIMB EXERCISES DONE"
+                },
+                {
+                    "raw_note": "Daito\nPrgrmyan020\nPM\nCASEHANDOVERTAKENFROMENRNAARTH\nGXSEVENUGULARSEPTALDEFECTCULMONARYARTERY BANDING\nSURGERYVENTCULAR SEPTALDEFECT CLOSURE PULMONARYARTERY RULMONARY REBANDING,\nA$SESSTHEGENERALGONDITIONOFTHEABY\nEABYWASSEMICOUNICOUS!\nBASYWASVENTILATOR SUPPORT\nVOWMODE\n0258\nRATEZ\nPEEPS\nAX\nLOCESS\nCENTRALLIND\nARTERIALLNE\nEQLEYSCATHER\nEFTUBESUNICUFRED\nNOTROPES SUPPORT\nNADRENALINEMLHRONFLOW\nNCAEUMMLHRONFLOW\nDOUTAMINEMLHRON.FLOW\nNJNORADRENALINEAMLHRONFLOW\nHEPARINLRRONLOW\nAAHRONFLOW\nERUSEDEMLHRONFLOW\nAMNMRONLOW\nEMLRONFLOW\nMONTEREDTHETALSANO RECOREOPOSTOPAERTIVECRADIACTHEROIC CHART\nCHILDFUL.BODYSTIFENESS\nSWELLING OVERLINBS\nBLUISHDISCOLOURATIONOVERLIMES\nr2200\nMONTEREDTHE:VITALSANO RECOREOPOSTOPAERTIVECARQIACTHEROICCHART\nPOSITIONCHANGED\nREPOSITIONCHECKED\nBTEEDSMGVEN\nABASPROLACTONEINRTGIVEN\nMAGENESIUMSALU GLYCERINEORESSING PONE\nLEXERCISEDONE\nADMISTRATIONTHEMEOICATIONASPERDUCTORORDER\nNUTEGYCLNEGVGEN\nEROPENUVGIVEN"
+                },
+                {
+                    "raw_note": "Dato\nProscmnynj29-120250000\n::\nMONITEREOTHEVITALSANDRECOREO POST OPAERTIVECARD!ACTHEROIC CHART\nRTROSTION.CHAECKED,\nREEDSMGIVEN\nLMBEXERCISEDONE\nADNISTRATIONTHEMEDICATIONASPER DOCTOR ORDER\nTABMETOLACAZONERTGIVEN\nINACOLISTIANIV.GIVEN\nNOPARACTOMALVGIVEN\nGRASLOWNFORM DRTEJASIR\nKOOEXROSESZOML BOWELSGIVEN.\nPogNmeann29120250200\n2AM\nMONITEREOTREVITALSANDRECOREOFOSTOPARTIVECRADIACTHEROICCHART\nEFOSSUCTIONDONE\nARG.SENTONALE\nREPORT.COULCTED\nGROSCHECKEO\nyan2026 0400\nAAM\nMONITERED THEVITACSANORECOREDPOSTOPAERTIVE CAROIACTHEROICCHART\nPOSITIONCHANGEO\nRTPOSITIONCHECKED\nRFEEDSMLGIVEN\nCBCSENTONLAS\nEXECISES.DONE\nMAGNGSIOMSALT-GLYCERINEDRESSING\nFULL.BODYSTIFFNESS\nGRBSCKECKEO"
+                },
+                {
+                    "raw_note": "12\nDate\nyn026\nHANDOVERNOTES\nCASEHAND.OVERTAKENFROMENRNVANAUA\nCASEYENTICULAR SEATALOEFECTFULMONARXARTERY BANDING\nSURGERYVENTICULAR SEPTAL DEFECTCLOSURE PULWONARYARTERXPUEMONARY REOANDING DONE\nASSESSEOTHECENERAL CONDIUIONOKTHEBASY\nTODAYOTHPOD\nBABYWAS SEMICOUNICOUS\nPABYWASVENTICATORSUPPORT\nF0259\nRATE2\nAX\nCCESSEO\nCENTRANERTUGULAR\nARTERIAL NELTFEMORAL\nFOLEYSCATHER\nETTUBESUNICUFFEOORALL INSITU\nEEDYMORKERT ORALLY\nNOTROPES.SUPPORT\nADRENALINEMLHR ONFLOW\nCALCUKMLRONELOW\nNDOUTAMNEMHRONFLOW\nNNORADRENALINEO.SMLHRONFLOW\nNUHEPARINOMLHROVELOW\nNFENTANYAML-HRONFLOW\nRSEMDEAHRONFLOW\nNOUNSMRONFLOW\nOMLRONFOW\nMONITEREDTHEVITALSANDRECOREDPOSTOPAERTIVECRADIACTHEROICCHART\nSWELUNGOVERIS\nBEUISKDISCOLOURATIONOVER LIMBSANDHAND\nTABALOACTONEGIVENJNRT625MG\ngrmn202\nOAM\nMONTOREDTHEVITALSRECORDEDONPOSTORERATIVE CAROIOTHORACICCHAR)\nGRESCHECKED\n1 :\nALUESLOW\nNCREASEDDEXTROSE2MUHR\nROSTONGHECKED\nMILKGIVENTHROUGHRTMLWITH PROTENPOWDER\n.-..\nN.COLISTING2SIO\n......\nNTIGECYCLINE GVENOMG\nABSENTTOA\nRERORTSCOLLECTEDNAGARAZANSRADVISEO ONE MORERCL CORRECTION GIVENTSMIOVERONE HOUR"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [
+        {
+            "summary_period": "16/11/2025 7:00AM to 17/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "07:55",
+                    "notes": [
+                        "HAND OVER TAKEN NOTES",
+                        "CASE OF PABONDING",
+                        "BED SIDE ROUND DONE",
+                        "VITLAS STBLE",
+                        "NO FEVER SPOKEN",
+                        "MEDICARION GIVEN",
+                        "NO FRESH COMPLAINTS"
+                    ]
+                },
+                {
+                    "documented_by": "Britha",
+                    "documented_on": "16-11-2025",
+                    "time": "08:04",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MARY"
+                    ]
+                },
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "13:44",
+                    "notes": [
+                        "BED SIDE ROUND DONE",
+                        "VITALS STABLE",
+                        "NO FEVER SPIKEN",
+                        "MEDICATION GIVEN",
+                        "DOCTOR ROUND DONE",
+                        "NO FRESH COMPLAINTS"
+                    ]
+                },
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "18:16",
+                    "notes": [
+                        "BED SIDE ROUND DONE",
+                        "VITALS STABLE",
+                        "NO FEVER SPIKEN",
+                        "MEDICATION GIVEN",
+                        "NEB GIVEN",
+                        "NO FRESH COMPLAINTS",
+                        "HAND OVER GIVEN BY RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "16-11-2025",
+                    "time": "20:48",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN MARY",
+                        "VISITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS, COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "15/11/2025 7:00AM to 16/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "15-11-2025",
+                    "time": "19:47",
+                    "notes": [
+                        "CASE RECEIVED FROM ML TO 12THC",
+                        "VISITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "INITIAL ASSESSMENT DONE",
+                        "ROOM ORIENTATION DONE",
+                        "MOUTH WASH AND BODY WASH EXPLAINED",
+                        "CASE HAND OVER GIVEN TO RN BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "15-11-2025",
+                    "time": "20:35",
+                    "notes": [
+                        "CASE HAND OVER GIVEN RN MANISRE",
+                        "CASE OF PA BONDING",
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "17/11/2025 7:00AM to 18/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "07:22",
+                    "notes": [
+                        "NEBULIZATION GIVEN AS PER CHART",
+                        "NO FEVER SPIKE",
+                        "CASE HAND OVER GIVEN TO RN BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "10:28",
+                    "notes": [
+                        "and over given m manisree",
+                        "case of pa bonding",
+                        "vitals stable",
+                        "medication given",
+                        "soft diet"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "17:58",
+                    "notes": [
+                        "VITALS STABLE",
+                        "MEDICATION GIVEN",
+                        "NO FREASH COMPAINTES"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "20:01",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "20:54",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN BRINTHA",
+                        "VIITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "01:05",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CHILD IS SLEEPING WELL",
+                        "NO FEVER SPIKES"
+                    ]
+                }
+            ]
+        },
+        {
+            "progress_notes": [
+                {
+                    "notes": [
+                        "WAITNG FOR SURGERY",
+                        "NO FEVEASPIKES",
+                        "CHILDISSLEEPINGWELC."
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "19/11/2025 07:00AM to 20/11/2025 07:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "19-11-2025",
+                    "time": "07:05",
+                    "notes": [
+                        "NBM FROM 2AM",
+                        "BLOOD RESERVED 3PCV.2FFP, 2RDP CONFIRMED BY BALAKRISHNA",
+                        "ARGYASREE APPROVAL GIVEN BY HEMANTH",
+                        "CASE SHIFTED TO OT"
+                    ]
+                },
+                {
+                    "documented_by": "Samitha",
+                    "documented_on": "19-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HANDOVER GIVEN BY RN AARTHI",
+                        "CASE OF VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY BANDING",
+                        "SURGERY DONE ON 19/11/25",
+                        "ASSESSED GENERAL CONDITION OF THE CHILD",
+                        "CHILD IS ON VENTILATOR",
+                        "CHILD IS UNCONSCIOUS",
+                        "PCV VG MODE",
+                        "FIO2 - 70%",
+                        "TV - 60",
+                        "RATE - 30",
+                        "I:E - 1:2",
+                        "PEEP - 5",
+                        "P.MAX - 60",
+                        "ACCESS",
+                        "CENTRAL LINE - RIGHT JUGULAR",
+                        "ARTERIAL LINE - RIGHT FEMORAL",
+                        "PERIPHERAL LINE - LEFT HAND",
+                        "FOLEY'S CATHETER",
+                        "ICD - RP+M",
+                        "ET TUBE 5.0 MM UNCUFFED KEPT ORALLY @CMS",
+                        "FEEDY 8FG KEPT NASALLY",
+                        "SUPPORT",
+                        "INJ. ADRENALINE 0.8ML/HR",
+                        "INJ. CALCIUM - 2ML/HR",
+                        "INJ. MILRINONE - 0.7ML/HR",
+                        "IVF - 9.8ML/HR",
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "PERIPHERAL LINE FLUSHED",
+                        "LINE IS PATENT",
+                        "CONTINUE VENTILATION"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "20/11/2025 7:00AM to 21/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "20-11-2025",
+                    "time": "07:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "PRESSURES ARE MAINTAINING",
+                        "TEMPERATURE 38.6C",
+                        "BOWEL WASH GIVEN -60ML",
+                        "ADMINISTERED MEDICATION AS PER DRUG CHART",
+                        "INJ. CEFUROXIME 190MG GIVEN IV",
+                        "INJ. PANTOPRAZOLE 8MG GIVEN IV",
+                        "INJ. PARACETAMOL 95MG GIVEN IV",
+                        "GRBS CHECKED - 120MG/DL",
+                        "DRAINS CLEANED",
+                        "CASE HANDOVER GIVEN TO RN VANAJA"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 20-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Aarthi",
+                    "documented_on": "19-11-2025",
+                    "time": "19:47",
+                    "notes": [
+                        "Progress Notes Documented By Aarthi on 19-11-2025 19:47",
+                        "@6.40pm",
+                        "case receiving from pctot to pcticu",
+                        "surgery done",
+                        "redo vsd closure +pa debonding",
+                        "connected cardiac monitored",
+                        "ventilator mode",
+                        "vcv",
+                        "fo2 70",
+                        "tv 60",
+                        "rate 30",
+                        "i.e 1.2",
+                        "peep 5",
+                        "pama 60",
+                        "access",
+                        "central line",
+                        "arterial line",
+                        "peripheral line",
+                        "icc drains",
+                        "foyles catheter",
+                        "I",
+                        "support",
+                        "adranaline 0.8ml hr",
+                        "milrinone 0.7ml hr",
+                        "calcium 2ml hr",
+                        "iv fluid",
+                        "monitored vitals are recorded in post operative cardithoracic chart",
+                        "suction done",
+                        "dr nagarajan sir told to continue ventilation",
+                        "@7pm",
+                        "checked grbs",
+                        "monitored vitals are recorded in post operative cardithoracic chart",
+                        "abg send to lab",
+                        "arranged lines",
+                        "case handover given by aarthi to m samitha"
+                    ]
+                },
+                {
+                    "documented_by": "Samitha",
+                    "documented_on": "19-11-2025",
+                    "time": "22:00",
+                    "notes": [
+                        "Progress Notes Documented By Samitha on 19-11-2025 22:00",
+                        "@10PM",
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "INJ. CEFUROXIME 190MG GIVEN IV",
+                        "PRESSURES ARE MAINTAINING",
+                        "SATURATION IS MAINTAINING"
+                    ]
+                },
+                {
+                    "documented_by": "Samitha",
+                    "documented_on": "20-11-2025",
+                    "time": "00:00",
+                    "notes": [
+                        "Progress Notes Documented By Samitha on 20-11-2025 00:00",
+                        "@12AM",
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "ET+OS DONE",
+                        "GRBS CHECKED - 64MG/DL",
+                        "10% DEXTROSE 12ML GIVEN IV"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 20-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN RN SAMHITHA",
+                        "CASE VENTRICULAR SEPTAL DEFECT = PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT = PULMONARY ARTERY RE BANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS SEMICOUNICOUS",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "VCV MODE",
+                        "FIO2 60",
+                        "TV 60",
+                        "RATE 30",
+                        "I:E 1:2",
+                        "PEEP 5",
+                        "PMAX 30",
+                        "DOS 19/11/25",
+                        "POD 1 ST",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE",
+                        "PERIPHERAL LINE",
+                        "LAM LINE",
+                        "FOLEY'S CATHER",
+                        "ICD DRAINS RP=M",
+                        "ET TUBE 5 UNCUFFED",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRONINE 0.7 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.4 ML/HR ON FLOW",
+                        "IVF 20 ML/HR ON FLOW",
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "PLAN FOR EXTRUBATION"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "DRAINS MEASURED",
+                        "BABY HAVE FEVER SPIKES",
+                        "COLD SPONGE WAS GIVEN",
+                        "DR ANIL KUMAR SIR ROUNDS FOLLOWING"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "20-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "12:01",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "DRAINS MEASURED",
+                        "DR NAGARAJAN SIR ROUNDS FOLLOWING",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ PARACETAMOL IV GIVEN",
+                        "GRBS CHECKED",
+                        "BABY HAVE HYPOGLYCEMIA",
+                        "20 ML 10 D BOLUS GIVEN",
+                        "ADDED INJ DEXTROUS 25%; ADVISED BY DR NAGARAJAN SIR"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "DRAIN MEASURED",
+                        "DR NAGARAJAN SIR ROUNDS FOLLOWING",
+                        "ADDED INJ MEROPENUM 200 MG",
+                        "ADDED INJ FLOCONAZOLE 70 MG",
+                        "ABG SENT ON LAB",
+                        "BLOOD CULTURE SENT ON LAB ADVISED BY DR NAGARAJAN SIR",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENUM 200 MG IV GIVEN",
+                        "ET OS SUCTION DONE"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "DRAINS MEASURED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ FLOCONAZOLE 70 MG IV GIVEN",
+                        "COUNTAIN FEVER SPIKES ARE THERE",
+                        "COLD SPONGA WAS GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ PARACETAMOL IV GIVEN",
+                        "DRAINS MEASURED",
+                        "GRBS CHECKED",
+                        "ET OS SUCTION DONE",
+                        "PENDING NILL",
+                        "CASE HAND OVER GIVEN RN SARASWATHI"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "21/11/2025 7:00AM to 22/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "21-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "HAND OVER NOTES",
+                        "CASE HAND OVER TAKEN FROM RN RN SARASWATHI",
+                        "CASE OF VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY RE BANDING DONE ON 19/11/25",
+                        "TODAY POD 2nd",
+                        "ASSESSED THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS SEMICOUNIOUS",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "VCV MODE",
+                        "FIO2 - 50%",
+                        "TV- 60",
+                        "RATE -30",
+                        "I.E -12",
+                        "PEEP- 5",
+                        "PMAX -30",
+                        "ACCESSED ON",
+                        "CENTRAL LINE-RT JUGULAR",
+                        "ARTERIAL LINE-RT FEMORAL",
+                        "PERIPHERAL LINE-LT HAND",
+                        "LAP LINE",
+                        "FOLEY'S CATHETER",
+                        "ICO DRAINS RP-M",
+                        "ET TUBE 5 UNCUFFED KEPT ORALLY",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRONINE 1 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.8 ML/HR ON FLOW",
+                        "25% DEXTROSE 3ML/HR",
+                        "IVF 20 ML/HR ON FLOW",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED AND SECURED",
+                        "PLAN FOR EXTUBATION"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "21-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "21-11-2025",
+                    "time": "09:13",
+                    "notes": [
+                        "MONITORED VITALS ARE RECORDED IN POST OPERATIVE CARDIO THORACIC",
+                        "CHANGED POSITION",
+                        "4AM MONITORED VITALS ARE RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "SUCTION DONE",
+                        "CBC REPORT SENT TO LAB",
+                        "CHANGED POSITION",
+                        "6AM MONITORED VITALS ARE RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "GIVEN MEDICATION",
+                        "INJ PARACETAMOL 95 MG IV GIVEN",
+                        "INJ PANTOPRAZOLE 6.4 MG IV GIVEN",
+                        "INJ MEROPENEM 200 MG IV GIVEN",
+                        "CHANGED POSITION",
+                        "@7AM MONITORED VITALS ARE RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "CHANGE POSITION",
+                        "DRAINS CLEANED",
+                        "CASE HANDOVER GIVEN BY SARASWATHI TO RN VIJAYA"
+                    ]
+                },
+                {
+                    "documented_by": "VIJAYALAKSHMI",
+                    "documented_on": "21-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "@10AM MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "CHILD HAVING FEVER 38.3C",
+                        "COLD SPONGE BATH GIVEN",
+                        "INJ FLUCANAZOLE GIVEN 70MG IV",
+                        "DR NAGARAZA SIR ROUNDS DONE",
+                        "INCREASED MILRINONE UPTO 2MLHR WHEN PRESSURES ABOVE 80 MAINTAINING",
+                        "ET SUCTION AND ORAL SUCTION DONE",
+                        "ABG SENT TO LAB",
+                        "CENTRAL LINE DRESSING DONE"
+                    ]
+                },
+                {
+                    "documented_by": "VIJAYALAKSHMI",
+                    "documented_on": "21-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "@12PM MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "GRBS CHECKED - 107MG/DL",
+                        "INJ PARACETAMOL GIVEN 95MG IV",
+                        "AGAIN SPONGE BATH GIVEN",
+                        "ABG REPORTS COLLECTED",
+                        "INJ KCL CORRECTION GIVEN 1.6ML OVER ONE HOUR GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "VIJAYALAKSHMI",
+                    "documented_on": "21-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "@2PM MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "INJ MEROPENEM GIVEN 200MG IV",
+                        "POSITION CHANGED",
+                        "PROVIDED COMFORTABLE POSITION TO THE CHILD",
+                        "MEASURED URINE OUTPUT"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 21-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "21-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "GRBS CHECKED",
+                        "PARENTS VISITING DONE",
+                        "PLAN FOR EXTUBATION MODE CHANGED TO SIMV MODE",
+                        "CPAP ABG SENT TO LAB",
+                        "INJ.MILRINONE 2ML/HR ON FLOW GOING"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "21-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "ABG REPORTS COLLECTED",
+                        "INJ.KCL CORRECTION GIVEN 1.6ML OVER ONE HOUR GIVEN",
+                        "EXTUBATION DONE",
+                        "CHEST PHYSIO DONE",
+                        "CONNECTED BUBBLE C PAP",
+                        "FIO2-50",
+                        "EEP-5",
+                        "FLOW-12",
+                        "X RAY INFORMED",
+                        "COLD SPONGE BATH GIVEN FEVER REDUCED",
+                        "INJ.PARACETAMOL GIVEN 95 MG",
+                        "GRBS CHECKED",
+                        "VALUE IS LOW",
+                        "RESTARTED INJ.25%D 2ML/HR",
+                        "PENDING NIL",
+                        "CASE HAND OVER GIVEN TO RN AARTHI"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 22-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "21-11-2025",
+                    "time": "21:24",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN RN VIJAYA LAKSHMI",
+                        "CASE OF VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY RE BANDING DONE ON 19/11/25",
+                        "TODAY POD 2nd",
+                        "ASSESSED THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS COUNICOUS",
+                        "BABY WAS CPAP SUPPORT",
+                        "FIO2 50",
+                        "PEEP: 5",
+                        "FLOW: 12",
+                        "ACCESSED ON:",
+                        "CENTRAL LINE-RT JUGULAR",
+                        "ARTERIAL LINE-RT FEMORAL",
+                        "PERIPHERAL LINE-LT HAND",
+                        "LAP LINE",
+                        "FOLEY'S CATHETER",
+                        "ICD DRAINS RP+M",
+                        "INOTROPE SUPPORT:",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRONINE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.6 ML/HR ON FLOW",
+                        "25% DEXTROSE 2 ML/HR",
+                        "IVF 14.6 ML/HR ON FLOW",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THERMIC CHART",
+                        "PERIPHERAL LINE FLUSHED AND SECURED"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "21-11-2025",
+                    "time": "22:00",
+                    "notes": [
+                        "@10.00 pm",
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIOTHORACIC CHART",
+                        "INJ MEROPENUM GIVEN 200MG IV",
+                        "POSITION CHANGED",
+                        "PROVIDED COMFORTABLE POSITION TO THE CHILD",
+                        "MEASURED URINE OUTPUT",
+                        "XRAY DONE"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "00:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "GRBS CHECKED - 130MG/DL",
+                        "INJ PARACETAMOL GIVEN 95MG IV",
+                        "ABG SENT",
+                        "POSITION CHANGED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 22-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "02:01",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "POSITION CHANGED",
+                        "SPANGE BATH GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "04:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "DRAINS MEASURED",
+                        "GRBS CHECKED",
+                        "POSITION CHANGED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "22/11/2025 7:00AM to 23/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "07:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED POST OPERATIVE CARDIAC THORACIC CHART",
+                        "BABY WAS COMFORTABLE",
+                        "DRAINS CLEANED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENEM IV GIVEN",
+                        "INJ PARACETAMOL IV GIVEN",
+                        "GRBS CHECKED",
+                        "CASE HAND OVER GIVEN TO RN VANAJA"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "07:31",
+                    "notes": [
+                        "BABY WAS CPAP SUPPORT",
+                        "FIO2 50",
+                        "PEEP 5",
+                        "FLOW 12",
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "POSITION CHANGED",
+                        "ABG SENT CBP SENT",
+                        "XRAY DONE",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRONINE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.6 ML/HR ON FLOW",
+                        "IVF 14.6 ML/HR ON FLOW"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "22-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN INDHUJA",
+                        "CASE VENTRICULAR SEPTAL DEFECT PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT-PULMONARY ARTERY REBANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS CONICIOUS AND ACTIVE",
+                        "POD 3",
+                        "DOS 19/11/25",
+                        "BABY WAS ON CPAP",
+                        "FIO2 50",
+                        "PEEP 5",
+                        "FLOW 12",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE",
+                        "PERIPHERAL LINE",
+                        "ICD DRAINS RP=M",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRINONE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.6 ML/HR ON FLOW",
+                        "IVF 14.6 ML/HR ON FLOW",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "BABY WAS NBM"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "10am",
+                        "Monitor the vitals and recorded post operative cardio thoracic chart",
+                        "Baby was comfortable",
+                        "Drains measured",
+                        "Administrative the medication as per doctor order",
+                        "Inj fluconazole 35mg iv given",
+                        "Baby was sleeping"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "12 PM",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS COMFORTABLE",
+                        "DRAINS MEASURED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ PARACETOMAL IV GIVE N",
+                        "GRBS CHECKED",
+                        "BABY WAS SLEEPING"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 22-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS COMFORTABLE",
+                        "POSITION CHANGED RIGHT LATERAL POSITION",
+                        "BACK MASSAGE WAS GIVEN",
+                        "DIAPER CHANGED",
+                        "URINE OUT MEASURED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ. MEROPENUM IV GIVEN",
+                        "BABY WAS SLEEPING"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "DRAINS MEASURED",
+                        "ANIL KUMAR SIR ROUNDS FOLLOWING",
+                        "GRBS CHECKED",
+                        "ORALLY STARTED",
+                        "ORALLY TAKEN 10 ML WATER",
+                        "ORALLY TAKEN CERELAC AND 10 ML WATER",
+                        "BABY WAS SLEEPING"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS COMFORTABLE",
+                        "POSITION CHANGED LEFT LATERAL POSITION CHANGED",
+                        "BACK MASSAGE WAS GIVEN",
+                        "GRBS CHECKED",
+                        "DIAPER CHANGED",
+                        "URINE OUT PUT MEASURED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ. PARACETOMAL IV GIVEN",
+                        "ARTERIAL LINE REMOVED",
+                        "ORALLY TAKEN CERELAC AND 20 ML WATER",
+                        "SURFING DONE",
+                        "CASE HAND OVER GIVEN TO RN INDHUJA"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "22-11-2025 to 23-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "20:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN VANAJA",
+                        "CASE VENTRICULAR SEPTAL DEFECT PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT -PULMONARY ARTERY REBANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS COUNICOUS AND ACTIVE",
+                        "POD 3",
+                        "DOS 19/11/25",
+                        "BABY WAS ON HFNC",
+                        "FiO2 50",
+                        "FLOW 12",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE REMOVED",
+                        "PERIPHERAL LINE",
+                        "ICD DRAINS RP=M",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRINONE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.6 ML/HR ON FLOW",
+                        "IVF 14.6 ML/HR STOP",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025",
+                    "time": "22:00",
+                    "notes": [
+                        "Monitor the vitals and recorded post operative cardio thoracic chart",
+                        "Baby was comfortable",
+                        "Drains measured",
+                        "Administrative the medication as per doctor order",
+                        "Inj meropenum 200mg iv given",
+                        "Baby was sleeping",
+                        "nebulization chest physio given"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025",
+                    "time": "00:01",
+                    "notes": [
+                        "Monitor the vitals and recorded post operative cardio thoracic chart",
+                        "Baby was comfortable",
+                        "Drains measured",
+                        "Administrative the medication as per doctor order",
+                        "Inj PARACETAMOL 95 mg iv given",
+                        "Baby was sleeping",
+                        "nebulization chest physio given"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025",
+                    "time": "02:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "POSITION CHANGED",
+                        "CHEST PHYSIO GIVEN"
+                    ]
+                }
+            ]
+        },
+        {
+            "progress_notes": [
+                {
+                    "notes": [
+                        "Date",
+                        "ProgNDcm1dn2025040",
+                        "MONITOREDVITALSANDRECORDEOJNPOSTOPERATIVECARDIOTHORACICCHART",
+                        "MEASURED.DRAINS",
+                        "MEASUREOURNE QUTPUT",
+                        "CHESTCHYSIOGIVEN",
+                        ".\".."
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "23/11/2025 07:00 to 24/11/2025 07:00",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025",
+                    "time": "07:55",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS COMFORTABLE",
+                        "POSITION CHANGED",
+                        "BACK MASSAGE WAS GIVEN",
+                        "DIAPER CHANGED",
+                        "URINE OUT MEASURED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENUM IV GIVEN",
+                        "ABG SENT",
+                        "KCL CORRECTION GIVEN",
+                        "BABY WAS SLEEPING",
+                        "HAND OVER GIVEN TO RN DINESH"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "23-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN INDHUJA",
+                        "CASE VENTRICULAR SEPTAL DEFECT= PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT CLOSED= PULMONARY ARTERY RE BANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS COUNCOUNS AND ACTIVE",
+                        "POD 5 TH",
+                        "DOS 19/11/25",
+                        "BABY WAS HFNC SUPPORT",
+                        "FIO2 50",
+                        "FLOW 12",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "PERIPHERAL LINE",
+                        "ICD DRAINS RP=M",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 MLHR ON FLOW",
+                        "INJ CALCIUM 2 MLHR ON FLOW",
+                        "INV 23 MLHR ON FLOW",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "RT FEEDS 10 M MILK",
+                        "PLAN FOR DRAINS REMOVED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "23-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "08:55",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN INDHUJA",
+                        "CASE VENTRICULAR SEPTAL DEFECT PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT -PULMONARY ARTERY REBANDING",
+                        "THE GENERAL CONDITION OF THE BABY BABY WAS COUNICOUS AND ACTIVE",
+                        "POD 4 DOS 19/11/25",
+                        "BABY WAS ON HFNC",
+                        "FIO2 50",
+                        "FLOW 12",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE REMOVED",
+                        "PERIPHERAL LINE",
+                        "ICD DRAINS RP#M",
+                        "INOTROPESSUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRINONE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.6 ML/HR ON FLOW",
+                        "MEDICATION INJ FLUCANAGOL ON FLOW 14.6",
+                        "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "GRBS HIGH",
+                        "ABG SENT",
+                        "INJ KCL GIVEN 1.6 ML",
+                        "KCL CORRECTION GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "10:10",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "BEDBATH GIVEN",
+                        "POSITION CHANGED",
+                        "CHEST PHYSIO GIVEN",
+                        "FEED NOT GIVEN BABY SLEEPING",
+                        "GRBS @ 545",
+                        "INFORMED TO DUTY DOCTOR DR. RAIYAZ",
+                        "IVF HALF NORMAL SALINE ON FLOW 21 ML PER"
+                    ]
+                },
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "12:09",
+                    "notes": [
+                        "@12PM",
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "DR. ANIL SIR ROUNDS DONE",
+                        "ADVICE HFNC TO CPAP",
+                        "NASAL SUCTION GIVEN",
+                        "CHEST PHYSIO DONE",
+                        "NEB MUCOMIX GIVEN",
+                        "CPAP CONNECTED",
+                        "SAMPLES SENT CBC, RFT, RBS",
+                        "VF HALF NORMAL SALINE ON FLOW",
+                        "XRAY ADVISED",
+                        "BABY MOTION NOT PASSED",
+                        "DULOCLEX SUPPOSITORS KEPT",
+                        "RYLES TUBE OG KEPT",
+                        "BABY NBM"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "23-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "14:33",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEASURED DRAINS",
+                        "DR. ANIL SIR ROUNDS DONE",
+                        "ADVICE HFNC TO CPAP",
+                        "NASAL SUCTION GIVEN",
+                        "CHEST PHYSIO DONE",
+                        "NEB MUCOMIX GIVEN",
+                        "CPAP CONNECTED",
+                        "SAMPLES SENT CBC, RFT, RBS",
+                        "IVF HALF NORMAL SALINE ON FLOW",
+                        "XRAY ADVISED",
+                        "BABY MOTION NOT PASSED",
+                        "JUSTIN SUPPOSITORS KEPT",
+                        "RYLES TUBE OG KEPT",
+                        "BABY NBM"
+                    ]
+                },
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "16:05",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "X-RAY DONE",
+                        "CBC REPEAT SAMPLE SENT AGAIN",
+                        "IVF RL 23 ML PER HR ON FLOW",
+                        "BABY MOTION PASSED",
+                        "URINE OUT PUT MEASURED",
+                        "POSTION CHANGED"
+                    ]
+                },
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "16:33",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "NASAL DROPS GIVEN",
+                        "MEDICATION GIVEN AS PER DOCTOR ORDERS",
+                        "INJ MEROPENUM",
+                        "DR. RIAYAN ADVICE MGS04 CORRECTION",
+                        "INJ. MGS04 CORRECTION GIVEN",
+                        "BABY NBM",
+                        "IVF RL DILUTION KCL 10 MG + MVI 1ML + OTSKL 1ML ON FLOW 23ML PER HR"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 23-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "18:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "NEB GIVEN",
+                        "CHEST PHYSIO GIVEN",
+                        "GBRS @ 207 MgdL",
+                        "I/V RL ON FLOW",
+                        "ELECTROLYES SAMPLES SENT",
+                        "MEDICATION GIVEN AS PER DOCTOR ORDERS",
+                        "INJ PARACETAMOL GIVEN 10 ML PER HOUR"
+                    ]
+                },
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025",
+                    "time": "19:16",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "BABY COMFORTABLE",
+                        "POSITION CHANGED",
+                        "FEED GIVEN MILK 5ML",
+                        "BACK MESSAGE GIVEN",
+                        "CASE HANDOVER GIVEN TO RN INDHUA"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025",
+                    "time": "20:00",
+                    "notes": [
+                        "CASE VENTRICULAR SEPTAL DEFECT PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT - PULMONARY ARTERY REBANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS CONSCIOUS AND ACTIVE",
+                        "POD 4",
+                        "DOS 19/11/25",
+                        "BABY WAS ON CPAP",
+                        "FIO2 50",
+                        "FLOW 12",
+                        "PEEP 6",
+                        "ACCESS CENTRAL LINE",
+                        "PERIPHERAL LINE",
+                        "ICD DRAINS RPM",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRINONE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "IVF 26HR STOP",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025",
+                    "time": "22:08",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "NEB GIVEN",
+                        "CHEST PHYSIO GIVEN",
+                        "GBRS 114 MG IDL",
+                        "I/V RL ON FLOW",
+                        "KCL 3.2 ML CORRECTION GIVEN",
+                        "MEDICATION GIVEN AS PER DOCTOR ORDERS",
+                        "FEED 5 ML STARTED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "24-11-2025",
+                    "time": "00:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEDICATION GIVEN AS PER DRUG CHART",
+                        "INJ PARACETAMOL 95 MG GIVEN",
+                        "GBRS 64MG IDL 10 % DEXTROSE 10 ML GIVEN",
+                        "IVF RL ON FLOW",
+                        "FEED 10 ML GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "24-11-2025",
+                    "time": "02:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEDICATION GIVEN AS PER DRUG CHART",
+                        "NEBULIZATION GIVEN",
+                        "CHEST PHYSIO GIVEN",
+                        "POSITION CHANGED",
+                        "GBRS 70 MG/DL",
+                        "IVF RL ON FLOW",
+                        "FEED 10 ML GIVEN"
+                    ]
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "24-11-2025",
+                    "time": "04:00",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEDICATION GIVEN AS PER DRUG CHART",
+                        "NEBULIZATION GIVEN",
+                        "CHEST PHYSIO GIVEN",
+                        "POSITION CHANGED",
+                        "GBRS 55 MG/DL INFORMED TO DR RYAN SIR",
+                        "IVF DNS CHANGED",
+                        "CBP SENT",
+                        "FEED 10 ML GIVEN"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "24/11/2025 7:00AM to 25/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "24-11-2025",
+                    "time": "07:22",
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                        "MEDICATION GIVEN AS PER DRUG CHART",
+                        "INJ PARACETAMOL 95 MG GIVEN",
+                        "PEROPENUM 200 MG GIVEN",
+                        "PANTAPROZOLE 5 MG GIVEN",
+                        "NEBULIZATION GIVEN",
+                        "CHEST PHYSIO GIVEN",
+                        "POSITION CHANGED",
+                        "GBRS 75 MGDL INFORMED TO DR RIYAN SIR",
+                        "IV DNS CHANGED",
+                        "CBP SENT",
+                        "FEED 10 ML GIVEN",
+                        "HAND OVER GIVEN TO RN VANAJA"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "24-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "LOW DROSESE",
+                        "LOW CARDIAC OUTPUT",
+                        "CHILD WAS INTUBATED",
+                        "DRAINS MEASURED"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "24-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "CHILD WAS VENTILATOR SUPPORT",
+                        "DRAINS REMOVED",
+                        "DR ANIL KUMAR SIR ROUNDS FOLLOWING",
+                        "ADDED INJ COLISTIAN",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ PARACETOMOL IV GIVEN",
+                        "CENTRAL LINE REMOVED",
+                        "ARTERIAL LINE KEPT",
+                        "CENTRAL LINE KEPT",
+                        "BLOOD CULTURED SENT ON LAB ADVISED BY DR ANIL KUMAR SIR",
+                        "TIP CULTURE SENT ON LAB ADVISED BY DR ANIL KUMAR SIR"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "25/11/2025 7:00AM to 26/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "HAND OVER NOTES",
+                        "CASE HAND OVER TAKEN FROM RN SARASWATHI",
+                        "CASE VENTRICULAR SEPTAL DEFECT+PULMONARY ARTERY BANDING",
+                        "URGERY VENTRICULAR SEPTAL DEFECT CLOSURE+PULMONARY ARTERY RE BANDING DONE",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS COUNCOUNS AND ACTIVE",
+                        "POD 6TH",
+                        "ASSESSED THE GENERAL CONDITION OF THE CHILD",
+                        "CHILD SUPPORT ON VENTILATOR",
+                        "VCV MODE",
+                        "FIO2-50",
+                        "TV-65",
+                        "RATE-26",
+                        "I-12",
+                        "PEEP-5",
+                        "PMAIN-45",
+                        "ACCESSED ON",
+                        "CENTRAL LINE-T FEMORAL",
+                        "PERIPHERAL LINE-LT HAND",
+                        "ARTERIAL LINE-LT FEMORAL",
+                        "FEEDY 10 FR KEPT ON ORALLY",
+                        "ET TUBE 5.0MM UNCUFFED KEPT ORALLY",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 2 MLHR ON FLOW",
+                        "INJ CALCIUM 1 MLHR ON FLOW",
+                        "INJ LIDOCAINE 1 MLHR ON FLOW",
+                        "INJ FENTANYL 1 MLHR ON FLOW",
+                        "INJ NORADRENALINE 0.5 ML/HR",
+                        "INJ DOBUTAMINE 1 ML/HR ON FLOW",
+                        "MONITERED THE VITALS AND RECORDED POST OP AERTIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "LEAKAGE IS PRESENT",
+                        "INFORMED TO DOCTOR AND LINE REMOVED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "25-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Saraswathi",
+                    "documented_on": "25-11-2025",
+                    "time": "08:48",
+                    "notes": [
+                        "Monitor vitals are recorded in post operative cardio thoracic chart",
+                        "GRBS checked34",
+                        "Rt suction done",
+                        "Orally suction done",
+                        "Baby is awake",
+                        "Provide comfort position",
+                        "Case handover given by Saraswathi to m Vijaya"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "INJ.LEVIPIL 100MG GIVEN IV",
+                        "TAB ALACTONE GIVEN 8.25 MG IN RT@8AM",
+                        "INJ.COLISTIN GIVEN 250000IU IN IV@8AM",
+                        "INJ.PHENOBARBITONE GIVEN 15 MG IV",
+                        "RT POSITION CHECKED",
+                        "MILK GIVEN 10 ML THROUGH RT",
+                        "SEDATIVE AND PARALISED DONE",
+                        "GRBS CHECKED VALUE IS HIGH",
+                        "CHANGED FLUID 1/2 NS KEPT ADVISED BY SANDEEP SIR"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "INJ.PARACETAMOL GIVEN 95 MG GIVEN IV",
+                        "RT POSITION CHECKED",
+                        "MILK GIVEN 10 ML THROUGH RT",
+                        "SEDATIVE AND PARALISED DONE",
+                        "ET SUCTION AND ORAL SUCTION DONE"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "INJ.MEROPENUM GIVEN 200 MG IV",
+                        "RT FEEDS STOPPED",
+                        "INJ.FENTANYL STOPPED",
+                        "ADVISED BY NAGARAZAN SIR",
+                        "ABC REPORTS COLLECTED INJ.NAHCO3 CORRECTION GIVEN 4,1+4,1ML NS OVER 30 MINUTES",
+                        "INJ.LASIX GIVEN 5MG IV"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "INJ.PARACETAMOL AND PHENOBARBITONE STOPPED BY NAGARAZAN SIR",
+                        "STOPPED LASIX BOLUS DOSE AND ADDED INFUSION LASIX 0.4ML/HR",
+                        "INJ.COLISTIN GIVEN IV 250000IU",
+                        "RESTARTED RT FEEDS",
+                        "RESTARTED INFUSION FENTANYL 1ML/HR",
+                        "RT POSITION CHECKED",
+                        "GIVEN 10ML MILK THROUGH RT",
+                        "GRBS CHECKED"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "25-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "18:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "RT POSITION CHECKED",
+                        "GIVEN 10ML MILK THROUGH RT",
+                        "POSITION CHANGED",
+                        "PROVIDED COMFORTABLE POSITION TO THE CHILD",
+                        "CONTINUE INOTROPES"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "25-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "LASIX INCREASED 8ML/HR",
+                        "PENDING NIL",
+                        "CASE HAND OVER GIVEN TO RN VANAJA"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "25-11-2025",
+                    "time": "20:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN VIJAYA",
+                        "CASE VENTRICULAR SEPTAL DEFECT -PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT -PULMONARY ARTERY REBANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS SEMICOUNICOUS",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "VCV MODE",
+                        "FIO2 50",
+                        "TV 65",
+                        "RATE 28",
+                        "I:E 1:2",
+                        "PEEP5",
+                        "PMAX 45",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE",
+                        "PERIPHERAL LINEET TUBE 5 UNCUFFED KEPT IN ORALLY",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 2 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ DOBUTAMINE 1 ML/HR ON FLOW",
+                        "INJ NOR ADRENALINE 0.5 ML/HR ON FLOW",
+                        "INJ FENTANYL 1 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.8 ML/HR ON FLOW",
+                        "IVF 10.3 ML/HR ON FLOW",
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "RT FEEDS 10 ML GIVEN 2 ND HOURLY"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "25-11-2025 to 26-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "25-11-2025",
+                    "time": "22:00",
+                    "notes": [
+                        "Monitor the vitals and recorded post operative cardio thoracic chart",
+                        "Baby was ventilator support",
+                        "Dr nagarajan sir rounds following",
+                        "Administrative the medication as per doctor order",
+                        "Tab spiranlacton 6.25mg in rt given",
+                        "Injlevipil 100mg iv given",
+                        "Inj Meropenem 200mg iv given"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025",
+                    "time": "00:00",
+                    "notes": [
+                        "MONITERED THE VITALS POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ PARACETOMAL IV GIVEN",
+                        "GRBS CHECKED",
+                        "DR NAGARAJAN SIR ROUNDS FOLLOWING",
+                        "ET OS SUCTION DONE"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025",
+                    "time": "02:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "RT POSITION CHECKED",
+                        "RT FEEDS 10 ML GIVEN",
+                        "POSITION CHANGED RIGHT LATERAL POSITION",
+                        "BACK MASSAGE WAS GIVEN",
+                        "ABG SENT ON LAB",
+                        "REPORT COLLECTED"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025",
+                    "time": "04:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "POSITION CHANGED LEFT LATERAL POSITION",
+                        "BACK MASSAGE WAS GIVEN",
+                        "GRBS CHECKED",
+                        "CBC SENT ON LAB",
+                        "UREA CREATINE SENT ON LAB"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "26/11/2025 7:00AM to 27/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025",
+                    "time": "07:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "ET OS SUCTION DONE",
+                        "MOUTH WAS GIVEN",
+                        "POSITION CHANGED RIGHT LATERAL POSITION",
+                        "CBC REPEAT SAMPLE SENT ON LAB",
+                        "ABG SENT ON LAB",
+                        "GRBS CHECKED",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENEM IV GIVEN",
+                        "INJ PARACETAMOL IV GIVEN",
+                        "INJ PANTOPRAZOLE IV GIVEN",
+                        "CASE HAND OVER GIVEN TO RN SHIMA"
+                    ]
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "Case handover given taken by shima form vanja",
+                        "VSD pa banding case",
+                        "Access o",
+                        "Central line",
+                        "Peripheral line",
+                        "Arterial line",
+                        "Support",
+                        "Nor adranline 2 per hour",
+                        "Adranline 2 ml per hour",
+                        "Lasix 0.4 ml per hour",
+                        "Dextrose 25% 2",
+                        "Dobutamine 1 ml per hour",
+                        "Fentanyl 1 ml per hour",
+                        "Monitor vitals are recorded in post operative cardio thoracic chart",
+                        "Given bath given",
+                        "Orally care given",
+                        "Provide comfort position"
+                    ]
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "Monitor vitals are recorded in post operative cardio thoracic",
+                        "Continuous intropes",
+                        "Dextrose stopped",
+                        "Changed position"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 26-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "Monitor vitals are recorded in post operative cardio thoracic chart",
+                        "Rt: feed checked",
+                        "Rt feed given",
+                        "Changed position",
+                        "Inj paracetamol 75 mg iv given"
+                    ]
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "Monitor vitals are recorded in post operative cardio thoracic chart",
+                        "Given medicine",
+                        "Inj Meropenem 200 mg iv given",
+                        "Suction done",
+                        "Blood culture send to lab"
+                    ]
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "@4pm",
+                        "Dr Nagarajan sir told to start heparins infusion",
+                        "started heparine",
+                        "Rt feed position checked",
+                        "Rt feed given",
+                        "GRBS checked 150 mg dl",
+                        "Monitor vitals are recorded in post operative cardio thoracic",
+                        "Given inj colistin 250000 iv given"
+                    ]
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "7pm",
+                        "Monitor vitals are recorded in post operative cardio thoracic",
+                        "Rt feed position checked",
+                        "Rt feed given",
+                        "Changed position",
+                        "Baby is awake",
+                        "administered the medication as per the drug chart",
+                        "inj paracetamol 75mg iv",
+                        "case handover given to rn vanaja"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "27/11/2025 7:00AM to 28/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "27-11-2025",
+                    "time": "07:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "GRBS CHECKED",
+                        "ET-OS SUCTION DONE",
+                        "ABG SENT ON LAB",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENUM IV GIVEN",
+                        "INJ PARACETOMAL IV GIVEN",
+                        "INJ PANTOPRAZOLE IV GIVEN",
+                        "INJ FLUCONAZOLE IV GIVEN",
+                        "PENDING NILL",
+                        "CASE HAND OVER GIVEN TO RN VIJAYA"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "27-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "HAND OVER NOTES",
+                        "CASE HAND OVER TAKEN FROM RN VANAJA",
+                        "CASE VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT CLOSURE + PULMONARY ARTERY REBANDING DONE",
+                        "TODAY POD 8TH",
+                        "DOS 19/11/25",
+                        "ASSESSED THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS SEMICOUNCOUS",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "VCV MODE",
+                        "FIO2 50",
+                        "TV 65",
+                        "RATE 28",
+                        "I:E 1:2",
+                        "PEEP 5",
+                        "P.MAX 45",
+                        "ACCESSED ON",
+                        "CENTRAL LINE-RT JUGULAR",
+                        "ARTERIAL LINE-LT FEMORAL",
+                        "PERIPHERAL LINE-RT HAND",
+                        "ET TUBE 5 UNCUFFED KEPT IN ORALLY",
+                        "FEEDY 10FR KEPT IN ORALLY",
+                        "FOLYES",
+                        "INOTROPESSUPPORT",
+                        "INJ ADRENALINE 2 ML/HR ON FLOW",
+                        "INJ DOBUTAMINE 1 ML/HR ON FLOW",
+                        "INJ CALCIUM 1.5 ML/HR ON FLOW",
+                        "INJ FENTANYL 1 ML/HR ON FLOW",
+                        "INJ NORADRENALINE 1 ML/HR ON FLOW",
+                        "INJ HEPARIN 0.6 ML/HR ON FLOW",
+                        "IVF 14.5 ML/HR ON FLOW",
+                        "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED AND CESCURED",
+                        "SUPPORT ON RT FEEDS 10ML GIVEN 2 ND HOURLY",
+                        "TAB SPIRANOLACTONE GIVEN 6.25 MG IN RT",
+                        "INJ COLISTIN GIVEN 250000IU IN IV"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "INJ. TIGECYCLINE GIVEN IN IV 8MG",
+                        "INJ. LEVPIVIL GIVEN IN IV 100MG",
+                        "RT POSITION CHECKED",
+                        "RT FEEDS GIVEN 10ML",
+                        "BETADINE BED BATH GIVEN",
+                        "OIL MASSAGE AND LIMB EXERCISES DONE",
+                        "GRBS CHECKED ABG SENT TO LAB",
+                        "ABG REPORTS COLLECTED",
+                        "INJ KCL CORRECTION GIVEN IN IV 0.9ML OVER ONE HOUR"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "27-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "12:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "RAZANI MAM ROUNDS DONE",
+                        "DECREASED CALCIUM 1ML/H",
+                        "INJ. PARACETAMOL GIVEN 75MG/IV",
+                        "FEEDS WITH HELD",
+                        "ABDOMEN IS HARD",
+                        "DULCOLEX1/2 SUPPOSITORY KEPTED",
+                        "MGSO4 DRESSING APPLIED BY LEG AND HAND ADVISED BY RAZANI MAM",
+                        "PRBC STARTED"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "14:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "CHILD HAVING FULL BODY STIFFNESS",
+                        "OIL MASSAGE DONE INJ. MEROPENUM GIVEN IN IV 200MG",
+                        "POSITION CHANGED",
+                        "ET SUCTION AND ORAL SUCTION DONE"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "16:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "RIGHT AXILLARY LYMPH NODE IS PRESENT",
+                        "INFORM TO DOCTOR",
+                        "LIMB ELEVATION KEPTED",
+                        "RESTARTED INFUSION LASIX 0.2MG/KG",
+                        "INJ. COLISTIN 250000IU GIVEN IN IV GRBS CHECKED"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "18:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "BLOOD CULTURE SENTED",
+                        "RESTARTED FEEDS",
+                        "RT POSITION CHECKED",
+                        "RT FEED GIVEN 10 ML MIXED WITH PROTEIN POWDER",
+                        "ABG SENT TO LAB",
+                        "REPORTS COLLECTED",
+                        "NAGARAZAN SIR CAME FOR ROUNDS",
+                        "ADVISED ONE LAB HB AND INCREASED RT FEEDS 12ML/2ND HOURLY AND RECHES TO BALANCE 200 NEGATIVE"
+                    ]
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025",
+                    "time": "19:00",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "ET SUCTION AND ORAL SUCTION DONE",
+                        "PENDING NIL",
+                        "CASE HAND OVER GIVEN TO RN VANAJA"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "28/11/2025 7:00AM to 29/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "28-11-2025",
+                    "time": "07:00",
+                    "notes": [
+                        "MONITORED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                        "GRBS CHECKED",
+                        "ET OS SUCTION DONE",
+                        "ABG REPORT COLLECTED",
+                        "INJ KCL 1.6 ML CORRECTION GIVEN",
+                        "RT POSITION CHECKED",
+                        "RT FEEDS 12 ML GIVEN ADDED PROTEIN POWDER",
+                        "LIMB EXCRESSES DONE",
+                        "MGS04 APPLIED LEG AND HAND",
+                        "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                        "INJ MEROPENUM IV GIVEN",
+                        "INJ PARACETAMOL IV GIVEN",
+                        "INJ PANTOPRAZOLE IV GIVEN",
+                        "INJ FLUCONAZOLE IV GIVEN",
+                        "CASE HAND OVER GIVEN TO RN AARTHI"
+                    ]
+                }
+            ]
+        },
+        {
+            "progress_notes": [
+                {
+                    "notes": [
+                        "Dato",
+                        "MONIIOREOVITALSANDRECOROEDJNPOSTOPERATIVECARDIOTHORACIC CHART",
+                        "REASUREDDIAPERWEIGHE",
+                        "TEMPERATURE-S",
+                        "N.PARACETAMOLSG.GIVEN",
+                        "ROSITONCHANGED",
+                        "ABIS.COMFORTABLE",
+                        "CASEHANDOVERGINENTORNMAYACAKSHM"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (18/11/2025 7:00AM to 19/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025 07:49",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (17/11/2025 7:00AM to 18/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025 07:23",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025 20:01",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "16/11/2025 7:00AM to 17/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Britha",
+                    "documented_on": "16-11-2025 08:04",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025 19:00",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Provide protein rich diet.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 13:13",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.47",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "29",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "unit": "mmol/L",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "unit": "-",
+                            "normal_range": "-"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 14:18",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.48",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "25",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "unit": "mmol/L",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "unit": "-",
+                            "normal_range": "-"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IP#IPSE2526030060",
+                "umr_no": "MRSE2526055129"
+            },
+            "iv_fluids": [
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "Adrenaline",
+                    "ml_per_hr": "0.8 ml hr"
+                },
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "Mimizone",
+                    "ml_per_hr": "0.7 ml"
+                },
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "Fenta",
+                    "ml_per_hr": "0.6 ml per hour"
+                },
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "Dextrose",
+                    "ml_per_hr": "25 4 ml per"
+                },
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "iv fluid DNS",
+                    "ml_per_hr": "15 ml per hour"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "21-11-2025",
+                    "medication_name": "Inj Meropenem",
+                    "ml_per_hr": "iv given"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Tamilpa Kishana",
+                "umr_no": "PRP022620000",
+                "ip_no": "MR0226000170"
+            },
+            "grbs_readings": [
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "09:00",
+                    "grbs_value": "2006",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "09:16",
+                    "grbs_value": "208",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "11:00",
+                    "grbs_value": "105",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "14:00",
+                    "grbs_value": "80",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "16:00",
+                    "grbs_value": "91",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "negative",
+                    "remarks": "25%D 12ML GIVEN BOLUS",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "17:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "20:01",
+                    "grbs_value": "54",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "",
+                    "date": "04-12-2025",
+                    "time": "23:51",
+                    "grbs_value": "90",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Dextrose given",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                }
+            ],
+            "total_readings": 8
+        }
+    ],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPR/IPS/2526030060",
+                "umr_no": "UMR/SE25260555120"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ ADRENALINE",
+                    "dose": "2 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ CALCIUM",
+                    "dose": "1 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "INJ DOBUTAMINE",
+                    "dose": "1 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "4",
+                    "drug_name": "INJ NORAORENAUINE",
+                    "dose": "1 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "5",
+                    "drug_name": "INJ HEPARIN",
+                    "dose": "0.6 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "6",
+                    "drug_name": "INJ FENTANYL",
+                    "dose": "1 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "7",
+                    "drug_name": "INJ FRUSEMIDE",
+                    "dose": "0.8 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "8",
+                    "drug_name": "IVF",
+                    "dose": "7.6 ML/HR ON FLOW",
+                    "route": "ON FLOW",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "9",
+                    "drug_name": "MEGNESIUM SALT + GLYCERINE DRESSING",
+                    "dose": "APPLIED AS ADVISED BY DOCTOR",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "10",
+                    "drug_name": "INJ TIGYCLINE",
+                    "dose": "8MG IV",
+                    "route": "IV",
+                    "doctor_name": "Aarthi"
+                },
+                {
+                    "sno": "11",
+                    "drug_name": "INJ LEVIPIL",
+                    "dose": "100MG IV",
+                    "route": "IV",
+                    "doctor_name": "Aarthi"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IP2526030060",
+                "umr_no": "MRSE2526055129"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ COLISTIN",
+                    "dose": "250000 IU",
+                    "route": "IV",
+                    "start_date": "28-11-2025",
+                    "additional_instructions": "ADMINISTERED THE MEDICATION AS PER THE DRUG CHART"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ PARACETAMOL",
+                    "dose": "75MG",
+                    "route": "IV",
+                    "start_date": "28-11-2025",
+                    "additional_instructions": "ADMINISTERED THE MEDICATION AS PER THE DRUG CHART"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "INJ AMINOVIN INFUSION",
+                    "dose": "2MG/KGHR",
+                    "start_date": "28-11-2025",
+                    "frequency": "4TH HOURLY",
+                    "additional_instructions": "AS ADVISED BY DR NAGARAJAN SIR",
+                    "doctor_name": "DR NAGARAJAN SIR"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "2025-11-24T11:54:00"
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE2526030060",
+                "age": "2Y",
+                "sex": "FEMALE",
+                "ward": "B3 7TH PAEDIATRIC CTICU"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "WING/PCTICU/BED-3",
+                    "to_ward": "WING/PCTICU/BED-3",
+                    "date": "15/11/25",
+                    "time": "7:00AM",
+                    "sign": "G Manisree"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "15/11/25 19:50",
+                    "consultant_name": "G Manisree"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE2526030060",
+                "age": "2Y",
+                "sex": "FEMALE",
+                "ward": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "PCTICU",
+                    "to_ward": "B3 7TH PAEDIATRIC CTICU",
+                    "date": "18/11/25",
+                    "time": "07:00AM",
+                    "sign": "G Manisree"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "B3 7TH PAEDIATRIC CTICU",
+                    "to_ward": "PCTICU",
+                    "date": "18/11/25",
+                    "time": "20:08",
+                    "sign": "G Manisree"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "18/11/25 07:04",
+                    "consultant_name": "RN:SRUTHI"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "18/11/25 20:08",
+                    "consultant_name": "RN:SRUTHI"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA (KSHANA)",
+                "ip_no": "IPSE2526030080"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "PCTICU",
+                    "to_ward": "ICU",
+                    "date": "20-11-2025",
+                    "time": "02:00",
+                    "sign": "Samhitha"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "ICU",
+                    "to_ward": "PCTICU",
+                    "date": "20-11-2025",
+                    "time": "04:00",
+                    "sign": "Samhitha"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": []
+}

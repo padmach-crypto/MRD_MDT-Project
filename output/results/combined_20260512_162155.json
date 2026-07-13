@@ -1,0 +1,16 @@
+{
+    "prescription_number": "1966",
+    "patient_name": "Jy GirI.TAMPULA IKSHANA",
+    "ip_number": "E2526030060",
+    "date": "30/11/125",
+    "ward_department": "PITILU",
+    "drug_name": "INJ: FENTANYL",
+    "dosage": "500 mcg",
+    "issued_dose": "500 mcg",
+    "issued_by": "Dr. SATHVIKA",
+    "received_by": "Mounik",
+    "authorised_doctor": "DR.R.NAGARAJA",
+    "reg_number": "2584",
+    "prescription_details": "INJ: FENTANYL 300mcg",
+    "_document_type": "narcotic_form"
+}

@@ -1,0 +1,950 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mr Venu Gopal Rao D",
+                "age_gender": "73Y(s) 4M(s) 25D(s)/Male",
+                "ip_no": "IPSE2627003593",
+                "umr_no": "UMR0001145015",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "ICCU (B3)/B3CLICCU/CLICCU3",
+                "address": "3-6-36/ 11 HEMAYATH NAGAR",
+                "mobile_no": "8008953245",
+                "admission_date": "26-04-2026 18:33",
+                "death_date_time": "29-04-2026 02:20"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant Cardiologist"
+                },
+                {
+                    "name": "Dr Sumitha",
+                    "specialization": "Nephrology"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "TPI"
+            },
+            "clinical_information": {
+                "chief_complaints": "Chest pain since morning 11am.",
+                "present_history": "A patient is a known case of HTN, DM, CKD presented with complaints of chest pain associated with sweating & SOB since morning 11am. Altered sensorium went to local hospital found to have ECG changes BP=80/60 →HR= 65bpm, Tab Clopilab 300mg, Tab Ecosprin 300mg, Tab Rosuvas 40mg, start given 2D Echo RWMA in LAD severe LV Dysfunction, Moderate MR advised CAG + revascularized. Admitted for further evaluation and management.",
+                "past_history": "HTN\nDM\nCAG"
+            },
+            "cause_of_death": {
+                "immediate": "Multiple episodes of ventricular tachycardia → 200 J DC shock → TPI dependent",
+                "antecedent": "Acute kidney injury",
+                "underlying": "CAD-Posterior wall MI ventricular fibrillation"
+            },
+            "course_in_hospital": "patient presented with above mentioned complaints on evaluation diagnosis as CAD - ACS - QRBBB AWMI, Primary AV block with severe LV dysfunction, Severe MR, ADHF FC-IV, Cardiogenic shock SCAI-C, Severe Lactic acidosis, Intubated in view of respiratory distress and kept mechanical ventilation. Emergency IABP + TPI done on 26/04/2026. Nephrology (Dr. Sumitha) consultation taken in view of Metabolic acidosis and hyperkalemia, advised CVV HDF. HD catheter placed at right IJV and CVV HDF started. During IABP and TPI patient had multiple VTS reverted to SR with I.V. cordarone, Betaloc and D. C Shock (200 J x 5 times). During hospital stay patient treated with I.V. Antibiotics (Magnex forte 1.5 gm), antiplatelets, statins, anticoagulants, antiarrhythmic, inotropes, betablockers and other supportive medications. TPI removed on 27/04/2026. Patient had bradycardia, ECG - CHB, TPI done on 27/04/2026, CAG showed Triple vessel disease, POBA to LAD & D1 done on 27/04/2026. CVV HDF continued USG abdomen showed right minimal",
+            "on_examination": {
+                "pulse_rate": "76/min",
+                "respiratory_rate": "18/min",
+                "blood_pressure": "70/50mmHg",
+                "spo2": "90% AT RA",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft",
+                "cns": "No FND"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "26-04-2026 19:04",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.00",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "48 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "high"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "86 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "134 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "5.5 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 6.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.58 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "14.9 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.8 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "23.0 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "89 %",
+                            "unit": "%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "45 %",
+                            "unit": "%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FOZHBE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FCOHB",
+                            "result": "null",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CA++(7.4)",
+                            "result": "0.49",
+                            "normal_range": "null"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FHMBE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CHC03(P,ST)C",
+                            "result": "9.6 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CHC03-(P)C",
+                            "result": "11.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "low"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "26-04-2026 21:51",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.19",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "32 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "130 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "134 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "6.0 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.51 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "11.3 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "21.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "- - . g/dL",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "98 %",
+                            "unit": "%",
+                            "normal_range": "- - . %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "47 %",
+                            "unit": "%",
+                            "normal_range": "- - . %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - . %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHBE",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CA++(7.4)",
+                            "result": "0.47"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - . %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FHHEBE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - . %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)/C",
+                            "result": "13.4 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "- - . mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)/C",
+                            "result": "12.2 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)/C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTCO2(P)/C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "- - . Vol%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CH+(T)/C",
+                            "result": "null"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG) - 27-04-2026 05:14",
+                    "date_time": "27-04-2026 05:14",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.43",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "25 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "183 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "126 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "90 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.41 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "3.4 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.9 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTHB",
+                            "unit": "g/dL"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "47 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2/HBE",
+                            "unit": "%"
+                        },
+                        {
+                            "name": "FCOH/B"
+                        },
+                        {
+                            "name": "CA+/(7.4)",
+                            "result": "0.42",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "unit": "%"
+                        },
+                        {
+                            "name": "FHHEB",
+                            "unit": "%"
+                        },
+                        {
+                            "name": "CTBIL"
+                        },
+                        {
+                            "name": "CHCO3(P,ST)/C",
+                            "result": "20.5 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CHCO3-(P)/C",
+                            "result": "16.6 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CTCO2(B)/C"
+                        },
+                        {
+                            "name": "CTCO2(P)/C"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C"
+                        },
+                        {
+                            "name": "CH+(T)/C"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "14.6 g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-5.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CBASE(B,OX)/C"
+                        },
+                        {
+                            "name": "CBASE(ECF,OX)/C",
+                            "result": "-7.7",
+                            "status": "low"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mr.VENKAT GOPAL RAO D",
+                "ip_no": "IPSE2627003593",
+                "diagnosis": "C.O.P."
+            },
+            "stat_orders": [
+                {
+                    "date_time": "14/07/2014",
+                    "drug_name": "HEPARIN",
+                    "dose": "5000U",
+                    "route": "IV",
+                    "doctor_signature": "Dr.Saccita"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [
+        {
+            "date": "26-Apr-26",
+            "sign_in": {
+                "time": "06:26:51 PM",
+                "patient_confirmed_identity": "No",
+                "patient_confirmed_site": "No",
+                "patient_confirmed_procedure": "No",
+                "patient_confirmed_consent": "No",
+                "surgeon_confirmed_marking": "No",
+                "anaesthetist_confirmed_completeness": "No",
+                "anaesthetist_confirmed_pulse_oximeter": "No",
+                "anaesthetist_confirmed_following": "No",
+                "known_allergy": "No",
+                "difficult_airway_aspiration_risk": "No",
+                "risk_of_blood_loss": "No",
+                "diathermy_pad_electrosurgical": "No",
+                "surgical_profile_virology": "No",
+                "warmers_present": "No",
+                "hair_removal_checked": "No"
+            },
+            "time_out": {
+                "time": "No",
+                "team_introductions_confirmed": "No",
+                "surgeon_anaes_nurse_verbally_confirmed_patient": "No",
+                "surgeon_anaes_nurse_verbally_confirmed_site": "No",
+                "surgeon_anaes_nurse_verbally_confirmed_procedure": "No",
+                "surgeon_reviewed_critical_steps": "No",
+                "anaesthesia_team_reviewed_concerns": "No",
+                "nursing_team_confirmed_sterility": "No",
+                "antibiotic_prophylaxis_given": "No",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "No",
+                "procedure_name_recorded": "No",
+                "instrument_sponge_needle_counts_correct": "No",
+                "specimen_labelling_confirmed": "No",
+                "equipment_problems_addressed": "No",
+                "surgeon_anaes_nurse_reviewed_recovery_concerns": "No"
+            },
+            "surgeon_name": "VENUGOPAL",
+            "anaesthetist_name": "GOPI RAO D"
+        }
+    ],
+    "ward_transfer_records": [
+        {
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "12TC",
+                    "to_ward": "ICU",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "PCTICU",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "ML",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "room_bed_no": "ICU Bed No.1",
+                    "consultant_name": "Dr. R / Dr. S"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "27-04-26",
+                    "parameters": [
+                        {
+                            "name": "CREATININE",
+                            "value": "1.79"
+                        },
+                        {
+                            "name": "EGFR",
+                            "value": "-"
+                        },
+                        {
+                            "name": "SODIUM",
+                            "value": "140.0"
+                        },
+                        {
+                            "name": "POTASSIUM",
+                            "value": "7.5"
+                        },
+                        {
+                            "name": "CHLORIDE",
+                            "value": "104.3"
+                        },
+                        {
+                            "name": "RANDOM PLASMA GLUCOSE",
+                            "value": "473"
+                        },
+                        {
+                            "name": "TOTAL BILIRUBIN",
+                            "value": "1.3"
+                        },
+                        {
+                            "name": "DIRECT BILIRUBIN",
+                            "value": "0.7"
+                        },
+                        {
+                            "name": "INDIRECT BILIRUBIN",
+                            "value": "0.6"
+                        },
+                        {
+                            "name": "ALKALINE PHOSPHATASE",
+                            "value": "65"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "178"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "186"
+                        },
+                        {
+                            "name": "TOTAL PROTEIN",
+                            "value": "7.2"
+                        },
+                        {
+                            "name": "ALBUMIN",
+                            "value": "4.0"
+                        },
+                        {
+                            "name": "GLOBULIN",
+                            "value": "3.2"
+                        },
+                        {
+                            "name": "A/G RATIO",
+                            "value": "1.2"
+                        },
+                        {
+                            "name": "SODIUM",
+                            "value": "137.4"
+                        },
+                        {
+                            "name": "POTASSIUM",
+                            "value": "4.1"
+                        },
+                        {
+                            "name": "CHLORIDE",
+                            "value": "105.6"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "27/04/26",
+                    "parameters": [
+                        {
+                            "name": "Creatinine",
+                            "value": "1.01"
+                        },
+                        {
+                            "name": "BLOOD UREA",
+                            "value": "31.0"
+                        },
+                        {
+                            "name": "COLOUR",
+                            "value": "Yellowish"
+                        },
+                        {
+                            "name": "APPEARANCE",
+                            "value": "Slightly turbid"
+                        },
+                        {
+                            "name": "REACTION (PH)",
+                            "value": "5.5"
+                        },
+                        {
+                            "name": "SPECIFIC GRAVITY",
+                            "value": "1.017"
+                        },
+                        {
+                            "name": "GLUCOSE",
+                            "value": "Nil"
+                        },
+                        {
+                            "name": "PROTEIN",
+                            "value": "++"
+                        },
+                        {
+                            "name": "KETONE BODIES",
+                            "value": "Negative"
+                        },
+                        {
+                            "name": "BILIRUBIN",
+                            "value": "Negative"
+                        },
+                        {
+                            "name": "NITRATE",
+                            "value": "Negative"
+                        },
+                        {
+                            "name": "UROBILINOGEN",
+                            "value": "Negative"
+                        },
+                        {
+                            "name": "BLOOD",
+                            "value": "Present"
+                        },
+                        {
+                            "name": "EPITHELIAL CELLS",
+                            "value": "3 HPF"
+                        },
+                        {
+                            "name": "PUS CELLS",
+                            "value": "Plenty"
+                        },
+                        {
+                            "name": "R.B.C.",
+                            "value": "9 HPF"
+                        },
+                        {
+                            "name": "CASTS",
+                            "value": "Hyaline casts present"
+                        },
+                        {
+                            "name": "WBC COUNT",
+                            "value": "5.02 Millions/cumm"
+                        },
+                        {
+                            "name": "PLATELET COUNT",
+                            "value": "3.45 Lakhs/Cumm"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "02/05/2026",
+                    "parameters": [
+                        {
+                            "name": "MEAN CELL VOLUME (MCV)",
+                            "value": "86.9 fl"
+                        },
+                        {
+                            "name": "MEAN CELL HAEOMOGLOBIN (MCH)",
+                            "value": "29.4 pg"
+                        },
+                        {
+                            "name": "MEAN CELL HAEOMOGLOBIN CONCENTRATION (MCHC)",
+                            "value": "33.7 g/l"
+                        },
+                        {
+                            "name": "RDW - CV",
+                            "value": "12.5 %"
+                        },
+                        {
+                            "name": "POLYMORPHS",
+                            "value": "77 %"
+                        },
+                        {
+                            "name": "LYMPHOCYTES",
+                            "value": "20 %"
+                        },
+                        {
+                            "name": "MONOCYTES",
+                            "value": "03 %"
+                        },
+                        {
+                            "name": "HIV 1 & 2 ANTIBODY",
+                            "value": "Non-Reactive (0.10)"
+                        },
+                        {
+                            "name": "HBsAg",
+                            "value": "Negative (0.12)"
+                        },
+                        {
+                            "name": "ANTI HCV (IgG)",
+                            "value": "Non-Reactive (0.02)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "27/04/26",
+                    "parameters": [
+                        {
+                            "name": "HAEMOGLOBIN",
+                            "value": "14.2 gm%"
+                        },
+                        {
+                            "name": "HAEMATOCRIT (PCV)",
+                            "value": "41.3 Vol%"
+                        },
+                        {
+                            "name": "RBC COUNT",
+                            "value": "4.87 Millions/cumm"
+                        },
+                        {
+                            "name": "WBC COUNT",
+                            "value": "25,270 cells/cumm"
+                        },
+                        {
+                            "name": "PLATELET COUNT",
+                            "value": "2.37 Lakhs/Cumm"
+                        },
+                        {
+                            "name": "MEAN CELL VOLUME (MCV)",
+                            "value": "84.8 fl"
+                        },
+                        {
+                            "name": "MEAN CELL HAEMOGLOBIN (MCH)",
+                            "value": "29.2 pg"
+                        },
+                        {
+                            "name": "MEAN CELL HAEMOGLOBIN CONCENTRATION (MCHC)",
+                            "value": "34.4 g/l"
+                        },
+                        {
+                            "name": "RDW - CV",
+                            "value": "12.7 %"
+                        },
+                        {
+                            "name": "POLYMPHOS",
+                            "value": "89 %"
+                        },
+                        {
+                            "name": "LYMPHOCYTES",
+                            "value": "06 %"
+                        },
+                        {
+                            "name": "MONOCYTES",
+                            "value": "05 %"
+                        },
+                        {
+                            "name": "BASOPHILS",
+                            "value": "00 %"
+                        },
+                        {
+                            "name": "RBC",
+                            "value": "Normocytic, normochromic"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "02/05/26",
+                    "parameters": [
+                        {
+                            "name": "WBC",
+                            "value": "Neutrophilic leucocytosis with shift to left and lymphopenia"
+                        },
+                        {
+                            "name": "PLATELETS",
+                            "value": "Adequate with normal morphology"
+                        },
+                        {
+                            "name": "BLOOD GROUP",
+                            "value": "\"O\""
+                        },
+                        {
+                            "name": "RH (D) TYPING",
+                            "value": "\"Positive\"(+Ve)"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "investigation_records": [],
+    "treatment_charts": []
+}

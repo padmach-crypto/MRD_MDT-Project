@@ -1,0 +1,4 @@
+{
+    "error": "Invalid JSON",
+    "raw": "```json\n{\n  \"demographics\": {\n    \"name\": \"TAMPULA IKKHANA\",\n    \"sex\": \"Male\",\n    \"age\": {\n      \"years\": 2,\n      \"months\": 0,\n      \"days\": 0,\n      \"hours\": 0\n    }\n  },\n  \"vitals\": {\n    \"date_of_death\": \"04/12/2025\",\n    \"time_of_death\": \"7:24 AM\"\n  },\n  \"lab_results\": {},\n  \"medications\": {},\n  \"clinical\": {\n    \"cause_of_death\": \"ARDS (Septic Shock)\",\n    \"immediate_cause\": \"ARDS (Septic Shock)\",\n    \"antecedent_cause\": \"Hypoproteinemia, Refractory Hypokalemia, Septic Shock, Ventricular Septal Defect, JVP PA Banding\",\n    \"manner_of_death\": \"Natural\",\n    \"how_injury_occurred\": \"Natural\"\n  },\n  \"procedures\": {},\n  \"others\": {\n    \"hospital\": \"Krishna Institute of Medical Sciences Ltd.\",\n    \"ward\": \"PICO\",\n    \"medical_attendant\": \"Prathik\",\n    \"date_of_verification\": \"04/12/2025\"\n  }\n}\n```"
+}

@@ -1,0 +1,804 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis.",
+                "procedure_notes": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "result": "17.1",
+                            "normal_range": "12-15",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCV",
+                            "result": "52.0",
+                            "normal_range": "36-46",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "RBC",
+                            "result": "5.9",
+                            "normal_range": "4.7-5.9",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "WBC",
+                            "result": "12,240",
+                            "normal_range": "4,000-10,000",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "N/L/E/M",
+                            "result": "1/1/0/0"
+                        },
+                        {
+                            "name": "Platelets",
+                            "result": "31",
+                            "normal_range": "150-450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "ESR",
+                            "result": "1.15"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "result": "85",
+                            "normal_range": "70-110",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Urea",
+                            "result": "4.7",
+                            "normal_range": "3.5-7.5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "result": "0.23",
+                            "normal_range": "0.6-1.2",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Sodium",
+                            "result": "141.4",
+                            "normal_range": "135-145",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Potassium",
+                            "result": "5.1",
+                            "normal_range": "3.5-5.5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "result": "106.8",
+                            "normal_range": "98-106",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "result": "1.8",
+                            "normal_range": "0.3-1.2",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "result": "0.3",
+                            "normal_range": "0-0.3",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Indirect bilirubin",
+                            "result": "1.5",
+                            "normal_range": "0.3-1.2",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "result": "0",
+                            "normal_range": "0-40",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "result": "0",
+                            "normal_range": "0-40",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Alk Phosphatase",
+                            "result": "0",
+                            "normal_range": "0-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "result": "75",
+                            "normal_range": "65-80",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Albumin",
+                            "result": "4",
+                            "normal_range": "3.5-5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Globulin",
+                            "result": "3",
+                            "normal_range": "2-3",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CPK-MB",
+                            "result": "0",
+                            "normal_range": "0-1",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Trop-I",
+                            "result": "0",
+                            "normal_range": "0-0.04",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Trop-T",
+                            "result": "0",
+                            "normal_range": "0-0.04",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FDP",
+                            "result": "0",
+                            "normal_range": "0-0.5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "IL-6",
+                            "result": "0",
+                            "normal_range": "0-5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CRP",
+                            "result": "0",
+                            "normal_range": "0-5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "D Dimer",
+                            "result": "0",
+                            "normal_range": "0-0.5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "LDH",
+                            "result": "0",
+                            "normal_range": "0-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCT",
+                            "result": "0",
+                            "normal_range": "0-1",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Fibrinogen",
+                            "result": "0",
+                            "normal_range": "2-4",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SAg",
+                            "result": "0",
+                            "normal_range": "0-0.1",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Anti-HCV",
+                            "result": "Non reactive"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "26/11/13",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        }
+                    ]
+                },
+                {
+                    "date": "27/11/13",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "7.2"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "21.9"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "18.7"
+                        },
+                        {
+                            "name": "N/L/E/M",
+                            "value": "0/0.3"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "145000"
+                        },
+                        {
+                            "name": "ESR",
+                            "value": "50/000"
+                        },
+                        {
+                            "name": "MP Smear",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Dengue IgM",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Para F/V",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Ca",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Mg",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PO4",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "INR",
+                            "value": "0.96"
+                        },
+                        {
+                            "name": "APTT-Test",
+                            "value": "180 Sec"
+                        },
+                        {
+                            "name": "Control",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PT",
+                            "value": "12.7 Sec"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "11.3"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.62"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "116"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "9"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "100"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "value": "13.3"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "value": "2.7"
+                        },
+                        {
+                            "name": "Indirect bilirubin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "2.8"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Alk. Phosphatase",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Albumin",
+                            "value": "2.8"
+                        },
+                        {
+                            "name": "Globulin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CPK",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CPK-MB",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Trop-I",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Trop-T",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "FDP",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "IL-6",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "D Dimer",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "LDH",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PCT",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Fibrinogen",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "HIV-I&II",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "HBsAg",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Anti-HCV",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Ferritin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "C/S",
+                            "value": "Blood"
+                        },
+                        {
+                            "name": "Urine",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "ET",
+                            "value": "Non reactive"
+                        }
+                    ]
+                },
+                {
+                    "date": "28/11/13",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "7.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "9.1"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "24.0"
+                        },
+                        {
+                            "name": "N/L/E/M",
+                            "value": "0/0.4"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "24500"
+                        },
+                        {
+                            "name": "ESR",
+                            "value": "55/000"
+                        },
+                        {
+                            "name": "MP Smear",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Dengue IgM",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Para F/V",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Ca",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Mg",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PO4",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "INR",
+                            "value": "0.96"
+                        },
+                        {
+                            "name": "APTT-Test",
+                            "value": "145 Sec"
+                        },
+                        {
+                            "name": "Control",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PT",
+                            "value": "12.7 Sec"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "11.6"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.50"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "116"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "9"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "100"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "value": "13.3"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "value": "2.7"
+                        },
+                        {
+                            "name": "Indirect bilirubin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "2.8"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Alk. Phosphatase",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Albumin",
+                            "value": "2.8"
+                        },
+                        {
+                            "name": "Globulin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CPK",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CPK-MB",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Trop-I",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Trop-T",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "FDP",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "IL-6",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "D Dimer",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "LDH",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PCT",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Fibrinogen",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "HIV-I&II",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "HBsAg",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Anti-HCV",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Ferritin",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "C/S",
+                            "value": "Blood"
+                        },
+                        {
+                            "name": "Urine",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "ET",
+                            "value": "Non reactive"
+                        }
+                    ]
+                },
+                {
+                    "date": "29/11/13",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.4"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "3.99"
+                        },
+                        {
+                            "name": "N/L/E/M",
+                            "value": "0/0.4"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "90570"
+                        },
+                        {
+                            "name": "ESR",
+                            "value": "55/000"
+                        },
+                        {
+                            "name": "MP Smear",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Dengue IgM",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Para F/V",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Ca",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "Mg",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "PO4",
+                            "value": "Non reactive"
+                        },
+                        {
+                            "name": "INR",
+                            "value": "0.96"
+                        },
+                        {
+                            "name": "APTT-Test",
+                            "value": "145 Sec"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "01-01-2023",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "01-01-2023",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Anjaneyulu Mutyala",
+                "age_gender": "57Y(s) 5M(s) 7D(s)/Male",
+                "ip_no": "IPSE2526032000",
+                "umr_no": "UMR0001283702",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "MICU-II/L-5DCCW/L-5DCCW6",
+                "address": "TARNAKA",
+                "mobile_no": "9885091800",
+                "admission_date": "01-12-2025 07:09",
+                "death_date_time": "12-12-2025 10:57"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "HTN, Uncontrolled DM LRTI x 10 days (01/12/2025) CAD - ACS - PWMI VT/VF → 200J → 8 cycles of CPR → ROSC S/p Cardiac arrest S/p emergency Mechanical ventilation Cardiogenic shock Severe lactic acidosis CAG (01/12/2025) Two vessel disease + Branch vessel disease IABP Assisted PTCA stent to Proximal LCX 3.5 x 23mm ORSIRO DES (LOT : 04251832) : 01/12/2025 (5/12/2025) Tracheostomy under GA acute kidney injury Hypoxic Ischemic Encephalopathy"
+            },
+            "clinical_information": {
+                "chief_complaints": "C/o chest discomfort since morning, LRTI since 10 days.",
+                "present_history": "Patient is a known case of DM, HTN. Presented with complaints of chest discomfort this morning for which he was brought into emergency, diagnosed with CAD - ACS - Post wall MI, VT/VF → 8 cycles → ROSC of CPR. S/p Cardiac arrest, S/p Mechanical ventilation, severe lactic acidosis. Admitted here for evaluation and"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

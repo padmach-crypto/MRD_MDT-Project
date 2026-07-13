@@ -1,0 +1,267 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of CDAD found at KIMS Hospital."
+            },
+            "cause_of_death": {
+                "immediate": "Respiratory failure, Cardiac arrest",
+                "antecedent": "Acute kidney injury",
+                "underlying": "CAD-Posterior wall MI ventricular fibrillation"
+            },
+            "death_summary": {
+                "death_declared_on": "04-12-2025",
+                "death_declared_time": "07:24"
+            },
+            "course_in_hospital": "After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Ventil-CAPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium",
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+, No organomegaly",
+                "cns": "NAD"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "iabp_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [
+        {
+            "date": "19/10/23",
+            "sign_in": {
+                "time": "09:00",
+                "patient_confirmed_identity": "Yes",
+                "patient_confirmed_site": "Yes",
+                "patient_confirmed_procedure": "Yes",
+                "patient_confirmed_consent": "Yes",
+                "surgeon_confirmed_marking": "Yes",
+                "anaesthetist_confirmed_completeness": "Yes",
+                "anaesthetist_confirmed_pulse_oximeter": "Yes",
+                "anaesthetist_confirmed_following": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_aspiration_risk": "No",
+                "risk_of_blood_loss": "No",
+                "diathermy_pad_electrosurgical": "No",
+                "surgical_profile_virology": "No",
+                "warmers_present": "Yes",
+                "hair_removal_checked": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introductions_confirmed": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_patient": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_site": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_procedure": "Yes",
+                "surgeon_reviewed_critical_steps": "Yes",
+                "anaesthesia_team_reviewed_concerns": "Yes",
+                "nursing_team_confirmed_sterility": "Yes",
+                "antibiotic_prophylaxis_given": "No",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "12:00",
+                "procedure_name_recorded": "Yes",
+                "instrument_sponge_needle_counts_correct": "Yes",
+                "specimen_labelling_confirmed": "Yes",
+                "equipment_problems_addressed": "Yes",
+                "surgeon_anaes_nurse_reviewed_recovery_concerns": "Yes"
+            },
+            "surgeon_name": "Dr. Anil Kumar",
+            "anaesthetist_name": "Dr. Naveen",
+            "nurse_coordinator_name": "Sridhar"
+        }
+    ],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [
+        {
+            "vitals": {
+                "bp": "90/42",
+                "pulse": "92",
+                "respiratory_rate": "30",
+                "spo2": "97",
+                "temperature": "98.2"
+            },
+            "checklist": [
+                {
+                    "item_no": 1,
+                    "description": "Preoperative preparation documented",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 2,
+                    "description": "Vital Signs Recorded",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 3,
+                    "description": "AM Care / Sponge / Level of Consciousness",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 4,
+                    "description": "Urinary Output Amount / Time / On Catheter",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 5,
+                    "description": "Enema / Bowel wash / Laxatives",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 6,
+                    "description": "Pre-op medication given",
+                    "status": "No"
+                },
+                {
+                    "item_no": 7,
+                    "description": "Skin preparation",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 8,
+                    "description": "NBM",
+                    "status": "Yes",
+                    "time": "2am"
+                },
+                {
+                    "item_no": 9,
+                    "description": "Consent for surgery",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 10,
+                    "description": "Marking of site",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 11,
+                    "description": "Patient UHID/IP number & band numbers identification",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 12,
+                    "description": "Medication profile on chart",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 13,
+                    "description": "Allergies",
+                    "status": "No"
+                },
+                {
+                    "item_no": 14,
+                    "description": "Dentures/Partial Plates on chart",
+                    "status": "No"
+                },
+                {
+                    "item_no": 15,
+                    "description": "Hearing aids",
+                    "status": "No"
+                },
+                {
+                    "item_no": 16,
+                    "description": "False eye (L/R)",
+                    "status": "No"
+                },
+                {
+                    "item_no": 17,
+                    "description": "Prosthesis removed",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 18,
+                    "description": "Jewellery/other metal removed",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 19,
+                    "description": "High risk Consent",
+                    "status": "No"
+                },
+                {
+                    "item_no": 20,
+                    "description": "Blood requirement",
+                    "status": "Yes",
+                    "details": "3PCU 2 confirm by 2FFP Balakrishna"
+                },
+                {
+                    "item_no": 21,
+                    "description": "X Rays, CT Scan & MRI film sent",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 22,
+                    "description": "Total no. of films sent to OT",
+                    "status": "Yes",
+                    "details": "0 CT 0 MRI 1 X RAY"
+                },
+                {
+                    "item_no": 23,
+                    "description": "PAC Done",
+                    "status": "Yes"
+                }
+            ],
+            "done_by": "Maniske",
+            "done_by_date_time": "19/11/25",
+            "handed_over": "Sowmya",
+            "handed_over_date_time": "19/11/25"
+        }
+    ],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

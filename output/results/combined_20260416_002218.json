@@ -1,0 +1,130 @@
+[
+    {
+        "image_name": "KIMSCSF73",
+        "data": {
+            "demographics": {
+                "name": "TAMPULA IKKHANA",
+                "age": "2 years",
+                "gender": "Male",
+                "uhid": "9835056590",
+                "doctor": "Dr PRATHIK",
+                "hospital": "Krishna Institute of Medical Sciences Ltd"
+            },
+            "vitals": {},
+            "lab_results": {},
+            "medications": {},
+            "clinical": {
+                "diagnosis": "ARDS, Septic Shock",
+                "complaints": "Asthma",
+                "cause_of_death": "ARDS, Septic Shock"
+            },
+            "procedures": {},
+            "others": {
+                "ward": "PICO",
+                "date_of_death": "04/12/2025",
+                "time_of_death": "7:24 A.M.",
+                "cause_of_death": "ARDS, Septic Shock",
+                "antecedent_cause": "Hypoproteinemia, Refractory Hypokalemia, Septic Shock, Ventricular Septal Defect, JVP PA Banding",
+                "manner_of_death": "Natural",
+                "how_injury_occurred": "",
+                "pregnancy_associated": "No",
+                "body_handover_to": "Patient's Mother",
+                "signature": "Dr PRATHIK",
+                "date_of_verification": "04/12/2025"
+            }
+        }
+    },
+    {
+        "image_name": "04122025 1154AM",
+        "data": {
+            "demographics": {
+                "patient_name": "BABY GIRL TAMPULA IKSHANA",
+                "age": "2Y",
+                "gender": "FEMALE",
+                "uhid": "MRSE2526055129",
+                "doctor": "ANIL KUMAR.D",
+                "hospital": "KIMS"
+            },
+            "vitals": {
+                "bp": "",
+                "pulse": "",
+                "temperature": "",
+                "spo2": ""
+            },
+            "lab_results": {
+                "hb": "",
+                "wbc": "",
+                "platelets": "",
+                "glucose": ""
+            },
+            "medications": {
+                "inj_kcl_1_6_ml_correction_given": "",
+                "inj_meropenum_iv_given": "",
+                "inj_paracetomal_iv_given": "",
+                "inj_pantoprazole_iv_given": "",
+                "inj_fluconazole_iv_given": ""
+            },
+            "clinical": {
+                "diagnosis": "",
+                "complaints": "",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgeries": ""
+            },
+            "others": {
+                "date": "28/11/2025",
+                "time": "07:00",
+                "notes": "MONITERED THE VITALS AND RECORED POST OPERTIVE CARDIAC THEROIC CHART, GRBS CHECKED, ET OS SUCTION DONE, ABG REPORT COLLCTED, INJ KCL 1.6 ML CORRECTION GIVEN, RT POSITION CHECKED, RT FEEDS 12 ML GIVEN ADDED PROTEIN POWDER, LIMB EXCRESES DONE, MGSO4 APPLIED LEG AND HAND, ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER, CASE HAND OVER GIVEN TO RN AARTHI"
+            }
+        }
+    },
+    {
+        "image_name": "Patint NameBabyGTAMPULAIKSHANAIPPSE2528030060 MRSE2525055129",
+        "data": {
+            "demographics": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age": "2Y",
+                "gender": "FEMALE",
+                "uhid": "MRSE2526055129",
+                "doctor": "Anil Kumar, D",
+                "hospital": "KIMS"
+            },
+            "vitals": {
+                "bp": "",
+                "pulse": "",
+                "temperature": "",
+                "spo2": ""
+            },
+            "lab_results": {
+                "hb": "",
+                "wbc": "",
+                "platelets": "",
+                "glucose": ""
+            },
+            "medications": {
+                "inj_meropenum": "IV",
+                "inj_pantoprazole": "IV",
+                "inj_paracetamol": "IV",
+                "inj_colistian": "IV"
+            },
+            "clinical": {
+                "diagnosis": "",
+                "complaints": "",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgeries": ""
+            },
+            "others": {
+                "ns_room": "B3 7TH PAEDIATRIC CTICU",
+                "wing": "WING/PCTICU/BED-3",
+                "ip_number": "IPSE2526030060",
+                "date": "30/11/2025",
+                "time": "07:00AM",
+                "nurse": "Vanaja",
+                "notes": "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART, ET OS SUCTION DONE, RT POSITION CHECKED, RT FEEDS 12 ML GIVEN, GRBS CHECKED, ADMINISTRATION THE MEDICATION THE MEDICATION ASA PER DOCTOR ORDER, INJ MEROPENUM IV GIVEN, INJ PANTOPRAZOLE IV GIVEN, INJ PARACETOMAL IV GIVEN, INJ COLISTIAN IV GIVEN, PENDING NILL, CASE HAND OVER GIVEN TO RN INDHUJA"
+            }
+        }
+    }
+]

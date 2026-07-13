@@ -1,0 +1,1163 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "age_gender": "65Y(s) 10M(s) 12D(s)/Female",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "doctor_name": "DR. PRAVEEN KUMAR KULKARNI",
+                "primary_consultant": "DR. PRAVEEN KUMAR KULKARNI",
+                "specialization": "INTERNAL MEDICINE/GENERAL MEDICINE",
+                "ward_room_bed": "TWIN SHARING/9075/9075-A",
+                "address": "H.NO-2-4/1 RAJAPET(V)& (M)",
+                "mobile_no": "9290731624",
+                "admission_date": "29-12-2025 15:38",
+                "death_date_time": "31-12-2025 05:08"
+            },
+            "consultants": [
+                {
+                    "name": "DR. PRAVEEN KUMAR KULKARNI",
+                    "specialization": "MBBS, DNB(Internal Medicine, CCEBDM)",
+                    "role": "Senior Consultant Internal Medicine Specialist"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Sepsis with Septic shock\nAcute kidney injury with severe metabolic acidosis\nAcute liver failure\nThrombocytopenia\nMetastatic Carcinoma of cervix S/P Chemotherapy and radiotherapy\nHypoechoic lesions liver - likely metastasis"
+            },
+            "clinical_information": {
+                "chief_complaints": "Associated with severe abdominal pain since 3 days Progressive associated with dark coloured with noticed yellowish discolouration of eyes since 3 days No h/o fever, cough, chest pain.",
+                "present_history": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning. Assocaledwthsevereabdominalpain'snce3days Progresseasscaldth darkcoore.nocdye$hdscolouratonofysncdays No.ho fever.coughchespain",
+                "past_history": "HTN"
+            },
+            "on_examination": {
+                "pulse_rate": "90/min",
+                "respiratory_rate": "20/min",
+                "blood_pressure": "100/60mmHg",
+                "spo2": "90% AT RA",
+                "temperature": "97.8°F",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft.",
+                "cns": "No FND"
+            },
+            "course_in_hospital": "Patient came to the hospital with above mentioned complains, admitted, appropriate investigations sent and started on Sodium bicarbonate infusion, pantop, meropenem, zofe, NAC, udliv, IV fluids and other supportive management. Investigations done showed 2D echo -NO RWMA, good LV function, EF 60%. IVC normal respiratory variation. USG abdomen done showed multiple hypoechoic hepatic lesions involving both lobes - likely metastasis, left renal calculi with PUJ calculus causing severe left hydronephrosis and parenchymal thinning, advised CECT abdomen in view of further management. Patient was kept on Norad infusion in view of septic shock. CRP 5.2 mg/dl, total bilirubin - 16.9, ALP 206, AST 759, serum creatinine - 3.2 mg/dl, urea 76, sodium 125, potassium 6.4, chloride 90.6, ABG suggestive of severe metabolic acidosis, CUE - 30 to 50 RBC /hpf, INR 1.69, Hb 12.8 g%, WBC 17080 cells/cumm, platelets 70000. Tab Heptral, maxiliv, nefrosave and nodosis were added to the treatment chart. Patient condition and very poor prognosis have been clearly explained to the patient attenders. Patient attenders then opted for DNI/DNR/ DNE status, by which no escalation of treatment to be done and opted for comfort care. The consequences of DNI/DNR/DNE were clearly explained to the patient attenders- no CPR in case of sudden cardiac arrest, no intubation, no ventilatory support, no dialysis. Even after explaining the consequences patient attenders continued DNI/DNR/DNE status. On 30/12/25 at 11 PM patient developed sudden bradycardia, hypotension even on inotropic support. No CPR and resuscitative measures done in view of DNI/DNR/DNE status. Patient was then declared dead with Flat line on ECG at 5.08 AM on 31/12/25"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "ip_no": "EBW",
+                "umr_no": "PSE2526035726",
+                "ward": "EBW"
+            },
+            "doctor_notes": [
+                {
+                    "date": "29/12/29",
+                    "time": "3:45pm",
+                    "raw_note": "DNI/DNR/DNE CONSENT. Patient attenders have been clearly explained & in their own language, the patient present condition with known progressive carcinoma of cervix with Grade 4 SOB, tachypnea, severe metabolic acidosis, AKI sepals, need for ICU colnusia urgent hemodialysis, sos intubation risk of sudden cardiac arrest. They understand the same and give consent for DNI/DNR (Do not intubate/Do not resuscitate), No ICU shift, hemodialysis and opt for comfort care and symptomatic medical management in the ER ward.",
+                    "other_notes": "Ward: Bhaw, Relation: Son, Signature: Dr. Ashwini"
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "20-echo",
+                    "raw_note": "20-echo Bb\nNO ROME\nGood iv function?\nGrade II w/o 38-60%\nSclerotic A\nMild mr lte leah\nPrsp. 45mmHg\nNo pe lot\nIve O\nmakesly"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Sc Masani",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "KIMS/C.SIF-114",
+                "ward": "ERW"
+            },
+            "doctor_notes": [
+                {
+                    "date": "30/07/2019",
+                    "time": "9 am",
+                    "raw_note": "Ultrasound Abdomen\n18.3cm, enlarged in size & Heterogenous echotexture. Show multiple hypochoric lesion in both lobes of the liver. Largest measuring 34 x 31mm in segment VIII. No HCC. Not vascular (? contracted)\nPV - Normal\nPancreas - Normal\nSpleen - 7.3, Normal\nRK - 11 x 3.3cm, Normal size, echotexture & CBD preserved.\nLK - 14 x 7.5cm, Fuzzy in size, severe hydronephrosis is seen with thinned out renal parenchyma. It shows multiple calculi (approx. Measuring 8mm in Medialysis Pelvis & ureteric junction).\nUterus - Not visualized\nOvary - Not visualized\nAlso the free fluid in pelvis & peritoneal cavity\nImp: 1) Multiple Hypochoric hepatic lesions involving both lobes - Likely Mets\n2) Left renal calculi with pus calculi causing severe left hydronephrosis & parenchymal thinning.\nAd - Correlation with CECT abdomen for further workup."
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "30/12/25",
+                    "time": "8:25am",
+                    "consultants": [
+                        "Dr Ashreen",
+                        "Dr Provan"
+                    ],
+                    "raw_note": "Clslb Dr Ashun il Dr Pioyankh A- Bgte aock. Att swere malole aedr Jawnole. No wei 6s adoie ALP4388(1) I,son iwod @smb Bigub inwini@sonul #$7+ 759(M) Consoccisy 12s/4g/r0 t Aibrel PR85bp HCO3- 13:9 Bp-aoleo on Nowd! CUe--54R3q/ @Sml RT205 RR-321 Spoy-10g /on kio l Monan CRBS",
+                    "diagnosis": [
+                        "Septic shock",
+                        "AKI",
+                        "Severe metabolic acidosis",
+                        "Jaundice"
+                    ],
+                    "vitals": {
+                        "heart_rate": "85 bpm",
+                        "blood_pressure": "90/60",
+                        "spo2": "100%",
+                        "respiratory_rate": "22 lpm"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.4",
+                            "hco3": "13.9"
+                        }
+                    ],
+                    "inotropes_infusions": [
+                        {
+                            "drug": "Norad",
+                            "dose": "@5ml/h"
+                        }
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Colistin",
+                            "day": "D10",
+                            "notes": "Infusion"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "CRP",
+                            "value": "52 (T)"
+                        },
+                        {
+                            "test": "TB",
+                            "value": "16.9-15.4/ks"
+                        },
+                        {
+                            "test": "ALP",
+                            "value": "388 (T)"
+                        },
+                        {
+                            "test": "ALT",
+                            "value": "206 (T)"
+                        },
+                        {
+                            "test": "AST",
+                            "value": "759 (T)"
+                        },
+                        {
+                            "test": "Creat",
+                            "value": "3.2 (T)"
+                        },
+                        {
+                            "test": "Urea",
+                            "value": "76"
+                        },
+                        {
+                            "test": "Na",
+                            "value": "K"
+                        },
+                        {
+                            "test": "12s/6.4/90"
+                        },
+                        {
+                            "test": "pH",
+                            "value": "7.4"
+                        },
+                        {
+                            "test": "HCO3",
+                            "value": "13.9"
+                        },
+                        {
+                            "test": "CUE",
+                            "value": "30-50RBC/hpf"
+                        },
+                        {
+                            "test": "PT",
+                            "value": "20.5"
+                        },
+                        {
+                            "test": "INR",
+                            "value": "1.69"
+                        },
+                        {
+                            "test": "CBP",
+                            "value": "12.8/1.7/080/700"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "No fever, splenomegaly, jaundice"
+                    ],
+                    "treatment_plan": [
+                        "Continue Norad infusion",
+                        "Stop",
+                        "Monitor CRBS D10 Infusion",
+                        "Tab HEPTERAL Young PO Bn"
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "umr_no": "IPSE2526035726"
+            },
+            "doctor_notes": [
+                {
+                    "date": "30/12/15",
+                    "raw_note": "- Tab MARILIV 500mg PO BD\n- Tab NEFROSAVE PO BD\n- Tab NOPOSIS SOCry PO TID\n- CBP, LFT, RFT-Tlm\nShift to 9075a.\nRepeat ABC.",
+                    "antibiotics": [
+                        {
+                            "drug": "MARILIV",
+                            "day": "500mg",
+                            "notes": "PO BD"
+                        },
+                        {
+                            "drug": "NEFROSAVE",
+                            "notes": "PO BD"
+                        },
+                        {
+                            "drug": "NOPOSIS",
+                            "day": "SOCry",
+                            "notes": "PO TID"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "CBP, LFT, RFT",
+                            "value": "Tlm"
+                        }
+                    ],
+                    "other_notes": "Shift to 9075a.\nRepeat ABC."
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "30/08/2023",
+                    "time": "9:45 PM",
+                    "consultants": [
+                        "Dr Kaushal",
+                        "Dr P K"
+                    ],
+                    "raw_note": "Cox rewived\nPain abdomen\nNo Fever Spike\nO/E\nPt conscious, coherent\nTemp: 98F\nBP: 160/90\nPulse: 98\nSpO2: 98%\nCVP: 12\nHR: 80\nPA: Soft, LLQ turbidity\nPlan",
+                    "vitals": {
+                        "heart_rate": "80",
+                        "blood_pressure": "160/90",
+                        "spo2": "98%",
+                        "temperature": "98F"
+                    }
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Iqbal",
+                "ip_no": "35726",
+                "umr_no": "25260",
+                "ward": "A"
+            },
+            "doctor_notes": [
+                {
+                    "date": "31/12/25",
+                    "time": "5:30 am",
+                    "raw_note": "DEATH NOTES\nPatient developed severe abdominal pain and hypotension at 11pm of 30/12/25 and was managed with IV analgesia for pain and inotrope support was increased. I.V.O hypotension. Patient percutently had hypotension despite of maximal inotrope support followed by non recordable blood pressure and pulse. No attempt for CPR was made in view of DNI/DNR/DNE consent given by the attenders. Patient was declared dead with a flatline ECG @ 6:08 am of on 31/12/25"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "DRUG PRESCRIPTION RECORD",
+                    "parameters": [
+                        {
+                            "name": "Drug",
+                            "result": "Lasix"
+                        },
+                        {
+                            "name": "Dose",
+                            "result": "20mg"
+                        },
+                        {
+                            "name": "Route",
+                            "result": "IV"
+                        },
+                        {
+                            "name": "Date/Time",
+                            "result": "20/05/2023 8pm"
+                        },
+                        {
+                            "name": "Administered by",
+                            "result": "Dr Ashwin"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "REGULAR PRESCRIPTIONS",
+                    "parameters": [
+                        {
+                            "name": "Dose"
+                        },
+                        {
+                            "name": "Route"
+                        },
+                        {
+                            "name": "Start Date"
+                        },
+                        {
+                            "name": "Frequency"
+                        },
+                        {
+                            "name": "Duration"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "29/12/15 09:10",
+                    "parameters": [
+                        {
+                            "name": "pH",
+                            "result": "7.38"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "38",
+                            "unit": "mmHg",
+                            "normal_range": "35-45",
+                            "status": "high"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "80",
+                            "unit": "mmHg",
+                            "normal_range": "70-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SaO2",
+                            "result": "98",
+                            "unit": "%",
+                            "normal_range": "95-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCO3",
+                            "result": "24",
+                            "unit": "mmol/L",
+                            "normal_range": "22-28",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "BE",
+                            "result": "-2",
+                            "unit": "mmol/L",
+                            "normal_range": "-2 to +2",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE",
+                            "result": "-2",
+                            "unit": "mmol/L",
+                            "normal_range": "-2 to +2",
+                            "status": "low"
+                        },
+                        {
+                            "name": "pwy",
+                            "result": "."
+                        }
+                    ],
+                    "impression": "Metabolic acidosis with respiratory compensation."
+                },
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "date_time": "29/12/15",
+                    "parameters": [
+                        {
+                            "name": "WBC COUNT",
+                            "result": "10",
+                            "unit": "x10^3/µL",
+                            "normal_range": "4-10",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "RBC COUNT",
+                            "result": "4.5",
+                            "unit": "x10^12/µL",
+                            "normal_range": "4.5-5.5",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HGB",
+                            "result": "13",
+                            "unit": "g/dL",
+                            "normal_range": "12-16",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCT",
+                            "result": "39",
+                            "unit": "%",
+                            "normal_range": "36-46",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "MCV",
+                            "result": "80",
+                            "unit": "fL",
+                            "normal_range": "80-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "MCH",
+                            "result": "27",
+                            "unit": "pg",
+                            "normal_range": "27-32",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "MCHC",
+                            "result": "33",
+                            "unit": "g/dL",
+                            "normal_range": "32-36",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "RDW",
+                            "result": "14",
+                            "unit": "%",
+                            "normal_range": "11-15",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PLT COUNT",
+                            "result": "250",
+                            "unit": "x10^3/µL",
+                            "normal_range": "150-400",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "RADIOLOGY SERVICES",
+                    "parameters": [
+                        {
+                            "name": "USG abdomen",
+                            "result": "29/12/25"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "COMPUTERISED E.C.G. & 2D ECHO & TMT",
+                    "parameters": [
+                        {
+                            "name": "ECG",
+                            "result": "29/12/25"
+                        },
+                        {
+                            "name": "2D echo",
+                            "result": "29/12/25"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "OTHER SERVICES"
+                },
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "date_time": "29-12-19",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "result": "12.8"
+                        },
+                        {
+                            "name": "PCV",
+                            "result": "35.4"
+                        },
+                        {
+                            "name": "RBC",
+                            "result": "3.83"
+                        },
+                        {
+                            "name": "WBC",
+                            "result": "17.08"
+                        },
+                        {
+                            "name": "N/L/E/M"
+                        },
+                        {
+                            "name": "Platelets",
+                            "result": "70000"
+                        },
+                        {
+                            "name": "ESR"
+                        },
+                        {
+                            "name": "MP (Smear)"
+                        },
+                        {
+                            "name": "Dengue IgM"
+                        },
+                        {
+                            "name": "Para F/V"
+                        },
+                        {
+                            "name": "Ca"
+                        },
+                        {
+                            "name": "Mg"
+                        },
+                        {
+                            "name": "PO4"
+                        },
+                        {
+                            "name": "INR"
+                        },
+                        {
+                            "name": "APTT - Test"
+                        },
+                        {
+                            "name": "Control"
+                        },
+                        {
+                            "name": "RBS (Glucose)"
+                        },
+                        {
+                            "name": "PT"
+                        },
+                        {
+                            "name": "Urea",
+                            "result": "76.01"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "result": "3.26"
+                        },
+                        {
+                            "name": "Sodium",
+                            "result": "135.04"
+                        },
+                        {
+                            "name": "Potassium",
+                            "result": "6.4"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "result": "90.6"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "result": "16.9"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "result": "15%"
+                        },
+                        {
+                            "name": "Indirect bilirubin",
+                            "result": "1.5"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "result": "20.6"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "result": "76.9"
+                        },
+                        {
+                            "name": "Alk Phosphatase",
+                            "result": "58.8"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "result": "7.4"
+                        },
+                        {
+                            "name": "Albumin",
+                            "result": "3.5"
+                        },
+                        {
+                            "name": "Globulin",
+                            "result": "3.9"
+                        },
+                        {
+                            "name": "CPK"
+                        },
+                        {
+                            "name": "CPK - MB"
+                        },
+                        {
+                            "name": "Trop - I"
+                        },
+                        {
+                            "name": "Trop - T"
+                        },
+                        {
+                            "name": "FDP"
+                        },
+                        {
+                            "name": "IL-6"
+                        },
+                        {
+                            "name": "CRP",
+                            "result": "5.20"
+                        },
+                        {
+                            "name": "D Dimer"
+                        },
+                        {
+                            "name": "LDH"
+                        },
+                        {
+                            "name": "PCT"
+                        },
+                        {
+                            "name": "Fibrinogen"
+                        },
+                        {
+                            "name": "HIV - I & II"
+                        },
+                        {
+                            "name": "Hbs Ag"
+                        },
+                        {
+                            "name": "Anti - HCV"
+                        },
+                        {
+                            "name": "Ferritin"
+                        },
+                        {
+                            "name": "C/S"
+                        },
+                        {
+                            "name": "Blood"
+                        },
+                        {
+                            "name": "Urine"
+                        },
+                        {
+                            "name": "ET"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ECG",
+                    "date_time": "31/12/2025 05:08:06 AM",
+                    "parameters": [
+                        {
+                            "name": "Rate",
+                            "result": "0"
+                        },
+                        {
+                            "name": "PR",
+                            "result": "0"
+                        },
+                        {
+                            "name": "QRS",
+                            "result": "0"
+                        },
+                        {
+                            "name": "T",
+                            "result": "0"
+                        },
+                        {
+                            "name": "Lead",
+                            "result": "Standard Placement"
+                        },
+                        {
+                            "name": "AXIS",
+                            "result": "-"
+                        },
+                        {
+                            "name": "Unconfirmed Diagnosis",
+                            "result": "Unconfirmed Diagnosis"
+                        }
+                    ],
+                    "impression": "Age not entered, assumed to be 50 years old for purpose of ECG interpretation. Uncertain rhythm: review... rhythm measurements incomplete. No further analysis is attempted not enough leads could be measured. Missing lead(s) aVR,V1,V2,V3,V5,V6"
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "ip_no": "IPSE256005/25",
+                "age_gender": "65 years Female",
+                "doctor_name": "Dr. KULAKARNI",
+                "department": "DM"
+            },
+            "grbs_readings": [
+                {
+                    "sno": "1",
+                    "date": "20-01-2023",
+                    "time": "09:00",
+                    "grbs_value": "91.3",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "20-01-2023",
+                    "time": "09:00",
+                    "grbs_value": "33.0",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "20-01-2023",
+                    "time": "09:00",
+                    "grbs_value": "36.2",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "20-01-2023",
+                    "time": "09:00",
+                    "grbs_value": "19.6",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-02-2025",
+                    "time": "15:34:16",
+                    "grbs_value": "81",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. PRABHAVEN KUMAR KULAKARNI",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "31-12-2025",
+                    "time": "05:08:06 AM",
+                    "grbs_value": "",
+                    "diet": "",
+                    "meal_status": "",
+                    "informed_to": "",
+                    "urine_sugar": "",
+                    "ketones": "",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29.12.2025",
+                    "time": "15:31:16",
+                    "grbs_value": "81",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. KULAKARNI",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Sinus rhythm with marked sinus arrhythmia Otherwise normal ECG",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                }
+            ],
+            "total_readings": 7
+        }
+    ],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs.LAXSHMSOMASAN",
+                "age": "64m",
+                "sex": "Female",
+                "ward": "ERU"
+            },
+            "counselling_entries": [
+                {
+                    "date": "30/12/25",
+                    "time": "6pm",
+                    "information_provided": "Caj Pen 40mg, Caj Emeset 4mg, Caj Meropenem 500mg, Caj NAC 600mg. Explained and gave to patient.",
+                    "to_whom": "Explained to patient",
+                    "counselor_name": "P"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "ward": "E02"
+            },
+            "counselling_entries": [
+                {
+                    "information_provided": "Yes",
+                    "to_whom": "PK"
+                },
+                {
+                    "information_provided": "No"
+                },
+                {
+                    "information_provided": "No"
+                },
+                {
+                    "information_provided": "No"
+                },
+                {
+                    "information_provided": "Yes"
+                }
+            ]
+        },
+        {
+            "counselling_entries": [
+                {
+                    "information_provided": "1. Patients and Family are educated about the discharge medicine"
+                },
+                {
+                    "information_provided": "2. Patients and Family are educated and counselled about diet and nutrition"
+                },
+                {
+                    "information_provided": "3. Patient and family members are explained about discharge process"
+                },
+                {
+                    "information_provided": "4. Patients and family members are explained home exercises"
+                },
+                {
+                    "information_provided": "5. Nursing Discharge counselling points"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "diagnosis": "PSE2526035726",
+                "surgery": "Dr. Praveen Kumar Kulkarni"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "22/11 8:00pm",
+                    "drug_name": "INJ. MAGNESIUM",
+                    "dose": "1gm",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 8:15pm",
+                    "drug_name": "NEB. DUBIGON",
+                    "dose": "30mg",
+                    "route": "Po",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 6:00pm",
+                    "drug_name": "INJ. HYDROCORT.",
+                    "dose": "200mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 6:30pm",
+                    "drug_name": "INJ. 25% DEXTROSE + INSULIN 1000U",
+                    "dose": "1U",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 6:45pm",
+                    "drug_name": "INJ. CALCIUM",
+                    "dose": "10ml",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 7:00pm",
+                    "drug_name": "APHIND PO",
+                    "dose": "1gm",
+                    "route": "W",
+                    "doctor_signature": "Ashrian",
+                    "administered_by": "Kishne"
+                },
+                {
+                    "date_time": "22/11 7:00pm",
+                    "drug_name": "INJ. ADABICARD",
+                    "dose": "30ml/hr",
+                    "route": "Po",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 5:00pm",
+                    "drug_name": "INJ. ALBUMIN",
+                    "dose": "100ml",
+                    "route": "Tmly/hr",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/11 5:00pm",
+                    "drug_name": "INJ. NORAP",
+                    "dose": "Tmly/hr",
+                    "route": "Po",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                }
+            ]
+        },
+        {
+            "stat_orders": [
+                {
+                    "date_time": "29/12/25 OD",
+                    "drug_name": "INJ-PAN",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Shiva"
+                },
+                {
+                    "date_time": "29/12/25 BD",
+                    "drug_name": "INJ-MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Shiva"
+                },
+                {
+                    "date_time": "29/12/25 TID",
+                    "drug_name": "INJ-ZOFER",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Shiva"
+                },
+                {
+                    "date_time": "29/12/25 TID",
+                    "drug_name": "INJ-NAC",
+                    "dose": "600mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Shiva"
+                },
+                {
+                    "date_time": "29/12/25 BD",
+                    "drug_name": "TAB-ODILIV",
+                    "dose": "300mg",
+                    "route": "PO",
+                    "doctor_signature": "Dr. Shiva"
+                }
+            ],
+            "verbal_telephone_orders": [
+                {
+                    "date_time": "29/12/25",
+                    "drug_name": "INJ-PAN",
+                    "dose": "40mg",
+                    "advised_by_doctor": "Dr. Shiva",
+                    "time": "6Am"
+                },
+                {
+                    "date_time": "29/12/25",
+                    "drug_name": "INJ-MEROPENEM",
+                    "dose": "500mg",
+                    "advised_by_doctor": "Dr. Shiva",
+                    "time": "6Am to 6pm"
+                },
+                {
+                    "date_time": "29/12/25",
+                    "drug_name": "INJ-ZOFER",
+                    "dose": "40mg",
+                    "advised_by_doctor": "Dr. Shiva",
+                    "time": "12pm - 6pm"
+                },
+                {
+                    "date_time": "29/12/25",
+                    "drug_name": "INJ-NAC",
+                    "dose": "600mg",
+                    "advised_by_doctor": "Dr. Shiva",
+                    "time": "6Am - 12pm - 6pm"
+                },
+                {
+                    "date_time": "29/12/25",
+                    "drug_name": "TAB-ODILIV",
+                    "dose": "300mg",
+                    "advised_by_doctor": "Dr. Shiva",
+                    "time": "8am to 8pm"
+                }
+            ]
+        },
+        {
+            "stat_orders": [
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. MAKLIV",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "doctor_signature": "Dr. SWVA"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. NEFRUSANE",
+                    "route": "PO",
+                    "doctor_signature": "Dr. SWVA"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. NODOSIS",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "doctor_signature": "Dr. SWVA"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. HEPITAL",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "doctor_signature": "Dr. SWVA"
+                }
+            ],
+            "verbal_telephone_orders": [
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. MAKLIV",
+                    "dose": "500mg",
+                    "advised_by_doctor": "Dr. SWVA",
+                    "time": "8am-8pm"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. NEFRUSANE",
+                    "advised_by_doctor": "Dr. SWVA",
+                    "time": "8am-8pm"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. NODOSIS",
+                    "dose": "500mg",
+                    "advised_by_doctor": "Dr. SWVA",
+                    "time": "8am-8pm-8pm"
+                },
+                {
+                    "date_time": "30/12",
+                    "drug_name": "TAB. HEPITAL",
+                    "dose": "500mg",
+                    "advised_by_doctor": "Dr. SWVA",
+                    "time": "8am-8pm"
+                }
+            ]
+        },
+        {},
+        {
+            "patient_details": {
+                "patient_name": "Mrs. LAKSHMI SUMASANI",
+                "ip_no": "IPSE2526035726",
+                "diagnosis": "Dr. PRAVEEN KUMAR KULKARNI"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "30/12/15",
+                    "drug_name": "ABG"
+                }
+            ],
+            "verbal_telephone_orders": [
+                {
+                    "date_time": "3:15pm",
+                    "drug_name": "ABG",
+                    "time": "3:20pm"
+                }
+            ]
+        },
+        {}
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. LAKSHMI SOMASANI",
+                "ip_no": "PSE2526035726",
+                "age": "55 Years/Female"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "ERW",
+                    "date": "26/02/2023",
+                    "time": "3pm",
+                    "sign": "Munly"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "AC",
+                    "to_ward": "BIL WING",
+                    "date": "26/02/2023",
+                    "time": "3pm",
+                    "sign": "GAM"
+                }
+            ]
+        },
+        {}
+    ]
+}

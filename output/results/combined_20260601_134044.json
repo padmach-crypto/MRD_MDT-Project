@@ -1,0 +1,677 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of cyanosis and clubbing. On examination, the patient was found to be in shock with poor peripheral perfusion. The patient was found to have a large VSD and ASD with a large left to right shunt. The patient was found to have a large PA banding with a large VSD and ASD. The patient was found to have a large PA banding with a large VSD and ASD.",
+                "procedure_notes": "The patient was taken up for redo sternotomy, redo ICR-PA Debanding, and intra cardiac repair of VSD/ ASD. The patient was found to have a large VSD and ASD with a large left to right shunt. The patient was found to have a large PA banding with a large VSD and ASD.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "course_in_hospital": "The patient was brought in with a history of cyanosis and clubbing. On examination, the patient was found to be in shock with poor peripheral perfusion. The patient was found to have a large VSD and ASD with a large left to right shunt. The patient was found to have a large PA banding with a large VSD and ASD. The patient was taken up for redo sternotomy, redo ICR-PA Debanding, and intra cardiac repair of VSD/ ASD. The patient was found to have a large VSD and ASD with a large left to right shunt. The patient was found to have a large PA banding with a large VSD and ASD. Krishna Institute Of MedicalSclences.Limilted Phpne/ax0404885000/p40-27840980 Emallassstante@kmshpsptalscom |lwebste www.kimshospas.com DEPARTMENTOP PAEDIATRICCARDIOTHORACIC SURGERY DEATH SUMMARY PATIENTDETAIES Patient Name Baby GMTAMPULAIKSHANA Age/Gender 2Ys)M(s)21D()Female IPSE2526030060 Admn Date 1511-20251628 UMRNO. MRSE2526055129 DoathDate& 0412-20250724 Time DoctorName: DR.ANILKUMARD Specialzation PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/BedPcTicU/e.cncU/eED-3 MobileNo 9948856833 Adaress, 258620SHANTHNAGAR PRIMARY CONSUETANT DRANILKUMARDHARMAPURAM PaedaticCardiomoracie Surgery consujlant DIAGNOSIS Dlagnosiss TageVSDASDS/PPABanding Redosfenotomy Redo B Debandingna ardacrepajcorVsD/ASD.done.on19M/2025 CHIEFCOMPLAINTS FollowpcaseofPAbaning.came forlarge.emVspAspcosure.Admedrorurhermnagement PRESENTHISTORY 2years old/emalachid:Brought bythe-parentss allowrup.caseoPA Bandingforarge MysD.ASp closurs,plamed for Redo stemolomy Vsp/AsDclosurerandPA Debanding. RASTHISTORY 2 yearsSmonthsola female baby mdergentBandingand.PDAQbsure af 112monthofage arKMS Kondapun. Birn History DCDA.TnpretemweeKmergency.scs.Abnormardopplers/sAJuRWeght210 gam.HoNicoamissionjnviewof.preterm.Bw.careormonth.Laterhadin Baby had abdominal distension not passing stools screening USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine; X-ray erect abdomen was done s/o pneumoperitoneum, paediatric surgeon opinion was taken and baby was taken for exploratory laparotomy with resection of gangrenous bowel and ileostomy was done. In view of clinical deterioration repeat blood culture, serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support. Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline) and bag and tube ventilation followed by maximal ventilatory and inotropic support. correctonsweregivenand maintenancawas.continud.Onz6thNovember2025reinsertedcenrarne oddris Baby had ahdomnardistensonnot passing stools screening Usg:abdomen:done:s/o gaseous distensjono. paediaic.surgeon.opinonwastaken.andbabywas.taken.forexoloratony aporotonywh.resectono gangrenousboweland ostomywas.doneInywofdinicaldeterioraonrepatbloodculuresonalABG were-sentBood.cuifuresuggestiveofAcinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere:upgradedaccording fo-sensity. Babyhad.dffcuynmainaningsatrtonsand I . hemodynamics(Bp)requred.escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes.pt desaturaionwthbradycadiaono/2/205regurng.escalation.ofinotropesnAdrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement.the babycoud.notbetevved and wasdeclared.deacar0724AMon4thDecember/2025 A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium ONEXAMINATION Weght64g PRe2/min RR29/m BP98/60mmHg S0295%.nroom.a VSS12 RSBAEcear ASoft.BSNoorganomegaly ONSNAD COURSEIN THEHOSPITAL OperationNotess Diagnosiss Latge VSD/ASD.S/pRA Banding Surgery Redostenotomyand.RedojCR-PA Debanding Jnracardjac.repairofVSb/Asp(9n32 Findings heart greatanenesPbandincs.LargeSub Cardomegalywhdilated RARV Aanesion pesentover hea oc.vSDwinaorticovemde.LargeAsD+ Redo sternotomy doneAdhesjonreleasedGpBesiablishedPAbanddissecledCooledto2s LVaented Aortaarossdampedrootiplegagiven.RAopened,ysD.repairedwh pencardial.patchtoyguteLVoaorta. RVTmusclebundencisedPAbanddissededremoved.PA opaned,tepaired.bymakinga.separale posterot.wallandaugmentdantenoyat.pericardalpachTtestedfoynd.competentsreparedwth Remostasis:chocked Chestclosure done. Reexploration.done troms.Pmtog.eM : CourseintheHospital A2years:od femaleschid prougntby theparentss afollowup.case afPa Banding forCargepysASD cosure planned or RedostemotomyVSDAs closure andPADebanding. Altersending.reguiredinyestigatlons.baby wastakenforvsDiclosurevjhPA.Debandng ongthNovemben 2025.aselecivelyntybated.andater surgeryshiedtoCicuhinstonmochanioalyentlaton supporJotropessnbiswere.continuedClosedmoniongsaongwRS uneoutpulchesttubedrain/weredone.VentiatorysuppartgraduallyfaparedandshntedsfoVontcPAP ndatorto/HENCsuppontOndh.PDbabyhadkabnormamovementsSeizures/babyasrenubated andconnd n mhnesuppostaed oPhnobafonPadaNuro opinionwastakenadyisedtostat.andMDotneyillonnvestlgationssuggestiyeobabyhaving persisfent thombocyopenia and dull look tachycardahypoglycemia teatressuggestiveofseps Platelsandtanusonse gieBloodcturwreentinfocosissespecraltopinion was k niswereraddn duecourbayhpestet hypoa pasim",
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding",
+                "causes": [
+                    "Jmmodlate.causeofDeathARDS",
+                    "Antecedent cause of DeathSepsis wotnshod"
+                ]
+            },
+            "death_summary": {
+                "death_declared_on": "04-12-2025",
+                "death_declared_time": "07:24"
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "done:s/o gaseous distensjono",
+                "cns": "NAD"
+            }
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1964",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "1",
+            "route": "AMPULE"
+        }
+    ],
+    "doctor_notes": [],
+    "nurse_progress_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampua Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICUI/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "(03/12/2025 7:00AM to 04/12/2025 7:00AM) of Nurse's Progress Notes",
+            "progress_notes": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "03-12-2025 07:00",
+                    "time": "@7AM",
+                    "notes": [
+                        "MONITORED THE VITALS RECORDED ON POST OPERATIVE CARDIO THORACIC CHART",
+                        "ET SUCTION AND ORAL SUCTION DONE",
+                        "PENDING NIL",
+                        "CASE HAND OVER GIVEN TO RN SAMHITHA"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "01/12/2025 7:00AM to 02/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "01-12-2025 08:00",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "01-12-2025 12:00",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient Provide fowlers position Follow the dietician advice Maintain I/O Chart",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "01-12-2025 21:04",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation) related to surgery",
+                    "intervention": "Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. Observe for changes in the level of consciousness. Auscultate the lung for normal or adventitious breath sounds. Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "02-12-2025 03:23",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing Encourage increased oral intake Administer antibiotics",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "30/11/2025 7:00AM to 01/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "30-11-2025 09:00",
+                    "assessment": "Risk for infections related to SURGERY AND INVASIVE LINES",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "30-11-2025 20:17",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "01-12-2025 01:24",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient. Provide fowlers position. Follow the dietician advice. Maintain I/O Chart",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICUBED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "29/11/2025 7:00AM to 30/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "29-11-2025 09:51",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) Related to surgery",
+                    "intervention": "Observe for changes in the level of consciousness. Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. Auscultate the lung for normal or adventitious breath sounds. Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "29-11-2025 15:00",
+                    "assessment": "Risk for infections related to prolonged stay in icu",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "Provided position every 2nd hourly followed aseptic techniques To prevent infection.",
+                    "evaluation": "now child better then before"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "29-11-2025 20:00",
+                    "assessment": "Alteration in nutrition less than body requirement related to SURGERY",
+                    "intervention": "Assess the Patient nutritional status Provide small and frequent diet/RT Feeds as per the schedule times Follow the dietician advice",
+                    "rationale": "To maintain adequate nutritional status",
+                    "evaluation": "Adequate nutritional status attained"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "iv_medications": [
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Colistin",
+                    "ml_per_hr": "80ml",
+                    "drops_per_min": "-",
+                    "start_time": "8am",
+                    "end_time": "9am",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Levipil",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "9am",
+                    "end_time": "10am",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Phenobarbitone",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "10am",
+                    "end_time": "11am",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Pun",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11am",
+                    "end_time": "12pm",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Metoprolam",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "1pm",
+                    "end_time": "2pm",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Colistin",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "4pm",
+                    "end_time": "5pm",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Meropenam",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "9pm",
+                    "end_time": "10pm"
+                },
+                {
+                    "date": "25/11",
+                    "medication_name": "Inj. Colistin",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11pm",
+                    "end_time": "12am"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula Ikhana",
+                "age_gender": "2y/F",
+                "diagnosis": "PA Banding for Large PMVSD & Large PDA ASD"
+            },
+            "asa_grade": "IV",
+            "general_information": {
+                "build": "1 Pool",
+                "weight": "64 kgs",
+                "smoking": "No",
+                "alcohol": "No"
+            },
+            "cvs": {
+                "pr": "120",
+                "heart_sounds": "S1 S2"
+            },
+            "respiration": {
+                "cough_uri": "No",
+                "expectoration": "No",
+                "lungs": "NAD"
+            },
+            "cns": {
+                "level_of_consciousness": "Clear",
+                "seizures": "NAD"
+            },
+            "musculo_skeletal": {
+                "neck_movements": "NAD",
+                "teeth": "NAD",
+                "intubation_difficulty": "NAD"
+            },
+            "comorbidities": {
+                "hypothyroid": "O"
+            },
+            "previous_anaes_experience": "PA Banding (2023)",
+            "investigations": {
+                "blood_group": "AB",
+                "hb": "17",
+                "tlc": "12,240",
+                "platelets": "2.31",
+                "pt": "14.0",
+                "inr": "1.15"
+            },
+            "special_investigations": {
+                "ekg": "NSR-112",
+                "cxr": "RVH",
+                "echo": "Tight PA Band"
+            },
+            "advice": [
+                "Case accepted ASA IV",
+                "NBM 8hrs priority",
+                "Shift to OT on call",
+                "Arrange adequate blood products",
+                "Informed Consent"
+            ],
+            "remarks_problems": "Delayed Metabolism",
+            "anaesthetist_name": "Krishna Institute of Medical Science",
+            "date": "15/03/2023"
+        }
+    ],
+    "cardio_pulmonary_rehab": [
+        {
+            "patient_details": {
+                "patient_name": "Babygirl T. Prashana",
+                "age": "2y",
+                "sex": "Female",
+                "umr_no": "25260 53129",
+                "ip_no": "35260 30060",
+                "diagnosis": "CHD: VSD+Rebanding of PA"
+            },
+            "sessions": [
+                {
+                    "date": "2018-01-02",
+                    "post_op_day": "2nd",
+                    "lines_in": "Descr in",
+                    "time": "9am",
+                    "pre_vitals": {
+                        "bp": "93/59",
+                        "hr": "150 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "110/64",
+                        "hr": "184 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tactile tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi"
+                },
+                {
+                    "date": "2018-01-02",
+                    "post_op_day": "2nd",
+                    "lines_in": "Descr in",
+                    "time": "3pm",
+                    "pre_vitals": {
+                        "bp": "13/63",
+                        "hr": "145bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "160/64",
+                        "hr": "174bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tactile tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi"
+                },
+                {
+                    "date": "2018-01-02",
+                    "post_op_day": "4th",
+                    "lines_in": "Descr in",
+                    "time": "8:30am",
+                    "pre_vitals": {
+                        "bp": "16/52",
+                        "hr": "140bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "118/62",
+                        "hr": "138bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tactile tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi"
+                },
+                {
+                    "date": "2018-01-02",
+                    "post_op_day": "4th",
+                    "lines_in": "Descr in",
+                    "time": "3:30am",
+                    "pre_vitals": {
+                        "bp": "15/4",
+                        "hr": "138bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "80/55",
+                        "hr": "164bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory in",
+                        "BLS side lying position",
+                        "Suction done",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi"
+                }
+            ]
+        }
+    ],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "page_no": "2",
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "NEB. 3-1. IVS",
+                    "dose": "3ml",
+                    "route": "nb",
+                    "start_date": "19/11",
+                    "frequency": "QID",
+                    "doctor_name": "Dr. Iah"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "NEB. LEVOLIN",
+                    "dose": "0.64",
+                    "route": "nb",
+                    "start_date": "19/11",
+                    "frequency": "TID",
+                    "duration": "10/12",
+                    "doctor_name": "Dr. Iah"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "ZINCOUT DROPS",
+                    "dose": "1ml",
+                    "route": "po",
+                    "start_date": "14/11",
+                    "frequency": "QD",
+                    "duration": "10/12",
+                    "doctor_name": "Dr. Iah"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Giri Tampula Ikshana",
+                "ip_no": "Ba",
+                "umr_no": "E2526030060"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ: FENTANYL",
+                    "dose": "300mcg",
+                    "doctor_name": "Dr. Nagaregajan"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "TAMPULA IKSHANA",
+                "ip_no": "2",
+                "umr_no": "E2526030060"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. FENTANYL",
+                    "dose": "500mcg",
+                    "route": "10ml (1ampule)",
+                    "doctor_name": "DR. R. NAGARAJAN"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA KSHANA",
+                "ip_no": "IPSE2526003060",
+                "umr_no": "MRSE2526005120"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "25% Dextrose",
+                    "dose": "1mL/hr on flow",
+                    "route": "IV",
+                    "additional_instructions": "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                    "doctor_name": "Samitha"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "Colistin",
+                    "dose": "250,000 IV",
+                    "route": "IV",
+                    "additional_instructions": "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                    "doctor_name": "Samitha"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "Metronidazole",
+                    "dose": "65mg IV",
+                    "route": "IV",
+                    "additional_instructions": "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                    "doctor_name": "Samitha"
+                },
+                {
+                    "sno": "4",
+                    "drug_name": "Fluconazole",
+                    "dose": "50mg IV",
+                    "route": "IV",
+                    "additional_instructions": "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIO THORACIC CHART",
+                    "doctor_name": "Samitha"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl. TAMPULA IKSHANA",
+                "ip_no": "IP62526030060"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "15/11",
+                    "drug_name": "INS - VITAMIN",
+                    "dose": "1.92mg",
+                    "route": "S/C",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "Neb. 31/NS",
+                    "dose": "3L",
+                    "route": "P/W",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "Neb. Lomide",
+                    "dose": "3.63g",
+                    "route": "P/W",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "Neb 31/NS",
+                    "dose": "2ml",
+                    "route": "P/W",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "31/NS",
+                    "dose": "2ml",
+                    "route": "P/N",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "30pm31/NS Neb",
+                    "dose": "3ml",
+                    "route": "P/N",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                },
+                {
+                    "date_time": "15/11",
+                    "drug_name": "31/NS Neb",
+                    "dose": "3ml",
+                    "route": "P/N",
+                    "doctor_signature": "2",
+                    "administered_by": "2"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [
+        {
+            "hospital": "KIMS HOSPITAL SEC-BAD",
+            "patient_details": {
+                "patient_name": "TAMPULA KSHANA",
+                "ip_no": "PC176",
+                "umr_no": "SE2528030060",
+                "doctor_name": "ANIL KUMAR, D"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

@@ -1,0 +1,66 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "age_gender": "65Y(s) 10M(s) 12D(s)/Female",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "doctor_name": "DR. PRAVEEN KUMAR KULKARNI",
+                "primary_consultant": "DR. PRAVEEN KUMAR KULKARNI",
+                "specialization": "INTERNAL MEDICINE/GENERAL MEDICINE",
+                "ward_room_bed": "TWIN SHARING/9075/9075-A",
+                "address": "H.NO-2-4/1 RAJAPET(V)& (M)",
+                "mobile_no": "9290731624",
+                "admission_date": "29-12-2025 15:38",
+                "death_date_time": "31-12-2025 05:08"
+            },
+            "consultants": [
+                {
+                    "name": "DR. PRAVEEN KUMAR KULKARNI",
+                    "specialization": "MBBS, DNB(Internal Medicine, CCEBDM)",
+                    "role": "Senior Consultant Internal Medicine Specialist"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Sepsis with Septic shock\nAcute kidney injury with severe metabolic acidosis\nAcute liver failure\nThrombocytopenia\nMetastatic Carcinoma of cervix S/P Chemotherapy and radiotherapy\nHypoechoic lesions liver - likely metastasis"
+            },
+            "clinical_information": {
+                "chief_complaints": "Associated with severe abdominal pain since 3 days Progressive associated with dark coloured with noticed yellowish discolouration of eyes since 3 days No h/o fever, cough, chest pain.",
+                "present_history": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning.",
+                "past_history": "HTN"
+            },
+            "on_examination": {
+                "pulse_rate": "90/min",
+                "respiratory_rate": "20/min",
+                "blood_pressure": "100/60mmHg",
+                "spo2": "90% AT RA",
+                "temperature": "97.8°F",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft.",
+                "cns": "No FND"
+            },
+            "course_in_hospital": "Patient came to the hospital with above mentioned complains, admitted, appropriate investigations sent and started on Sodium bicarbonate infusion, pantop, meropenem, zofe, NAC, udliv, IV fluids and other supportive management. Investigations done showed 2D echo -NO RWMA, good LV function, EF 60%. IVC normal respiratory variation. USG abdomen done showed multiple hypoechoic hepatic lesions involving both lobes - likely metastasis, left renal calculi with PUJ calculus causing severe left hydronephrosis and parenchymal thinning, advised CECT abdomen in view of further management. Patient was kept on Norad infusion in view of septic shock. CRP 5.2 mg/dl, total bilirubin - 16.9, ALP 206, AST 759, serum creatinine - 3.2 mg/dl, urea 76, sodium 125, potassium 6.4, chloride 90.6, ABG suggestive of severe metabolic acidosis, CUE - 30 to 50 RBC /hpf, INR 1.69, Hb 12.8 g%, WBC 17080 cells/cumm, platelets 70000. Tab Heptral, maxiliv, nefrosave and nodosis were added to the treatment chart. Patient condition and very poor prognosis have been clearly explained to the patient attenders. Patient attenders then opted for DNI/DNR/ DNE status, by which no escalation of treatment to be done and opted for comfort care. The consequences of DNI/DNR/DNE were clearly explained to the patient attenders- no CPR in case of sudden cardiac arrest, no intubation, no ventilatory support, no dialysis. Even after explaining the consequences patient attenders continued DNI/DNR/DNE status. On 30/12/25 at 11 PM patient developed sudden bradycardia, hypotension even on inotropic support. No CPR and resuscitative measures done in view of DNI/DNR/DNE status. Patient was then declared dead with Flat line on ECG at 5.08 AM on 31/12/25"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

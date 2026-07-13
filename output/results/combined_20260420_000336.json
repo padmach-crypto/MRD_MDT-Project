@@ -1,0 +1,226 @@
+[
+    {
+        "image_name": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+        "data": {
+            "document_type": "checklist",
+            "document_title": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+            "demographics": {
+                "patient_name": "Baby Girl. TAMPULA IKSANA",
+                "age": "2 Ys",
+                "sex": "F",
+                "ip_no": "2526030060"
+            },
+            "checklist": [
+                {
+                    "section": "Medical Certificate Section",
+                    "items": [
+                        {
+                            "item": "Medico Legal Certificate",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Medical Certificate of Cause of Death",
+                            "value": "Yes"
+                        }
+                    ]
+                },
+                {
+                    "section": "Doctor Section",
+                    "items": [
+                        {
+                            "item": "ER Doctor Assessment",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Inpatient Assessment Record",
+                            "value": "Yes"
+                        },
+                        {
+                            "item": "Doctor Progress Notes",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Discharge Summary",
+                            "value": "No"
+                        }
+                    ]
+                },
+                {
+                    "section": "Assessment and Monitoring Section",
+                    "items": [
+                        {
+                            "item": "Drug Prescription Records",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Mews clinical record (EHR)",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Input and output chart (EHR)",
+                            "value": "No"
+                        },
+                        {
+                            "item": "GRBS (EHR)",
+                            "value": "No"
+                        }
+                    ]
+                },
+                {
+                    "section": "Diagnostic Reports",
+                    "items": [
+                        {
+                            "item": "ABG",
+                            "value": "No"
+                        },
+                        {
+                            "item": "ECG",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Lab Reports (EHR)",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Radiology Reports (EHR)",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Others",
+                            "value": "Blood"
+                        }
+                    ]
+                },
+                {
+                    "section": "Safety And Quality Section",
+                    "items": [
+                        {
+                            "item": "Consents",
+                            "value": "No"
+                        },
+                        {
+                            "item": "OT Booklet",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Restricted Microbial Form",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Clinical Path ways",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Neonatal Record Form",
+                            "value": "No"
+                        },
+                        {
+                            "item": "ICU Family meeting Record",
+                            "value": "No"
+                        },
+                        {
+                            "item": "LAMA Consent Forms",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Other speciality forms",
+                            "value": "No"
+                        }
+                    ]
+                },
+                {
+                    "section": "Multidisciplinary Records Section",
+                    "items": [
+                        {
+                            "item": "Nutritional Screening",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Diet Chart",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Physiotheraphy Notes",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Respiratory Therapist Notes",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Hemodialysis Charts",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Family Counselling Record",
+                            "value": "No"
+                        },
+                        {
+                            "item": "Discharge Counselling Record",
+                            "value": "No"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "Nurses Section",
+        "data": {
+            "document_type": "checklist",
+            "document_title": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+            "demographics": {},
+            "checklist": {
+                "Nurses Section": [
+                    {
+                        "7.1": "Yes",
+                        "7.2": "Yes",
+                        "7.3": "Yes",
+                        "7.4": "Yes",
+                        "7.5": "Yes",
+                        "7.6": "Not filled",
+                        "7.7": "Yes",
+                        "7.8": "Not filled",
+                        "7.9": "Yes",
+                        "7.10": "Yes",
+                        "7.11": "Not filled",
+                        "7.12": "Not filled",
+                        "7.13": "Yes",
+                        "7.14": "Yes",
+                        "7.15": "Yes",
+                        "7.16": "Yes",
+                        "7.17": "Yes",
+                        "7.18": "Not filled",
+                        "7.19": "Yes",
+                        "7.20": "Yes",
+                        "7.21": "Not filled",
+                        "7.22": "Not filled",
+                        "7.23": "Yes",
+                        "7.24": "Yes"
+                    }
+                ],
+                "Admission Section": [
+                    {
+                        "8.1": "Not filled",
+                        "8.2": "Yes",
+                        "8.3": "Yes",
+                        "8.4": "Yes",
+                        "8.5": "Not filled",
+                        "8.6": "Not filled",
+                        "8.7": "Not filled",
+                        "8.8": "Not filled"
+                    }
+                ],
+                "Miscellaneous": [
+                    {
+                        "9.1": "Not filled",
+                        "9.2": "Not filled",
+                        "9.3": "Not filled",
+                        "9.4": "Not filled",
+                        "9.5": "Yes"
+                    }
+                ]
+            }
+        }
+    }
+]

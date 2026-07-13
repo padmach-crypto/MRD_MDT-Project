@@ -1,0 +1,802 @@
+    {
+        "resourceType": "Bundle",
+        "type": "collection",
+        "timestamp": "2026-07-08T10:21:31.915038+00:00",
+        "entry": [
+            {
+                "fullUrl": "urn:uuid:07e18530-2627-4cb9-ad45-6e4945241294",
+                "resource": {
+                    "resourceType": "Observation",
+                    "id": "07e18530-2627-4cb9-ad45-6e4945241294",
+                    "status": "final",
+                    "code": {
+                        "coding": [
+                            {
+                                "system": "http://loinc.org",
+                                "code": "101475-2",
+                                "display": "Creatinine [Moles/volume] in Venous blood"
+                            }
+                        ],
+                        "text": "Creatinine"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "valueString": "0.80",
+                    "valueQuantity": {
+                        "value": "0.80",
+                        "unit": "mg/dl"
+                    },
+                    "referenceRange": [
+                        {
+                            "text": "0.66 - 1.25"
+                        }
+                    ],
+                    "interpretation": [
+                        {
+                            "coding": [
+                                {
+                                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                    "code": "N",
+                                    "display": "Normal"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:451dc277-9696-4052-8d59-52b9876d3c6f",
+                "resource": {
+                    "resourceType": "DiagnosticReport",
+                    "id": "451dc277-9696-4052-8d59-52b9876d3c6f",
+                    "status": "final",
+                    "code": {
+                        "text": "Creatinine"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "result": [
+                        {
+                            "reference": "Observation/07e18530-2627-4cb9-ad45-6e4945241294"
+                        }
+                    ],
+                    "conclusion": null
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:3830d6d0-915e-40ab-a962-882f94cd0908",
+                "resource": {
+                    "resourceType": "Observation",
+                    "id": "3830d6d0-915e-40ab-a962-882f94cd0908",
+                    "status": "final",
+                    "code": {
+                        "coding": [],
+                        "text": "eGFR"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "valueString": "-",
+                    "referenceRange": [
+                        {
+                            "text": ">= 85 ml/min/1.73m2"
+                        }
+                    ]
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:8737bc0c-ba6e-4c57-b24a-34d6401385f4",
+                "resource": {
+                    "resourceType": "DiagnosticReport",
+                    "id": "8737bc0c-ba6e-4c57-b24a-34d6401385f4",
+                    "status": "final",
+                    "code": {
+                        "text": "eGFR"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "result": [
+                        {
+                            "reference": "Observation/3830d6d0-915e-40ab-a962-882f94cd0908"
+                        }
+                    ],
+                    "conclusion": null
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:be814a35-d9fd-46bb-ab20-2291ab3efc7c",
+                "resource": {
+                    "resourceType": "Observation",
+                    "id": "be814a35-d9fd-46bb-ab20-2291ab3efc7c",
+                    "status": "final",
+                    "code": {
+                        "coding": [],
+                        "text": "TSH"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "valueString": "0.87",
+                    "valueQuantity": {
+                        "value": "0.87",
+                        "unit": "uIU/ml"
+                    },
+                    "referenceRange": [
+                        {
+                            "text": "0.5 - 8.9"
+                        }
+                    ],
+                    "interpretation": [
+                        {
+                            "coding": [
+                                {
+                                    "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                    "code": "N",
+                                    "display": "Normal"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:20f4a58d-14e5-4180-bfed-9bcae32ba2fa",
+                "resource": {
+                    "resourceType": "DiagnosticReport",
+                    "id": "20f4a58d-14e5-4180-bfed-9bcae32ba2fa",
+                    "status": "final",
+                    "code": {
+                        "text": "TSH"
+                    },
+                    "subject": {
+                        "reference": "Patient/lab_report_2"
+                    },
+                    "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                    "result": [
+                        {
+                            "reference": "Observation/be814a35-d9fd-46bb-ab20-2291ab3efc7c"
+                        }
+                    ],
+                    "conclusion": null
+                }
+            },
+            {
+                "fullUrl": "urn:uuid:0b9f2ec1-728d-4571-8743-2930c79d4a0a",
+                "resource": {
+                    "resourceType": "Observation",
+                    "id": "0b9f2ec1-728d-4571-8743-2930c79d4a0a",
+                    "status": "final",
+                    "code": {
+                        "coding": [],
+                        "text": "Blood Urea"
+                    },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "18.0",
+                "valueQuantity": {
+                    "value": "18.0",
+                    "unit": "mg/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "20.0 - 43.0"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:731908b4-df84-4459-a1ee-8da0fcb85209",
+            "resource": {
+                "resourceType": "DiagnosticReport",
+                "id": "731908b4-df84-4459-a1ee-8da0fcb85209",
+                "status": "final",
+                "code": {
+                    "text": "Blood Urea"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "result": [
+                    {
+                        "reference": "Observation/0b9f2ec1-728d-4571-8743-2930c79d4a0a"
+                    }
+                ],
+                "conclusion": null
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:a5ada67a-582f-4073-9c63-abf722546e5c",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "a5ada67a-582f-4073-9c63-abf722546e5c",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "111263-0",
+                            "display": "Sodium [Measurement] in Stool"
+                        }
+                    ],
+                    "text": "Sodium"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "133.6",
+                "valueQuantity": {
+                    "value": "133.6",
+                    "unit": "mmol/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "137 - 145"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:2d03ba4f-5a5f-4e44-9e06-3cbc9bc0a488",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "2d03ba4f-5a5f-4e44-9e06-3cbc9bc0a488",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "108797-2",
+                            "display": "Potassium [Measurement] in Serum or Plasma"
+                        }
+                    ],
+                    "text": "Potassium"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "3.7",
+                "valueQuantity": {
+                    "value": "3.7",
+                    "unit": "mmol/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "3.5 - 5.1"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:e599c2c2-68f9-4724-8167-7d1fbc512c50",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "e599c2c2-68f9-4724-8167-7d1fbc512c50",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "100745-9",
+                            "display": "Chloride [Moles/volume] in Mixed venous blood"
+                        }
+                    ],
+                    "text": "Chloride"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "101.8",
+                "valueQuantity": {
+                    "value": "101.8",
+                    "unit": "mmol/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "98.0 - 107.0"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:b75418cc-8e39-4aae-80a8-33f12500fc05",
+            "resource": {
+                "resourceType": "DiagnosticReport",
+                "id": "b75418cc-8e39-4aae-80a8-33f12500fc05",
+                "status": "final",
+                "code": {
+                    "text": "Electrolytes"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "result": [
+                    {
+                        "reference": "Observation/a5ada67a-582f-4073-9c63-abf722546e5c"
+                    },
+                    {
+                        "reference": "Observation/2d03ba4f-5a5f-4e44-9e06-3cbc9bc0a488"
+                    },
+                    {
+                        "reference": "Observation/e599c2c2-68f9-4724-8167-7d1fbc512c50"
+                    }
+                ],
+                "conclusion": null
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:9b4d3659-8f7f-4012-9fb8-f2f56b2b3e4c",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "9b4d3659-8f7f-4012-9fb8-f2f56b2b3e4c",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "Total Bilirubin"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "2.2",
+                "valueQuantity": {
+                    "value": "2.2",
+                    "unit": "mg/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "0.2 - 1.3"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:9cf78dd6-eca0-419b-931c-61c25fc067ad",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "9cf78dd6-eca0-419b-931c-61c25fc067ad",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "Direct Bilirubin"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "1.1",
+                "valueQuantity": {
+                    "value": "1.1",
+                    "unit": "mg/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "0.01 - 0.4"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:a8e9434c-dff4-4881-be4e-d713398a57c6",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "a8e9434c-dff4-4881-be4e-d713398a57c6",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "Indirect Bilirubin"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "1.1",
+                "valueQuantity": {
+                    "value": "1.1",
+                    "unit": "mg/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "0.01 - 1.1"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:a771aa3c-04e1-487d-97b2-9d7668cdf67c",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "a771aa3c-04e1-487d-97b2-9d7668cdf67c",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "109532-2",
+                            "display": "Alkaline phosphatase [Measurement] in Body fluid"
+                        }
+                    ],
+                    "text": "Alkaline Phosphatase"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "143",
+                "valueQuantity": {
+                    "value": "143",
+                    "unit": "U/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "56 - 119"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:30d8a679-a51e-4b38-b469-b85cf9231e5c",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "30d8a679-a51e-4b38-b469-b85cf9231e5c",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "SGPT/ALT"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "*4676",
+                "valueQuantity": {
+                    "value": "*4676",
+                    "unit": "U/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "4 - 50"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "H",
+                                "display": "High"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:652cd4f7-b32e-4d94-9689-57e7ea1ce998",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "652cd4f7-b32e-4d94-9689-57e7ea1ce998",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "SGOT/AST"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "*5095",
+                "valueQuantity": {
+                    "value": "*5095",
+                    "unit": "U/L"
+                },
+                "referenceRange": [
+                    {
+                        "text": "17.0 - 59.0"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "H",
+                                "display": "High"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:c5d1c204-82f4-4093-9af5-9ebe6d50770e",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "c5d1c204-82f4-4093-9af5-9ebe6d50770e",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "Total Protein"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "6.5",
+                "valueQuantity": {
+                    "value": "6.5",
+                    "unit": "g/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "6.4 - 8.3"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:478847eb-bef3-4ca6-aefa-a0783cf4ac4b",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "478847eb-bef3-4ca6-aefa-a0783cf4ac4b",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "100158-5",
+                            "display": "Microalbumin [Mass/volume] in Urine collected for unspecified duration"
+                        }
+                    ],
+                    "text": "Albumin"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "3.6",
+                "valueQuantity": {
+                    "value": "3.6",
+                    "unit": "g/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "3.5 - 5.0"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:08e05cb8-9428-46d0-b898-eeccdba38e52",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "08e05cb8-9428-46d0-b898-eeccdba38e52",
+                "status": "final",
+                "code": {
+                    "coding": [
+                        {
+                            "system": "http://loinc.org",
+                            "code": "10834-0",
+                            "display": "Globulin [Mass/volume] in Serum by calculation"
+                        }
+                    ],
+                    "text": "Globulin"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "2.9",
+                "valueQuantity": {
+                    "value": "2.9",
+                    "unit": "g/dl"
+                },
+                "referenceRange": [
+                    {
+                        "text": "2.0 - 3.5"
+                    }
+                ],
+                "interpretation": [
+                    {
+                        "coding": [
+                            {
+                                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                                "code": "N",
+                                "display": "Normal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:2ea9c4fb-d64c-4785-8276-6f4614a82e33",
+            "resource": {
+                "resourceType": "Observation",
+                "id": "2ea9c4fb-d64c-4785-8276-6f4614a82e33",
+                "status": "final",
+                "code": {
+                    "coding": [],
+                    "text": "A/G Ratio"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "valueString": "1.2"
+            }
+        },
+        {
+            "fullUrl": "urn:uuid:3353e385-90dd-42fc-a8ce-493adf8751a7",
+            "resource": {
+                "resourceType": "DiagnosticReport",
+                "id": "3353e385-90dd-42fc-a8ce-493adf8751a7",
+                "status": "final",
+                "code": {
+                    "text": "Liver Function Test with Proteins"
+                },
+                "subject": {
+                    "reference": "Patient/lab_report_2"
+                },
+                "effectiveDateTime": "2026-07-08T10:21:31.914011+00:00",
+                "result": [
+                    {
+                        "reference": "Observation/9b4d3659-8f7f-4012-9fb8-f2f56b2b3e4c"
+                    },
+                    {
+                        "reference": "Observation/9cf78dd6-eca0-419b-931c-61c25fc067ad"
+                    },
+                    {
+                        "reference": "Observation/a8e9434c-dff4-4881-be4e-d713398a57c6"
+                    },
+                    {
+                        "reference": "Observation/a771aa3c-04e1-487d-97b2-9d7668cdf67c"
+                    },
+                    {
+                        "reference": "Observation/30d8a679-a51e-4b38-b469-b85cf9231e5c"
+                    },
+                    {
+                        "reference": "Observation/652cd4f7-b32e-4d94-9689-57e7ea1ce998"
+                    },
+                    {
+                        "reference": "Observation/c5d1c204-82f4-4093-9af5-9ebe6d50770e"
+                    },
+                    {
+                        "reference": "Observation/478847eb-bef3-4ca6-aefa-a0783cf4ac4b"
+                    },
+                    {
+                        "reference": "Observation/08e05cb8-9428-46d0-b898-eeccdba38e52"
+                    },
+                    {
+                        "reference": "Observation/2ea9c4fb-d64c-4785-8276-6f4614a82e33"
+                    }
+                ],
+                "conclusion": null
+            }
+        }
+    ]
+}

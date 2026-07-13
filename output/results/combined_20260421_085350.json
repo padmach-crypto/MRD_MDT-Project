@@ -1,0 +1,133 @@
+[
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR, D",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831"
+            },
+            "hospital_details": {
+                "hospital_name": "Krishna Institute Of Medical Sciences Limited",
+                "address": "1-8-31/1, Minister Road, Krishna Nagar Colony, Secunderabad",
+                "phone": "040-44885000/040-27840980",
+                "email": "assistance@kimshospitals.com",
+                "website": "www.kimshospitals.com"
+            },
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "surgery": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025"
+            },
+            "chief_complaints": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management."
+            },
+            "present_history": {
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding."
+            },
+            "past_history": {
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur."
+            },
+            "birth_history": {
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD with features"
+            }
+        }
+    },
+    {
+        "image_name": "1220251241PM",
+        "data": {
+            "error": "('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))"
+        }
+    },
+    {
+        "image_name": "support",
+        "data": {
+            "error": "{\"error\":\"connection refused\"}"
+        }
+    },
+    {
+        "image_name": "11220251241PM",
+        "data": {
+            "patient_details": {
+                "name": "Baby Girl TAMPULA IKSHANA",
+                "ipw": "IPW2526030060",
+                "mrse": "MRSE2526055129",
+                "kims": "KIMS/ICS/EF/03"
+            },
+            "investigations": {
+                "abg": [
+                    {
+                        "date": "2025-11-19 13:13",
+                        "ph": 7.47,
+                        "pc02": 29,
+                        "po2": 227,
+                        "cna+": 137,
+                        "ck+": 3.7,
+                        "ccl": null,
+                        "cca++": 0.73,
+                        "clac": 1.7,
+                        "cglu": 4.8,
+                        "cthb": null,
+                        "so2": 100,
+                        "hctc": 33,
+                        "fo2hbe": null,
+                        "fcohb": null,
+                        "ca++": 7.4,
+                        "fmethb": null,
+                        "fhhbe": null,
+                        "ctbil": null,
+                        "chco3(p.st)c": 23.6,
+                        "chco3(p)c": 21.1,
+                        "ctco2(b)c": null,
+                        "ctco2(p)c": null,
+                        "cto2e": null,
+                        "ch+c": null,
+                        "ch+(t)c": null,
+                        "thbc": 10.2,
+                        "be(b)": -1.8,
+                        "cbase(b,ox)c": null,
+                        "cbase(ecf,ox)c": -2.6
+                    },
+                    {
+                        "date": "2025-11-19 14:18",
+                        "ph": 7.48,
+                        "pc02": 25,
+                        "po2": 246,
+                        "cna+": null,
+                        "ck+": null,
+                        "ccl": null,
+                        "cca++": null,
+                        "clac": null,
+                        "cglu": null,
+                        "cthb": null,
+                        "so2": null,
+                        "hctc": null,
+                        "fo2hbe": null,
+                        "fcohb": null,
+                        "ca++": null,
+                        "fmethb": null,
+                        "fhhbe": null,
+                        "ctbil": null,
+                        "chco3(p.st)c": null,
+                        "chco3(p)c": null,
+                        "ctco2(b)c": null,
+                        "ctco2(p)c": null,
+                        "cto2e": null,
+                        "ch+c": null,
+                        "ch+(t)c": null,
+                        "thbc": null,
+                        "be(b)": null,
+                        "cbase(b,ox)c": null,
+                        "cbase(ecf,ox)c": null
+                    }
+                ]
+            }
+        }
+    }
+]

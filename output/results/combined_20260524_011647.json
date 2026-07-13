@@ -1,0 +1,1470 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "procedures_done": [
+                    "Redo sternotomy",
+                    "Adhesion released",
+                    "CPB established",
+                    "PA band dissected",
+                    "Cooled to 28 C",
+                    "LV vented",
+                    "Aorta cross clamped",
+                    "Root plegia given",
+                    "RA opened",
+                    "VSD repaired with pericardial patch",
+                    "RVOT muscle bundle incised",
+                    "PA band dissected, removed",
+                    "PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch",
+                    "TV tested, found competent",
+                    "ASD repaired with a pericardial patch leaving a central PFO",
+                    "RA closure done",
+                    "Aortic cross clamp released",
+                    "Heart reverted to NSR",
+                    "Heart weaned off CPB with stable hemodynamics",
+                    "SPO2 and acceptable LAP",
+                    "Decannulation done",
+                    "Hemostasis checked",
+                    "Chest closure done"
+                ],
+                "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+",
+                "procedure_notes": "Re-exploration done from 8 PM to 9 PM"
+            },
+            "investigations_by_date": [
+                {
+                    "date": "19/11/2025",
+                    "investigations": [
+                        {
+                            "investigation_name": "Blood cultures"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "date": "30/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "300mcg",
+            "issued_dosage": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "date": "11/2/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "-10ml",
+            "route": "(1 AMPOLE)"
+        },
+        {
+            "department": "PCTICU",
+            "drug_name": "DNS",
+            "prescribed_dosage": "9.8ml"
+        },
+        {
+            "date": "19/11/25",
+            "drug_name": "INJ. PARACETAMOL",
+            "prescribed_dosage": "10ml"
+        },
+        {
+            "date": "19/11/25",
+            "drug_name": "INJ. CEFUROXIME",
+            "prescribed_dosage": "15ml"
+        },
+        {
+            "date": "20/11/25",
+            "drug_name": "INJ. PARACETAMOL",
+            "prescribed_dosage": "10ml"
+        },
+        {
+            "date": "20/11/25",
+            "drug_name": "INJ. CEFUROXIME",
+            "prescribed_dosage": "15ml"
+        },
+        {
+            "date": "20/11/25",
+            "drug_name": "INJ. MECPENEM",
+            "prescribed_dosage": "20ml"
+        },
+        {
+            "date": "20/11/25",
+            "drug_name": "INJ. FLUCONAZOLE",
+            "prescribed_dosage": "35"
+        },
+        {
+            "date": "25/11/25",
+            "drug_name": "Inj. Fluconazole",
+            "prescribed_dosage": "35ml"
+        },
+        {
+            "date": "21/11",
+            "drug_name": "Inj. Pum",
+            "prescribed_dosage": "10ml"
+        },
+        {
+            "date": "21/11",
+            "drug_name": "Inj. Metronidazole",
+            "prescribed_dosage": "15ml"
+        },
+        {
+            "date": "22/11/25",
+            "drug_name": "Inj. Fluconazole",
+            "prescribed_dosage": "17ml"
+        },
+        {
+            "date": "22/11/25",
+            "drug_name": "Inj. Paracetamol",
+            "prescribed_dosage": "10ml"
+        },
+        {
+            "date": "23/11",
+            "drug_name": "Inj. Nefopam",
+            "prescribed_dosage": "10ml"
+        },
+        {
+            "prescription_number": "21:09",
+            "date": "28-11-2025",
+            "department": "NA",
+            "drug_name": "NG Feed / RT Feed / NJ Feed",
+            "prescribed_dosage": "52",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "19:27",
+            "date": "28-11-2025",
+            "department": "NA",
+            "drug_name": "NG Feed / RT Feed / NJ Feed",
+            "prescribed_dosage": "107",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "15:00",
+            "date": "28-11-2025",
+            "department": "NA",
+            "drug_name": "NG Feed / RT Feed / NJ Feed",
+            "prescribed_dosage": "117",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "13:00",
+            "date": "28-11-2025",
+            "department": "NA",
+            "drug_name": "NG Feed / RT Feed / NJ Feed",
+            "prescribed_dosage": "107",
+            "issued_dosage": "NA",
+            "frequency": "Fasting",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "07:00",
+            "date": "27-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "58",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "04:00",
+            "date": "27-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "90",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "00:01",
+            "date": "27-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "148",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "16:20",
+            "date": "27-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Fasting Diet",
+            "prescribed_dosage": "174",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "10:00",
+            "date": "27-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Fasting Diet",
+            "prescribed_dosage": "109",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "23:00",
+            "date": "26-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "159",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "16:00",
+            "date": "26-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "150",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "11:32",
+            "date": "26-11-2025",
+            "department": "NA",
+            "drug_name": "Liquid Random Diet",
+            "prescribed_dosage": "227",
+            "issued_dosage": "NA",
+            "frequency": "Random",
+            "route": "NA",
+            "duration": "NA",
+            "instructions": "No data"
+        },
+        {
+            "prescription_number": "10",
+            "date": "04-12-2025",
+            "department": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "drug_name": "10DBOLUS GIVEN 12ML",
+            "prescribed_dosage": "10DBOLUS GIVEN 12ML"
+        },
+        {
+            "prescription_number": "25",
+            "date": "03-12-2025",
+            "department": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "drug_name": "25Kd 1ml/hr going on flow",
+            "prescribed_dosage": "25Kd 1ml/hr going on flow"
+        },
+        {
+            "prescription_number": "26",
+            "date": "02-12-2025",
+            "department": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "drug_name": "10DBOLUS GIVEN 15 ML",
+            "prescribed_dosage": "10DBOLUS GIVEN 15 ML"
+        },
+        {
+            "prescription_number": "199",
+            "date": "01-12-2025",
+            "department": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "drug_name": "Clear",
+            "prescribed_dosage": "Clear"
+        },
+        {
+            "prescription_number": "U2-D4",
+            "date": "12:29:04 PM",
+            "department": "KING HOSPITAL SEC-BAD",
+            "drug_name": "ECG",
+            "prescribed_dosage": "143",
+            "issued_dosage": "144",
+            "frequency": "124",
+            "route": "12 Lead - Standard Placement",
+            "instructions": "Unconfirmed Diagnosis"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula It Shana",
+                "ip_no": "072680060"
+            },
+            "doctor_notes": [
+                {
+                    "date": "18/11/25",
+                    "time": "10 PM",
+                    "consultants": [
+                        "Mr. Anil Kumar Jnr",
+                        "Dr. Dhan"
+                    ],
+                    "raw_note": "CLB MR. ANIL KUMAR JNR & Dhan\nDL Flu clo PA Banding for large PMVCD, clomox & PA embolism by\nAC mod,\nAtelecta,\nRJ-B-AE(+) mild HSO\nCO2-HSO2(+)\nPlA - R-Left\nPP-WF, O2T (free slow)\n- Wt PD\n- Plan and for surgical wound",
+                    "diagnosis": [
+                        "CLB",
+                        "Atelecta",
+                        "RJ-B-AE(+) mild HSO",
+                        "CO2-HSO2(+)",
+                        "PlA - R-Left",
+                        "PP-WF",
+                        "O2T (free slow)",
+                        "Wt PD",
+                        "Plan and for surgical wound"
+                    ],
+                    "ventilator": {
+                        "mode": "AC mod"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.37",
+                            "pco2": "55",
+                            "po2": "31.8"
+                        }
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Clomox"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "Glucometer Random Blood Sugar"
+                        }
+                    ],
+                    "treatment_plan": [
+                        "DL Flu clo PA Banding for large PMVCD",
+                        "Plan and for surgical wound"
+                    ]
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "25/04/2023",
+                    "consultants": [
+                        "Mr. Anil Sir",
+                        "Team"
+                    ],
+                    "raw_note": "25/04/2023 clsko Mr. Anil sir & team\nD - Flucoflo PA bending\npm c VSD for closure & PA absolving.\nAc - mid.\nStemic\nCO - S2 E O\nmmony O\nR.P. BA E O\npla - soft\nPPWY Cnt (320)\nAeu\nPlanned for\nmusi cul concem",
+                    "diagnosis": [
+                        "Flucoflo PA bending",
+                        "VSD for closure",
+                        "PA absolving",
+                        "Ac - mid.",
+                        "Stemic",
+                        "CO - S2 E O",
+                        "mmony O",
+                        "R.P. BA E O",
+                        "pla - soft",
+                        "PPWY Cnt (320)",
+                        "Aeu",
+                        "Planned for musi cul concem"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (18/11/2025 7:00AM to 19/11/2025 7:00AM) of Nurse's Progress Notes",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "07:48",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CASE HAND OVER GIVEN TO RN:SRUTHI"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "20:08",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN:SRUTHI",
+                        "VISITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS.COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PTCICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (19/11/2025 7:00AM to 20/11/2025 7:00AM) of Nurse's Progress Notes",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "19-11-2025",
+                    "time": "07:05",
+                    "notes": [
+                        "NBM FROM 2AM",
+                        "BLOOD RESERVED 3PCV.2FFP, 2RDP CONFIRMED BY BALAKRISHNA",
+                        "ARGYASREE APPROVAL GIVEN BY HEMANTH",
+                        "CASE SHIFTED TO OT"
+                    ]
+                },
+                {
+                    "documented_by": "Samitha",
+                    "documented_on": "19-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HANDOVER GIVEN BY RN AARTHI",
+                        "CASE OF VENTRICULAR SEPTAL DEFECT + PULMONARY ARTERY BANDING",
+                        "SURGERY DONE ON 19/11/25",
+                        "ASSESSED GENERAL CONDITION OF THE CHILD",
+                        "CHILD IS ON VENTILATOR",
+                        "CHILD IS UNCONSCIOUS",
+                        "PCV VG MODE",
+                        "FIO2 - 70%",
+                        "TV - 60",
+                        "RATE - 30",
+                        "I:E - 1:2",
+                        "PEEP - 5",
+                        "P.MAX - 60"
+                    ],
+                    "ventilator_support": {
+                        "mode": "PCV VG",
+                        "fio2": "70%",
+                        "peep": "5"
+                    }
+                },
+                {
+                    "notes": [
+                        "ACCESS",
+                        "CENTRAL LINE - RIGHT JUGULAR",
+                        "ARTERIAL LINE - RIGHT FEMORAL",
+                        "PERIPHERAL LINE - LEFT HAND",
+                        "FOLEY'S CATHETER",
+                        "ICD - RP+M",
+                        "ET TUBE 5.0 MM UNCUFFED KEPT ORALLY @CMS",
+                        "FEEDY 8FG KEPT NASALLY"
+                    ],
+                    "access_lines": [
+                        {
+                            "type": "central",
+                            "location": "right jugular"
+                        },
+                        {
+                            "type": "arterial",
+                            "location": "right femoral"
+                        },
+                        {
+                            "type": "peripheral",
+                            "location": "left hand"
+                        }
+                    ],
+                    "procedures_done": [
+                        {
+                            "type": "foley's catheter"
+                        }
+                    ]
+                },
+                {
+                    "notes": [
+                        "SUPPORT",
+                        "INJ. ADRENALINE 0.8ML/HR",
+                        "INJ. CALCIUM - 2ML/HR",
+                        "INJ. MILRINONE - 0.7ML/HR",
+                        "IVF - 9.8ML/HR"
+                    ],
+                    "inotropes": [
+                        {
+                            "type": "adrenaline",
+                            "dose": "0.8ML/HR"
+                        },
+                        {
+                            "type": "calcium",
+                            "dose": "2ML/HR"
+                        },
+                        {
+                            "type": "milrinone",
+                            "dose": "0.7ML/HR"
+                        }
+                    ],
+                    "medications_given": [
+                        {
+                            "type": "ivf",
+                            "dose": "9.8ML/HR"
+                        }
+                    ]
+                },
+                {
+                    "notes": [
+                        "MONITORED VITALS AND RECORDED IN POST OPERATIVE CARDIOTHORACIC CHART",
+                        "MEASURED DRAINS",
+                        "MEASURED URINE OUTPUT",
+                        "PERIPHERAL LINE FLUSHED",
+                        "LINE IS PATENT",
+                        "CONTINUE VENTILATION"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Babygirl T. Prashana",
+                "umr_no": "2526055129",
+                "ip_no": "30060",
+                "age_gender": "2Y/Female",
+                "department": "CARDIO PULMONARY REHABILITATION"
+            },
+            "summary_period": "24Hr Summary (DD/MM/YYYY H:MMAM to DD/MM/YYYY H:MMAM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Navi",
+                    "documented_on": "03-12-2025 08:00",
+                    "assessment": "*Chest vibration given & vibratory chest percussion given",
+                    "intervention": "-Chest vibration given & vibratory chest percussion given\n-Tauched tickling done\n-Spirited cough-not productive good effect\n-Positioning done"
+                },
+                {
+                    "documented_by": "Navi",
+                    "documented_on": "03-12-2025 09:00",
+                    "assessment": "*Chest vibrations given & vibratory chest percussion given",
+                    "intervention": "-Chest vibrations given & vibratory chest percussion given\n-Tauched tickling done\n-Spirited cough-not productive good effect\n-Positioning done"
+                },
+                {
+                    "documented_by": "Navi",
+                    "documented_on": "03-12-2025 09:30",
+                    "assessment": "*Chest vibrations given & vibratory chest percussion given",
+                    "intervention": "-Chest vibrations given & vibratory chest percussion given\n-Tauched tickling done\n-Spirited cough-not productive good effect\n-Positioning done"
+                },
+                {
+                    "documented_by": "Navi",
+                    "documented_on": "03-12-2025 08:30",
+                    "assessment": "*Chest vibrations given & vibratory chest percussion given",
+                    "intervention": "-Chest vibrations given & vibratory chest percussion given\n-Tauched tickling done\n-Spirited cough-not productive good effect\n-Positioning done"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Tampula Ikshana",
+                "age_gender": "2Y/F",
+                "department": "KIMS"
+            },
+            "summary_period": "24Hr Summary (DD/MM/YYYY H:MMAM to DD/MM/YYYY H:MMAM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "assessment": "*Delayed Melena",
+                    "intervention": "*Case accepted ASA IV\n*NBM 8hrs priority\n*Shift to OT on call\n*Arrange adequate blood products"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl T.I Kehana",
+                "umr_no": "2526055129",
+                "ip_no": "2526030060",
+                "age_gender": "2Y/Female",
+                "department": "CARDIO PULMONARY REHABILITATION"
+            },
+            "summary_period": "24Hr Summary (DD/MM/YYYY H:MMAM to DD/MM/YYYY H:MMAM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "assessment": "CHD! VSD+ PA Rebanding"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (15/11/2025 16:28AM to 18/11/2025 12:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "15/11/25 16:28",
+                    "assessment": "*Neb 3% NS",
+                    "intervention": "*Neb 3% NS",
+                    "rationale": "*Neb 3% NS",
+                    "evaluation": "*Neb 3% NS"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "16/11/25 08:30PM",
+                    "assessment": "*Initial dietary guidelines has explained to patient and attendant",
+                    "intervention": "*Initial dietary guidelines has explained to patient and attendant",
+                    "rationale": "*Initial dietary guidelines has explained to patient and attendant",
+                    "evaluation": "*Initial dietary guidelines has explained to patient and attendant"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "16/11/25 10:00PM",
+                    "assessment": "*Neb 3%",
+                    "intervention": "*Neb 3%",
+                    "rationale": "*Neb 3%",
+                    "evaluation": "*Neb 3%"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "17/11/25 06:00AM",
+                    "assessment": "*Neb 3x15",
+                    "intervention": "*Neb 3x15",
+                    "rationale": "*Neb 3x15",
+                    "evaluation": "*Neb 3x15"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "17/11/25 2PM",
+                    "assessment": "*Neb 120ml",
+                    "intervention": "*Neb 120ml",
+                    "rationale": "*Neb 120ml",
+                    "evaluation": "*Neb 120ml"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "18/11/25 10:00AM",
+                    "assessment": "*Syp Zincovit Levolin neb 3% NS neb",
+                    "intervention": "*Syp Zincovit Levolin neb 3% NS neb",
+                    "rationale": "*Syp Zincovit Levolin neb 3% NS neb",
+                    "evaluation": "*Syp Zincovit Levolin neb 3% NS neb"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "18/11/25 06:00AM",
+                    "assessment": "*Levolin neb 3% NS neb",
+                    "intervention": "*Levolin neb 3% NS neb",
+                    "rationale": "*Levolin neb 3% NS neb",
+                    "evaluation": "*Levolin neb 3% NS neb"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "18/11/25 12:00PM",
+                    "assessment": "*Levolin neb 3% NS neb",
+                    "intervention": "*Levolin neb 3% NS neb",
+                    "rationale": "*Levolin neb 3% NS neb",
+                    "evaluation": "*Levolin neb 3% NS neb"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "18/11/25 06:00AM",
+                    "assessment": "*Levolin neb 3% NS neb",
+                    "intervention": "*Levolin neb 3% NS neb",
+                    "rationale": "*Levolin neb 3% NS neb",
+                    "evaluation": "*Levolin neb 3% NS neb"
+                },
+                {
+                    "documented_by": "Aniket",
+                    "documented_on": "18/11/25 12:00PM",
+                    "assessment": "*Levolin neb 3% NS neb",
+                    "intervention": "*Levolin neb 3% NS neb",
+                    "rationale": "*Levolin neb 3% NS neb",
+                    "evaluation": "*Levolin neb 3% NS neb"
+                }
+            ]
+        },
+        {
+            "summary_period": "24Hr Summary (DD/MM/YYYY H:MMAM to DD/MM/YYYY H:MMAM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "18/11/2025 @6pm",
+                    "assessment": "3/1 NS web: Zincovit drops",
+                    "intervention": "Attender"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "19/11/2025",
+                    "assessment": "Parents came to ICU visited the mother baby",
+                    "intervention": "Attender"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "20/11/2025",
+                    "assessment": "Parents came to ICU visited the baby",
+                    "intervention": "Attender"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "21/11/2025",
+                    "assessment": "Parents visited the child",
+                    "intervention": "Father"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "22/11/2025",
+                    "assessment": "Parents came to ICU visited the baby",
+                    "intervention": "Father"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "23/11/2025",
+                    "assessment": "Parents visited the baby",
+                    "intervention": "Father"
+                },
+                {
+                    "documented_by": "Anjali",
+                    "documented_on": "24/11/2025",
+                    "assessment": "Parents visited the baby in ICU",
+                    "intervention": "Mother"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tamapula Ikshana Narayan",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANNE PUMARMD",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (15/11/2025 16:28 to 15/11/2025 19:30) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "None",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "BP 100/56 mmHg",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "SpO2 98 %RA",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "HR 112 BPM",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Temp. 98.2 °F",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "RR 30 RPM",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Level of Consciousness Alert",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Weight 6.4 Kg",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Height 74 cm",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "BMI Underweight 10.06",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Orientation to Patient Room",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Orientation to Patient A/C",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Orientation to Patient TV",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Orientation to Patient Nurse call bell",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Orientation to Patient F&B Service",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Speech Slurred",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Impairment / Disability None",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Ability to eat Fully dependent",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Ability to batb None",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Allergies/Adverse reactions None",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Medication Reconciliation list NA",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Source of Previous Medication List NA",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Sleeping pattern Normal",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Respiration Breathing Pattern Normal",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Gastrointestinal condition Normal",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Bowel Regular",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Bladder Normal",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Skin Warm",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "15-11-2025 19:30",
+                    "assessment": "Pressure sore None",
+                    "intervention": "None",
+                    "rationale": "None",
+                    "evaluation": "None"
+                }
+            ]
+        },
+        {
+            "summary_period": "24Hr Summary (DD/MM/YYYY H:MMAM to DD/MM/YYYY H:MMAM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "15-11-2025 19:45",
+                    "assessment": "No Pain(0)",
+                    "intervention": "No Pain(0)",
+                    "rationale": "No Pain(0)",
+                    "evaluation": "No Pain(0)"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (03/12/2025 7:00AM to 04/12/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 08:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 12:00",
+                    "assessment": "Risk for fall related to NOT KEEPING SIDE RAILS",
+                    "intervention": "Assess the patient physical and mental status and modified fall risk assessment. Educate the patient and family for prevention of fall/injury Orient the patient on room facility and nurse call bell",
+                    "rationale": "To prevent fall",
+                    "evaluation": "Patient is prevented from fall"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030050"
+            },
+            "summary_period": "24Hr Summary (04/12/2025 11:54AM to 04/12/2025 11:54AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "03-12-2025 22:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure. *Assess the ventilator settings and alarm system every hour. *Maintain client in a High-Fowler's position as tolerated. Frequently check the position.",
+                    "rationale": "*Increasing Paco2 and decreasing PaO2 indicates respiratory failure. If the client's condition begins to fail, the respiratory rate and depth decreases and Paco2 begin to rise. *Assessment ensures that settings are accurate and alarms are functional. *Correct ET tube placement is important for effective mechanical ventilation. *Assessment ensures that settings are accurate and alarms are functional.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "04-12-2025 00:17",
+                    "assessment": "Risk for infections relate to invasive lines and colostomy site",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "age_gender": "2Y/Female",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "nursing_station": "B3 7TH PAEDIATRIC CTICU WING",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "initial_insertion": {
+                "insertion_type": "Intubation",
+                "insertion_done_by": "Dr. Nagarajan.R",
+                "nurse_station": "TG-Secunderabad_7TH NEW BLOCK NS",
+                "date_of_placement": "19-11-2025 09:40",
+                "tube_size": "5",
+                "no_of_attempts": "1",
+                "event_type": "Elective",
+                "reason_for_intubation": "cardiac surgery",
+                "patient_in_supine_position_neck_flexed": "Yes",
+                "aseptic_technique_followed": "Yes",
+                "sterile_equipment_used": "Yes",
+                "handwash_after_procedure": "Yes",
+                "mouth_inspection_oral_suction": "Yes",
+                "waste_discarded_appropriately": "Yes"
+            },
+            "removal_details": {
+                "removed_by": "Dr. Nagarajan.R",
+                "removed_date": "21-11-2025 19:38"
+            },
+            "maintenance_bundle": [
+                {
+                    "date": "21-11-2025",
+                    "day": "Day 3",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "NO",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        }
+                    ]
+                },
+                {
+                    "date": "20-11-2025",
+                    "day": "Day 2",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        }
+                    ]
+                },
+                {
+                    "date": "19-11-2025",
+                    "day": "Day 1",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "ip_no": "2526030060"
+            },
+            "maintenance_bundle": [
+                {
+                    "date": "11/12/25",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene"
+                        },
+                        {
+                            "item": "Mask worn (written as \"es, mask worn\" or \"Yes, mask worn\")"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning"
+                        },
+                        {
+                            "item": "Subglottic suction"
+                        },
+                        {
+                            "item": "Postural/lateral rotation"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)"
+                        },
+                        {
+                            "item": "DVT prophylaxis"
+                        },
+                        {
+                            "item": "Sedation vacation"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": []
+}

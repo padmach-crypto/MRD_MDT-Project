@@ -1,0 +1,415 @@
+{
+    "prescriptions": [
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+            "ip_no": "IPSE2526030060",
+            "umr_no": "MRSE2526055129",
+            "doctor_name": "DR. ANIL KUMAR. D",
+            "ward_room_bed": "PCTICU/PCTICU/BED-3",
+            "address": "25-8-620, SHANTHI NAGAR",
+            "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+            "date": "19/11/2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPSE2528030060",
+            "mrse_id": "MRSE2528055129",
+            "kims_id": "KIMS-CS/EF/03",
+            "date_time": "12-12-2025 12:41 PM",
+            "date": "19/11/2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "ip_number": "JPSE2526030060",
+            "mrse_number": "MRSE2526055129",
+            "kims_cse_number": "KIMS-CSF/03",
+            "date": "04/12/2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ipw": "IPSE2526030060",
+            "mrse": "MRSE2526055129",
+            "kims": "KIMS-ICS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPRIPSE25260300080",
+            "hospital_id": "MSE2526055129",
+            "hospital": "KIMS-CS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ip": "IPSE2526030060",
+            "mrse": "MRSE2526055129",
+            "kims": "KIMS-ICS/E/F/03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPK/PSE2528030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS-CS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "ip_number": "IPSE2526030060",
+            "mrse_number": "MRSE2526055129",
+            "hospital": "KIMS/CS/EF/03"
+        },
+        {
+            "patient_name": "Baby G4 TAMPUA IKSHANA",
+            "patient_id": "IPK/IPSE25260300082 (MRS2526055129)",
+            "date_time": "12-2025 12:32 PM",
+            "lab_test": {
+                "blood_cells": {
+                    "metamyelocytes": "null",
+                    "band_forms": "null",
+                    "polymorphs": "85%",
+                    "lymphocytes": "90%",
+                    "eosinophils": "0%",
+                    "monocytes": "6%",
+                    "basophils": "%",
+                    "prolymphocytes": "0-2%",
+                    "abnormal_cells": "null",
+                    "plasma_cells": "null",
+                    "atypical_cells": "null",
+                    "reactive_lymphocytes": "null"
+                },
+                "arterial_blood_gases": {
+                    "ph": "7.35",
+                    "pco2": "37 mmHg",
+                    "po2": "179 mmHg",
+                    "cna+": "146 mmol/L",
+                    "ck+": "3.7 mmol/L",
+                    "ccl": "1.43 mmol/L",
+                    "cca++": "2.3 mmol/L",
+                    "clac": "4.1 mmol/L",
+                    "cthb": "g/dL",
+                    "so2": "100%",
+                    "hctc": "38%",
+                    "fo2hbe": "%",
+                    "fco2hbe": "%",
+                    "ca++": "1.40",
+                    "fmethb": "%",
+                    "fhhbe": "%",
+                    "ctbil": "null",
+                    "chco3(p.stc)": "21.3 mmol/L",
+                    "chco3(p)c": "20.4 mmol/L",
+                    "ctco2(b)c": "null",
+                    "ctco2(p)c": "null",
+                    "cto2e": "Vol%",
+                    "ch+c": "null",
+                    "ch+(t)c": "null",
+                    "thbc": "11.8 g/dL",
+                    "be(b)": "-4.7 mmol/L"
+                }
+            }
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "patient_id": "IP#IPSE2526030060",
+            "mrn": "MRSE2526055129",
+            "kims_id": "KIMS-ICS/EF/03",
+            "date": "20-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "ip_number": "IPSE2526030000",
+            "mrse_number": "MRSE2526055129",
+            "hospital": "KIMS/CS/EF/03",
+            "date": "21-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "patient_id": "IP#PSE2528030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS-CS/EF/03",
+            "date": "21-11-2025"
+        },
+        {
+            "patient_name": "Baby Gut TAMPULA IKSHANA",
+            "ipf": "IPSE2526030090",
+            "mrs": "MRE2526055129",
+            "kims": "KIMS-ICS/EF03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ip_number": "IPSE252030080",
+            "mrse_number": "MRSE2526055129",
+            "kims_icse_ef": "03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "patient_id": "IPk:IPSE2526030060 (MRSE25260055129)",
+            "hospital": "KIMS/ICS/EF/03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPSE2526030080",
+            "mrn": "MRSE2526055129",
+            "hospital": "KIMS-CS/EF/03",
+            "date": "22-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "patient_id": "IPkJPSE2526030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS/CS/EF/03",
+            "date_time": "1-12-2025 12:32 PM"
+        },
+        {
+            "patient_name": "Ikshana",
+            "age": "24",
+            "sex": "F",
+            "ip_no": "2526030060",
+            "ward": "12C",
+            "date": "07/11/20",
+            "chief_complaints": "hole of PA Bandy for Larynx VP VSD, Larynx Post ASD",
+            "history_of_present_illness": "A 24 yr old female child through Vag. She faints Hole of PA Bandy for Larynx VP VSD, Larynx Post ASD planned for Re-do sternotomy, VSD closure, PA banding & ASD closure. No Ulofow, CoCo, Weight loss, Bluish discoloration of lips",
+            "history_of_past_illness": {
+                "hypertension": "Nil Significant",
+                "heart_disease": "Rheum for 3 months",
+                "liver_disease": "Before",
+                "thyroid": "Anamcorda",
+                "any_other_specify": "hole of PA Bandy for Larynx VP VSD, Larynx Post ASD",
+                "known_case_of_pulmonary_TB": "Nil Significant",
+                "known_case_of_MRSA_VRE_Candida_auris_infection_fever_and_skin_rash": "Nil Significant",
+                "watery_stools": "Nil Significant",
+                "watery_red_eyes": "Nil Significant"
+            }
+        },
+        {
+            "PersonalHistory": {
+                "MaritalStatus": "Single",
+                "Habits": {
+                    "TobaccoUse": "No",
+                    "AlcoholUse": "No"
+                },
+                "Diet": "Veg",
+                "AnyOther": "Puu aep"
+            },
+            "FamilyHistory": {
+                "DiabetesDM": false,
+                "HypertensionHTN": false,
+                "AsthmaCOPD": false,
+                "TB": false,
+                "DrugAllergy": false,
+                "HeartDisease": false,
+                "KidneyDisease": false,
+                "LiverDiseases": false,
+                "Cancer": false,
+                "Stroke": false,
+                "Seizures": false,
+                "AnyOther": "J-mong-fogbn able to work with support"
+            },
+            "Allergies": {
+                "MedicationAllergy": false,
+                "Foods": "Clif wptPa Spn",
+                "AnyOther": "Bisfhe40a"
+            },
+            "OldMedicationReconciliation": {
+                "SourceOfPreviousMedicationList": {
+                    "PatientOldPrescription": false,
+                    "FamilyRecall": false,
+                    "PreviousDischargePapers": false,
+                    "Others": false,
+                    "ThisPatientIsNotOnAnyPrescriptions": true,
+                    "OverTheCounterMedicationsOrHerbalRemedies": false,
+                    "IncludedInTheTreatmentChart": false
+                }
+            },
+            "GeneralPhysicalExamination": {
+                "VitalSigns": {
+                    "PulseRate": "110",
+                    "HeartRate": "110",
+                    "BP": "98/60 mmHg",
+                    "RespRate": "27",
+                    "Temp": "98.6 F",
+                    "SpO2": "95",
+                    "Weight": "Kgs",
+                    "Built": "",
+                    "AnyOtherFindings": ""
+                },
+                "Appearance": {
+                    "PallorAnaemia": false,
+                    "Jaundice": false,
+                    "Cyanosis": false,
+                    "Edema": false,
+                    "Dyspnoea": false
+                },
+                "LNEnglargement": {
+                    "Cervical": false,
+                    "Axillary": false,
+                    "Inguinal": false,
+                    "OtherAreas": ""
+                }
+            }
+        },
+        {
+            "prescription_number": "1966",
+            "patient_name": "Giri Tampula Ikshana",
+            "ip_number": "E2526030060",
+            "date": "30/11/25",
+            "ward_department": "PITILU",
+            "drug_name": "INJ: FENTANYL",
+            "dosage": "50mcg",
+            "prescription_details": "prescribed_dosage: 300mcg | issued_dose: 300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "100mcg",
+            "prescription_details": "10ml (1ampule)"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "26/11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg",
+            "prescription_details": "prescribed_dosage: 500mcg | issued_dose: 500mcg"
+        }
+    ],
+    "document_sections": {
+        "DEATH SUMMARY": [
+            {
+                "image": "Image_005.jpg",
+                "ocr_text": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PDA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PDA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PDA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith",
+                "treatment_summary": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PDA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PDA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PDA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith"
+            }
+        ],
+        "OPERATION NOTES": [
+            {
+                "image": "Image_006.jpg",
+                "ocr_text": "12202512.41PM tNaBabyGTAMPASAPSE252030060MRSE2528055129KMSCSF/03 ON EXAMINATION Weight:6.4 kg PR112/min RR29/min, BP98/60 mm Hg, SpO2:95%on room air CVSS1S2+ RSB/LAE+,clear P/A:Soft.BS+.No organomegaly CNS:NAD COURSE IN THE HOSPITAL Operation Notes: Diagnosis: Large VSD/ASD.S/p PDA Banding Surgery: Redo sternotomy and Redo ICR-PA DebandingIntra cardiac repair of VSD/ASD 19/11/2025 Findings: Cardiomegaly with dilated RA/RV. Adhesion present over heart great arteries.PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+. Procedure: Redo sternotomy done.Adhesion released, CPB established,PA band dissected.Cooled to 28 C.LV vented. Aorta cross clamped,root plegia given.RA opened,VSD repaired with pericardial patch to route LV to aorta RVOT muscle bundle incised.PA band dissected,removed. PDA opened. repaired by making a separate a pericardial patch leaving a central PFO.RA closure done.Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics SpO2 and acceptable LAP.Decannulation done. Hemostasis checked.Chest closure done. Re-exploration done from 8 PM to 9 PM. Course in the Hospital: A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSDASD closure.planned for Redo sternotomyVSD.ASD closure and PDA Debanding. After sending required investigations baby was taken for VSD closure with PDA Debanding on 19th November 2025. was electively intubated and after surgery shifted to PCTICU with ET in situ on mechanical ventilation support.Inotropes.IV fluids, IV antibiotics were continued.Closed monitoring of vitals along with GRBS urine output. chest tube drain were done.Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support.On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone,Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given.Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium",
+                "treatment_summary": "12202512.41PM tNaBabyGTAMPASAPSE252030060MRSE2528055129KMSCSF/03 ON EXAMINATION Weight:6.4 kg PR112/min RR29/min, BP98/60 mm Hg, SpO2:95%on room air CVSS1S2+ RSB/LAE+,clear P/A:Soft.BS+.No organomegaly CNS:NAD COURSE IN THE HOSPITAL Operation Notes: Diagnosis: Large VSD/ASD.S/p PDA Banding Surgery: Redo sternotomy and Redo ICR-PA DebandingIntra cardiac repair of VSD/ASD 19/11/2025 Findings: Cardiomegaly with dilated RA/RV. Adhesion present over heart great arteries.PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+. Procedure: Redo sternotomy done.Adhesion released, CPB established,PA band dissected.Cooled to 28 C.LV vented. Aorta cross clamped,root plegia given.RA opened,VSD repaired with pericardial patch to route LV to aorta RVOT muscle bundle incised.PA band dissected,removed. PDA opened. repaired by making a separate a pericardial patch leaving a central PFO.RA closure done.Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics SpO2 and acceptable LAP.Decannulation done. Hemostasis checked.Chest closure done. Re-exploration done from 8 PM to 9 PM. Course in the Hospital: A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSDASD closure.planned for Redo sternotomyVSD.ASD closure and PDA Debanding. After sending required investigations baby was taken for VSD closure with PDA Debanding on 19th November 2025. was electively intubated and after surgery shifted to PCTICU with ET in situ on mechanical ventilation support.Inotropes.IV fluids, IV antibiotics were continued.Closed monitoring of vitals along with GRBS urine output. chest tube drain were done.Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support.On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone,Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given.Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium"
+            },
+            {
+                "image": "Image_007.jpg",
+                "ocr_text": "12-20251232PM corrections were given and maintenance was continued. On 26th November 2025,reinserted central line under all aseptic conditions..Later baby was shifted to PICU.Baby was continued on mechanical ventilation Baby had-abdominal distension not passing stools screening UsG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestineX-ray erect abdomen was done s/o pneumoperitoneum, paediatric surgeon opinion was taken and baby was taken for exploratory laporotomy with resection of gangrenous bowel and ileostomy was done.In view of clinical deterioration repeat blood culture,serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done,antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (8P) required escalation of inotropic and ventilation support.Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes Inj.Adrenaline) and bag and tube ventilation followed by maximal ventilation and inotropic support Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 0724 AM on 4th December 2025 Cause of Death: Immediate cause of Death :ARDS Antecedent cause of Death :sepsis with shock Underlying cause of Death :S/p VSD,ASD,S/p PDA Debanding INVESTIGATIONS DONE DURING THE COURSE TOF STAY IP Investigations ARTERIAL BLOODGASESABG-19-11-2025 09:57 Parameter Result Normal Range PH 7.30 PCO2 7.350-7.450 45 mmHg PO2 32.045.0mmHg 64mmHg CNA 75.0-100.0mmHg 135mmol/L CK+ 134.0-146.0mmol/L 3.8 mmol/L CCL 3.5-5.5mmol/L mmol/L CCA++ 96-108mmol/L 1.18 mmol/L CLAC 1.15-1.32 mmol/L 0.8 mmol/L CGLU 0.5-1.6mmol/L 3.9 mmol/L CTHB 3.9-6.1 mmol/L g/dL SpO2 .g/dL %06 HCTC .% 49% FO2HBE -.% % FCOHB .% CA++(7.4 null 1.13 FMETHB null % FHHBE % %\". CTBIL .% CHCO3(P.ST)C null 21.3 mmo/L CHCO3(P)C 22.1 mmol/L .mmol/ CTCO2(B)C 22.0-28.0 mmol/L null",
+                "treatment_summary": "12-20251232PM corrections were given and maintenance was continued. On 26th November 2025,reinserted central line under all aseptic conditions..Later baby was shifted to PICU.Baby was continued on mechanical ventilation Baby had-abdominal distension not passing stools screening UsG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestineX-ray erect abdomen was done s/o pneumoperitoneum, paediatric surgeon opinion was taken and baby was taken for exploratory laporotomy with resection of gangrenous bowel and ileostomy was done.In view of clinical deterioration repeat blood culture,serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done,antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (8P) required escalation of inotropic and ventilation support.Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes Inj.Adrenaline) and bag and tube ventilation followed by maximal ventilation and inotropic support Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 0724 AM on 4th December 2025 Cause of Death: Immediate cause of Death :ARDS Antecedent cause of Death :sepsis with shock Underlying cause of Death :S/p VSD,ASD,S/p PDA Debanding INVESTIGATIONS DONE DURING THE COURSE TOF STAY IP Investigations ARTERIAL BLOODGASESABG-19-11-2025 09:57 Parameter Result Normal Range PH 7.30 PCO2 7.350-7.450 45 mmHg PO2 32.045.0mmHg 64mmHg CNA 75.0-100.0mmHg 135mmol/L CK+ 134.0-146.0mmol/L 3.8 mmol/L CCL 3.5-5.5mmol/L mmol/L CCA++ 96-108mmol/L 1.18 mmol/L CLAC 1.15-1.32 mmol/L 0.8 mmol/L CGLU 0.5-1.6mmol/L 3.9 mmol/L CTHB 3.9-6.1 mmol/L g/dL SpO2 .g/dL %06 HCTC .% 49% FO2HBE -.% % FCOHB .% CA++(7.4 null 1.13 FMETHB null % FHHBE % %\". CTBIL .% CHCO3(P.ST)C null 21.3 mmo/L CHCO3(P)C 22.1 mmol/L .mmol/ CTCO2(B)C 22.0-28.0 mmol/L null"
+            },
+            {
+                "image": "Image_008.jpg",
+                "ocr_text": "112-202512:41PM PanNamGTALAKSHAPSE252603006MRSE2526056129KCSF03 Parameter Result Normal Range CTO2E Vo1% .Vol% CH+C null CH+(T)C null THBC 15.2 g/dL 13.5-18.0 g/dL BE(B) -4.4 mmol/L -2.0-3.0 mmol/L CBASE(B.OXC null CBASE(ECF.OXC -4.3 null ARTERIAL BLO0DGASES ABG-19-11-2025 13:13 Parameter Result Normal Range PH 7.47 7.350-7.450 PCO2 29mmHg 32.0-45.0mmHg PO2 227 mmHg 75.0-100.0 mmHg CNA+ 137 mmol/L 134.0-146.0 mmol/L CK+ 3.7 mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108 mmol/L CCA++ 0.73 mmol/L 1.15-1.32mmol/L CLAC 1.7 mmol/L 0.5-1.6 mmol/L CGLU 4.8mmol/L 3.9-6.1mmol/L CTHB 7P/6 .g/dL SpO2 100% .% HCTC 33% .% FO2HBE % .% FCOHB null CA++7.4 0.75 null FMETHB % ..% FHHBE % %- CTBIL null CHCO3(P.ST)C 23.6 mmol/L .mmol/L CHCO3-(P)C 21.1mmol/L 22.0-28.0mmol/L CTCO2(B)C null CTCO2P)C null CTO2E Vol% .Vor% CHC null CH+(T)C null THBC 10.2 g/dL 13.5-18.0g/dL BE(B) -1.8mmol/L 2.0-3.0mmol/L CBASEB.OXC null CBASE(ECF,OXC -2.6 null ARTERIALBLOODGASESABG-19-11-2025 14:18 Parameter Result Normal Range PH 7.48 7.350-7.450 PCO2 25mmHg 32.0-45.0mmHg 71",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_009.jpg",
+                "ocr_text": "12-20251232PM Parameter Result Normal Range CNA+ 140 mmol/L CK 134.0-146.0mmo/L 3.7 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 0.77 mmol/L 1.15-1.32 mmol/L CLAC 2.2 mmol/L 0.5-1.6 mmol/L CGLU 5.1 mmo/L CTHB 3.9-6.1mmol/L g/dL SpO2 .g/dL 100% HCTC -.% 33% FO2HBE .% % FCOHB -.% CA++(7.4) null 0.80 FMETHB null % FHHBE .% % CTBIL .% CHCO3P.STC null 22.0 mmol/L CHCO3-(P)C .mmol/L 18.6mmol/L 22.0-28.0 mmoL CTCO2(B)C CTCO2(P)C null CTO2E null Vo1% CH+C .V0% CH+(T)C null THBC null 10.2 g/dL 13.5-18.0g/dL BE(B) 3.8 mmol/L 2.0-3.0mmol/ CBASE(B.OXC CBASE(ECF.OX)C null 4.9 null ARTERIAL BLOOD GASESABG)-19-11-2025 15:33 Parameter Result Normal Range PH 7.44 PCO2 7.350-7.450 35mmHg 32.0-45.0mmHg PO2 199 mmHg 75.0-100.0mmHg CNA+ 147 mmol/L 134.0-146.0 mmol/L CK+ 3.3mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 0.86mmol/L 1.15-1.32mmol/L CLAC 3.3 mimolL 0.51.6mmol/L CGLU 5.8 mmol/L CTHB 3.9-6.1mmol/L g/dL SpO2 .g/dL 100% .% HCTC 42% .% FO2HBE % FCOHB % CA++(7.4 null 0.87 CHCTUD null",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_010.jpg",
+                "ocr_text": "12-202512.41P PLASSE2526030MRSE226055129KF03 Parameter Result Normal Range FHHBE % .% CTBIL null CHCO3(P,ST)C 25.0 mmol/L .mmo/L CHCO3-(P)C 23.8 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2P)C null CTO2E .V01% CH+C null CH+(T)C null THBC 13.0g/dL 13.5-18.0 g/dL BE(B) 0.0mmol/L 2.0-3.0mmol/L CBASE(B.OXC null CBASE(ECF,OX)C -0.4 null ARTERIALBLOODGASESABG-19-11-202516:39 Parameter Result Normal Range PH 7.33 7.350-7.450 PCO2 49mmHg 32.0-45.0mmHg PO2 120 mmHg 75.0-100.0 mmHg CNA+ 143 mmol/L 134.0-146.0mmol/L CK+ 2.6mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108 mmol/L CCA++ 0.79mmol/L 1.15-1.32 mmol/L CLAC 2.3 mmol/L 0.5-1.6mmol/L CGLU 11.8 mmol/L 3.9-6.1 mmol/L CTHB g/dL .g/dL SpO2 98% .% HCTC 36% .% FO2HBE % -.% FCOHB null CA++(7.4 0.77 null FMETHB % -.% FHHBE % .% CTBIL null CHCO3P.STC 24.5 mmol/L .mmolL CHCO3-(P)C 25.8 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2(P)C null CTO2E Vol% .Vo1% CH+C null CH+(T)C null THBC 11.2 g/dL 13.5-18.0 g/dL BE(B) -0.6 mmol/L -2.0-3.0 mmol/L CBASE(B.OX)C null",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_011.jpg",
+                "ocr_text": "12-20251232PM PmBayGTAMULAKSHANAPPSE2528030060RSE2526055129MSCS/F3 ARTERIALBLO0DGASESABG-19-11-2025 19:55 Parameter Result Normal Range PH 7.39 PCO2 7.3507.450 38mmHg PO2 32.0-45.0 mmHg 230 mmHg 75.0-100.0 mmHg CNA+ 133 mmol/L 134.0-146.0 mmol/L CK+ 2.4 mmolL 3.5-5.5mmol/L CCL mmol/L CCA++ 96-108 mmol/L 0.90 mmol/L 1.15-1.32 mmol/L CLAC 2.2 mmol/L 0.5-1.6 mmol/L CGLU 6.5 mmol/L 3.9-6.1 mmol/L CTHB g/dL -.g/dL SpO2 100% HCTC .% FO2HBE .% % FCOHB % CA++(7.4) null 0.90 FMETHB null % FHHBE ..% % .% CTBIL null CHCO3P.STC 23.7 mmol/L CHCO3-(P)C .mmol 23.0mmol/L CTCO2(B)C 22.0-28.0mmol/L CTCO2(P)C null CTOZE null Vol% CH+C .V1% CH(TC null null THBC 11.2 g/dL 13.5-18.0 g/dL BE(B) 1.7 mmol/L -2.0-3.0 mmol/L CBASE(B.OX)C CBASE(ECF.OX)C null -2.0 null ARTERIALBLO0DGASESABG-20-11-2025 00:59 Parameter Result PH Normal Range 7.39 PCO2 7.350-7.450 40 mmHg 32.0-45.0 mmHg PO2 231mmHg 75.0-100.0mmHg CNA+ 144mmol/L CK+ 134.0-146.0mmol/L 4.3 mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.33 mmol/L 1.15-1.32 mmol/L CLAC 3.4 mmol/L 0.5-1.6mmol/L CGLU 4.9mmol/L 3.9-6.1mmol/L CTHB g/dL SpO2 .g/dL 100% -.%",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_012.jpg",
+                "ocr_text": "12-202512:41PM PNBbyGAMPULASHANAPPSE2526030060(MRSE2526055129KMSCSF/03 Parameter Result Normal Range FO2HBE % -.% FCOHB null CA++(7.4 1.32 null FMETHB % .% FHHBE % .% CTBIL null CHCO3P.STC 24.5 mmol/L -.mmol/ CHCO3-(PC 24.2 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2PC null CTO2E Vol% .Vol% CH+C null CH+(T)C null THBC 12.7 g/dL 13.5-18.0 g/dL BE(B) -0.7 mmol/L -2.0-3.0 mmol/L CBASE(B.OX)C null CBASE(ECF.OX)C -0.8 null BLOODUREA-20-11-202507:04 Parameter Result Normal Range BLOOD UREA 44 mg/dl 15.0-36.0 mg/dl NOTE null CREATININE-20-11-202507:04 Parameter Result Normal Range CREATININE 0.43mg/dl 0.5-1.04 mg/dl EGFR >=75ml/min/1.73m2 NOTE: null COMPLETE BLOODCOUNT-20-11-202509:09 Parameter Result Normal Range HAEMOGLOBIN 12.8 gm% 11.0-14.0gm% HAEMATOCRIT(PCV) 38.1 Vol% 34.0-41.0V01% RBC COUNT 4.27 Millions/cumm 4.0-5.2 Millions/cumm WBC COUNT 11.860cells/cumm 5000-15000cells/cumm PLATELET COUNT 1.7 Lakhs/Cumm 2.0-4.9 Lakhs/Cumm MEAN CELLVOLUME 89.3 75-87 (MCV) MEAN CELL 29.9 pg 24-30pg HAEMOGLOBIN (MCH) MEAN CELL HAEMOGLOBIN 33.6 g 31-37g/ CONCENTRATION (MCHC) RDW-CV 14.8% 11.6-14.0% BLASTS null PROMYELOCYTES null",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_013.jpg",
+                "ocr_text": "12-20251232PM Parameter Result Normal Range METAMYELOCYTES BAND FORMS null POLYMORPHS null 85% 30-53% LYMPHOCYTES %90 35-42% EOSINOPHILS 00% 1.0-6.0% MONOCYTES %60 4.0-6.0% BASOPHILS % PROLYMPHOCYTES 0-2% ABNORMAL CELLS/ null PLASMA CELLS null ATYPICALCELLS null REACTIVE LYMPHOCYTES null COMMENT NOTE null null ARTERIALBLOODGASESABG-20-11-202514:21 Parameter Result Normal Range PH 7.35 7.350-7.450 PCO2 37 mmHg 32.0-45.0mmHg PO2 179 mmHg 75.0-100.0mmHg CNA+ 146 mmol/L CK. 134.0-146.0 mmol/L 3.7 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.43mmolL 1.15-1.32mmol/L CLAC 2.3mmol/L 0.5-1.6mmol/L CGLU 4.1 mmol/L 3.9-6.1 mmol/L CTHB g/dL SpO2 .g/dL 100% HCTC .% 38% FO2HBE -.% % FCOHB .% null CA++(7.4 1.40 FMETHB null % FHHBE .% % CTBIL .% CHCO3(P.STC null 21.3mmol/L CHCO3-P)C .mmol/L 20.4 mmol/L 22.0-28.0mmol/L CTCO2(B)C CTCO2(P)C null CTO2E Vol% null CHC .Vol% CH+TC null THBC null 11.8 g/dL 13.5-18.0g/dL BE(B) 4.7 mmol/L 2.0-3.0mmol/L",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_014.jpg",
+                "ocr_text": "-12-202512:41PM PNyGAMPASHASE2526030060MRSE252605529MSC/03 Parameter Result Normal Range CBASEB.OX)C null CBASE(ECF,OXC -5.2 null X-RAYAPVIEWBEDSIDE-20-11-2025 15:53 Result Normal Range Parameter X-RAY CHEST AP VIEW (BED SIDE FINDINGS:Rotation present.Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.Apparent cardiomegaly.Both hla are null normal.Patchy consolidation in right lung.Rest of the lungs are clear.Bth costophrenic angles and both domes of diaphragm-effusion.Dr.P.M RANGANAYAKULU MD DMRD Radiology) Consultant Radiologist. ARTERIAL BLOODGASESABG-21-11-2025 01:44 Parameter Result Normal Range PH 7.40 7.350-7.450 PCO2 38 mmHg 32.0-45.0mmHg PO2 173 mmHg 75.0-100.0 mmHg CNA+ 142 mmol/L 134.0-146.0mmol/L CK+ 2.7 mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108mmol/L CCA++ 1.27 mmol/L 1.15-1.32 mmol/L CLAC 2.4mmol/L 0.5-1.6 mmolL CGLU 6.5mmol/L 3.9-6.1 mmol/L CTHB g/dL .g/d SpO2 100% .% HCTC 63% .% FO2HBE % .% FCOHB null CA++7.4 1.27 null FMETHB % .% FHHBE % .% CTBIL null CHCO3P.ST)C 24.3 mmol/L .mmol/L CHCO3-(PC 23.5 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2(P)C null CTO2E Vol% .V% CH+C null CH+(T)C null THBC 19.5 g/dL 13.5-18.0g/dL BE(B) -0.9 mmol/L -2.0-3.0mmol/L CBASE(B.OX)C null CBASE(ECF.OX)C -1.3 null COMPLETEBLOODCOUNT-21-11-202509:18 Parameter Result Normal Rango HAEMOGLOBIN 12.2 gm% 11.0-14.0 gm%",
+                "treatment_summary": "-12-202512:41PM PNyGAMPASHASE2526030060MRSE252605529MSC/03 Parameter Result Normal Range CBASEB.OX)C null CBASE(ECF,OXC -5.2 null X-RAYAPVIEWBEDSIDE-20-11-2025 15:53 Result Normal Range Parameter X-RAY CHEST AP VIEW (BED SIDE FINDINGS:Rotation present.Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.Apparent cardiomegaly.Both hla are null normal.Patchy consolidation in right lung.Rest of the lungs are clear.Bth costophrenic angles and both domes of diaphragm-effusion.Dr.P.M RANGANAYAKULU MD DMRD Radiology) Consultant Radiologist. ARTERIAL BLOODGASESABG-21-11-2025 01:44 Parameter Result Normal Range PH 7.40 7.350-7.450 PCO2 38 mmHg 32.0-45.0mmHg PO2 173 mmHg 75.0-100.0 mmHg CNA+ 142 mmol/L 134.0-146.0mmol/L CK+ 2.7 mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108mmol/L CCA++ 1.27 mmol/L 1.15-1.32 mmol/L CLAC 2.4mmol/L 0.5-1.6 mmolL CGLU 6.5mmol/L 3.9-6.1 mmol/L CTHB g/dL .g/d SpO2 100% .% HCTC 63% .% FO2HBE % .% FCOHB null CA++7.4 1.27 null FMETHB % .% FHHBE % .% CTBIL null CHCO3P.ST)C 24.3 mmol/L .mmol/L CHCO3-(PC 23.5 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2(P)C null CTO2E Vol% .V% CH+C null CH+(T)C null THBC 19.5 g/dL 13.5-18.0g/dL BE(B) -0.9 mmol/L -2.0-3.0mmol/L CBASE(B.OX)C null CBASE(ECF.OX)C -1.3 null COMPLETEBLOODCOUNT-21-11-202509:18 Parameter Result Normal Rango HAEMOGLOBIN 12.2 gm% 11.0-14.0 gm%"
+            },
+            {
+                "image": "Image_015.jpg",
+                "ocr_text": "12-202512:32PM Parameter Result RBC COUNT Normal Range 4.10 Millions/cumm WBC COUNT 4.0-5.2 Millions/cumm 22,790cells/cumm PLATELET COUNT 1.50 Lakhs/Cumm MEAN CELLVOLUME 2.0-4.9 Lakhs/Cumm (MCV) 88.6 75-87 MEAN CELL HAEMOGLOBIN (MCH) 29.7 pg 24-30p9 MEAN CELL HAEMOGLOBIN CONCENTRATION 33.6g/ (MCHC) 31-37g RDW-CV 15.1% BLASTS 11.6-14.0% PROMYELOCYTES null MYELOCYTES null METAMYELOCYTES null BAND FORMS null POLYMORPHS 77 % null LYMPHOCYTES 30-53% %0% 35-42% EOSINOPHILS 00% 1.0-6.0% MONOCYTES %0 BASOPHILS 4.0-6.0% % PROLYMPHOCYTES %-0 ABNORMALCELLS/ null PLASMACELLS null ATYPICAL CELLS REACTIVE null LYMPHOCYTES null COMMENT NOTE null null ARTERIAL BLOODGASESABG-21-11-2025 10:28 Parameter Result PH Normal Range 7.48 PCO2 7.350-7.450 38 mmHg PO2 32.0-45.0mmHg mmHg CNA+ 75.0-100.0mmHg 147mmolL 134.0-146.0mmol/L CK+ 2.5mmol/L CCL 3.5-5.5mmol/L mmol/L CCA++ 96-108 mmo/L 1.56 mmol/L CLAC 1.15-1.32 mmol/L 3.1 mmol/L CGLU 0.5-1.6mmol/L 6.7mmolL CTHB 3.9-6.1 mmol/L g/dL $02 % .g/dL HCTC .% 46% FO2HBE -.% % .%",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_016.jpg",
+                "ocr_text": "1-12-202512:41:PM PattNBabyCTAMPUASHANAP#PSE2528030060MRSE2526055129KMSCSF03 Parameter Result Normal Range FCOHB null CA++(7.4) 1.61 null FMETHB % ..% FHHBE % -.% CTBIL null CHCO3(P.ST)C mmol/L .mmol/L CHCO3-(PC 28.3 mmol/L 22.0-28.0mmol/L CTCO2(BC null CTCO2(P)C null CTO2E %10 .V0l% CH+C null CH+TC null THBC 14.3 g/dL 13.5-18.0g/dL BE(B) 4.6 mmol/L -2.0-3.0mmol/L CBASEB.OXC null CBASE(ECF.OX)C 4.8 null X-RAYAPVIEWBEDSIDE-21-11-2025 11:15 Parameter Result Normal Range X-RAY CHEST AP VIEw BED SIDE FINDINGS:Rotation present.Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.Apparent cardiomegaly.Both hila are null normal.Patchy consolidation in right lung.Rest of the lungs are clear. defined both costophrenic angles and both domes of diaphragm.Dr.P.M RANGANAYAKULU MD DMRD Radiology Consultant Radiologist. X-RAYAP VIEW BEDSIDE-21-11-2025 12:32 Parameter Result Normal Range X-RAY CHEST AP VIEW (BED SIDEFINDINGS:Rotation present. Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.? ECMO tube noted.Apparent null cardiomegaly. Both hila are normal. Patchy consolidation in right lung.Rest of the lungs are clear. defined both costophrenic angles and both domes of diaphragm.Dr.P.M RANGANAYAKULU MD DMRD (Radiology) Consultant Radiologist. ARTERIALBLOODGASES ABG-21-11-202516:55 Parameter Result Normal Range PH 7.43 7.350-7.450 PCO2 42 mmHg 32.0-45.0 mmHg PO2 78 mmHg 75.0-100.0mmHg CNA+ 150mmolL 134.0-146.0mmol/L CK+ 2.0 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.55 mmol/L 1.15-1.32 mmol/L CLAC 1.6 mmol/L 0.5-1.6 mmol/L CGLU 5.5 mmol/L 3.9-6.1 mmolL CTHB g/dL -.g/dL S02 96% .% ACTC A",
+                "treatment_summary": "1-12-202512:41:PM PattNBabyCTAMPUASHANAP#PSE2528030060MRSE2526055129KMSCSF03 Parameter Result Normal Range FCOHB null CA++(7.4) 1.61 null FMETHB % ..% FHHBE % -.% CTBIL null CHCO3(P.ST)C mmol/L .mmol/L CHCO3-(PC 28.3 mmol/L 22.0-28.0mmol/L CTCO2(BC null CTCO2(P)C null CTO2E %10 .V0l% CH+C null CH+TC null THBC 14.3 g/dL 13.5-18.0g/dL BE(B) 4.6 mmol/L -2.0-3.0mmol/L CBASEB.OXC null CBASE(ECF.OX)C 4.8 null X-RAYAPVIEWBEDSIDE-21-11-2025 11:15 Parameter Result Normal Range X-RAY CHEST AP VIEw BED SIDE FINDINGS:Rotation present.Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.Apparent cardiomegaly.Both hila are null normal.Patchy consolidation in right lung.Rest of the lungs are clear. defined both costophrenic angles and both domes of diaphragm.Dr.P.M RANGANAYAKULU MD DMRD Radiology Consultant Radiologist. X-RAYAP VIEW BEDSIDE-21-11-2025 12:32 Parameter Result Normal Range X-RAY CHEST AP VIEW (BED SIDEFINDINGS:Rotation present. Mid expiratory film. Status post sternotomy.Endotracheal tube central venous line nasogastric tube mediastinal drain chest drain and temporary pacing wires in situ.? ECMO tube noted.Apparent null cardiomegaly. Both hila are normal. Patchy consolidation in right lung.Rest of the lungs are clear. defined both costophrenic angles and both domes of diaphragm.Dr.P.M RANGANAYAKULU MD DMRD (Radiology) Consultant Radiologist. ARTERIALBLOODGASES ABG-21-11-202516:55 Parameter Result Normal Range PH 7.43 7.350-7.450 PCO2 42 mmHg 32.0-45.0 mmHg PO2 78 mmHg 75.0-100.0mmHg CNA+ 150mmolL 134.0-146.0mmol/L CK+ 2.0 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.55 mmol/L 1.15-1.32 mmol/L CLAC 1.6 mmol/L 0.5-1.6 mmol/L CGLU 5.5 mmol/L 3.9-6.1 mmolL CTHB g/dL -.g/dL S02 96% .% ACTC A"
+            },
+            {
+                "image": "Image_017.jpg",
+                "ocr_text": "12-2025232PM Parameter Result FO2HBE Normal Range % FCOHB .% CA++(7.4 null 1.57 FMETHB null % FHHBE .% % CTBIL .% CHCO3P.STC null 27.4 mmol/L CHCO3-(P)C -.mmol/L 27.9 mmol/L CTCO2(B)C 22.0-28.0 mmol/L CTCO2(P)C null CTO2E null Vol% CH+C .Vo% CHTC Cnull null THBC 11.2 g/dL 13.5-18.0 g/dL BE(B) 3.2 mmol/L -2.0-3.0mmo/L CBASEB.OX)C CBASE(ECF.OX)C null 3.6 null ARTERIAL BLO0DGASESABG-21-11-202520:00 Parameter Result Normal Range PH 7.44 PCO2 7.350-7.450 39 mmHg 32.0-45.0mmHg PO2 175 mmHg 75.0-100.0mmHg CNA+ 151mmol/L 134.0-146.0mmol/L CK+ 2.1 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.65mmol/L CLAC 1.15-1.32 mmol/L 1.4 mmol/L 0.5-1.6 mmol/L CGLU 4.8 mmol/L 3.9-6.1 mmol/L CTHB g/dL SpO2 .g/dL 100% HCTC .% 36% FO2HBE .% % FCOHB .% CA(7.4) null 1.68 FMETHB null % FHHBE .% % CTBIL .% CHCO3(P.ST)C null 26.7 mmol/L CHCO3-(PC 26.5 mmol/L .mmo/L CTCO2(B)C 22.0-28.0 mmol/L CTCO2(P)C null CTO2E Vo1% null CH+C .Vol% CH+(T)C null null",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_018.jpg",
+                "ocr_text": "512-202512:41PM Parameter Result Normal Range BE(B) -2.0-3.0mmol/L CBASEB.OXC null CBASE(ECF.OX)C 2.3 null ARTERIAL BLOODGASES ABG-22-11-202501:14 Parameter Result Normal Rango PH 7.38 7.350-7.450 PCO2 42 mmHg 32.0-45.0mmHg PO2 192 mmHg 75.0-100.0mmHg CNA+ 148 mmol/L 134.0-146.0mmol/L CK+ 2.6 mmol/L 3.5-5.5 mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.51 mmol/L 1.15-1.32 mmol/L CLAC 2.7 mmol/L 0.5-1.6mmol/L CGLU 4.4 mmol/L 3.9-6.1mmol/L CTHB g/dL .g/dL SpO2 100% .% HCTC 56% .% FO2HBE % .% FCOHB null CA++(7.4) 1.50 null FMETHB % .% FHHBE % -.% CTBIL null CHCO3P.ST)C 24.6 mmol/L .mmol/L CHCO3-PC 24.8 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2(P)C null CTO2E Vol% .V% CH+C null CH+(T)C null THBC 17.4 g/dL 13.5-18.0 g/dL BE(B) 0.5mmol/L -2.0-3.0 mmol/L CBASEB.OXC null CBASE(ECF.OX)C 3- null ARTERIALBLO0DGASESABG-22-11-202505:40 Parameter Result Normal Range PH 7.36 7.350-7.450 PCO2 50mmHg 32.0-45.0mmHg PO2 123 mmHg 75.0-100.0mmHg CNA+ 153mmol/L 134.0-146.0 mmol/L CK+ 2.8 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108mmol/L CCA++ 1.71mmcl/ 115.122m",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_019.jpg",
+                "ocr_text": "1220251232P Parameter Result Normal Rango CLAC 2.2 mmol/L 0.5-1.6 mmol/L CGLU 4.3mmo/L 3.9-6.1 mmol/L CTHB 7P/6 SpO2 .g/dL %66 HCTC -.% 57% FO2HBE .% % FCOHB .% CA++(7.4 null 1.68 FMETHB null % FHHBE .% % CTBIL .% null CHCO3(P.ST)C 26.2 mmol/L .mmol/L CHCO3-(P)C 28.2 mmol/L 22.0-28.0 mmol/L CTCO2(B)C null CTCO2(P)C CTO2E null Vol% CH+C .Vol% CH+(TC null THBC null 17.7 g/dL 13.5-18.0g/dL BE(B) 1.6 mmol/L -2.0-3.0 mmol/L CBASEB.OXC CBASE(ECF.OX)C null 2.8 null COMPLETE BLOODCOUNT-22-11-202509:25 Parameter Result Normal Range HAEMOGLOBIN 10.8 gm% 11.0-14.0 gm% HAEMATOCRIT(PCV) 33.5Vol% 34.0-41.0V% RBC COUNT 3.71 Millions/cumm 4.0-5.2 Millions/cumm WBC COUNT 22.450 cells/cumm PLATELET COUNT 1.20Lakhs/Cumm 2.0-4.9 Lakhs/Cumm MEAN CELL VOLUME (MCV) 90.4 75.87 MEAN CELL HAEMOGLOBIN (MCH) 29.3 pg 24-30pg MEAN CELL HAEMOGLOBIN CONCENTRATION 32.2 g 31-37g (MCHC) RDW-CV 15.2% BLASTS 11.6-14.0% null PROMYELOCYTES MYELOCYTES null METAMYELOCYTES null null BANDFORMS null POLYMORPHS 44 30-53% LYMPHOCYTES 20% 35-42%",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_020.jpg",
+                "ocr_text": "412202512:41:PM PaNaByCiAMPUASHANAP#PSE2526030080RSE252605512KMCS/F03 Parameter Result Normal Range EOSINOPHILS 01% 1.0-6.0% MONOCYTES 05% 4.0-6.0% BASOPHILS % 0-2% PROLYMPHOCYTES null ABNORMAL CELLS/ null PLASMA CELLS ATYPICALCELLS null REACTIVE null LYMPHOCYTES COMMENT null NOTE null ARTERIALBLO0DGASESABG-22-11-2025 17:23 Parameter Result Normal Range PH 7.39 7.350-7.450 PCO2 46 mmHg 32.0-45.0mmHg PO2 130 mmHg 75.0-100.0 mmHg CNA+ 158 mmol/L 134.0-146.0 mmol/L CK+ 2.0 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108 mmol/L CCA++ 1.74mmo 1.15-1.32 mmol/L CLAC 2.0 mmol/L 0.5-1.6 mmol/L CGLU 7.7 mmol/L 3.9-6.1 mmol/L CTHB g/dL .g/dL SpO2 %66 -.% HCTC 35% .% FO2HBE % .% FCOHB CA++(7.4) 1.73 null FMETHB % ..% FHHBE % .% CTBIL null CHCO3(P.ST)C 26.8 mmol/L .mmol/L CHCO3-PC 27.8 mmol/L 22.0-28.0 mmol/L CTCO2B)C null CTCO2(P)C null CTOZE Vol% %o CH+C null CH+T)C null THBC 10.9 g/dL 13.5-18.0 g/dL BE(B) 2.3 mmol/L 2.0-3.0mmol CBASEBOXC null CBASE(ECFOXC 2.8 null ARTERIALBLOODGASESABG-23-11-202506:32",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_021.jpg",
+                "ocr_text": "Parameter Result PH Normal Rango 7.41 7.350-7.450 PCO2 63 mmHg 32.0-45.0mmHg PO2 32mmHg 75.0-100.0mmHg CNA+ 150mmol/L 134.0-146.0 mmol/L CK+ 1.7 mmol/L 3.5-5.5mmol/L CCL mmol/L 96-108mmol/L CCA++ 2.03 mmol/L 1.15-1.32mmol/L CLAC 2.3mmolL 0.5-1.6 mmol/L CGLU 22.3 mmol/L 3.9-6.1mmol/L CTHB g/dL SpO2 .g/dL %9 HCTC -.% 52% FO2HBE % % .% FCOHB CA++(7.4 null 2.04 FMETHB null % FHHBE .% % CTBIL -.% CHCO3(P.STC null 33.1 mmol/L CHCO3-(P)C .mmol/L 39.9mmolL CTCO2(B)C 22.0-28.0 mmol/L CTCO2P)C null CTO2E null CH+C -.Vo% CH+(T)C null THBC null 16.1 g/dL 13.5-18.0g/dL BE(B) 11.9 mmol/L CBASEB.OXC -2.0-3.0 mmol/L CBASE(ECF.OXC 15.3 null null ELECTROLYTES-23-11-202514:24 Parameter Result SODIUM Normal Range 161.0 mmol/L POTASSIUM 137-145mmol/L 1.8 mmol/L CHLORIDE 3.5-5.1 mmol/L 111.4 mmol/L NOTE. 98.0-107.0 mmol/L null RANDOM PLASMA SUGAR-23-11-202514:24 Parameter Result RANDOMPLASMA Normal Range GLUCOSE 367 mg/dl 70-200mg/d NOTE. null CREATININE-23-11-202514:24 Parameter Result Normal Range",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_053.jpg",
+                "ocr_text": "KIMS/C.S/F-5 KIMS Baby Girl.TAMPULA IKSHANA HOSPITALS\" PSE2526030060 MLC:Yes/N IN-PATIENT ASSESSMENT RECORD Patient Name: Ikshana Age/Sex Consultant Name: D Anil kane Ward2 Date Chiet Complaints: 0ooy mf History of present illness: P 2yn oId ynde ClJd ghwxy hy dL Bomd No UlofowrCoCoyh.Weqw Qees Bluih dsuIx cy Ji0 History of past ilness(lf yes-specify-condition.Duration Nil Significant Hypertension Diabetes Heart disease fon 3rb beyore Lung disease Liver disease Kidney disease Thyroid Anmdcorda Surgeries Any other-specify anyPu vspoye Pos 9sp Known case of pulmonary TB/Cough & fever >2 Weeks Known case of MRSA/VRE/Candida auris infection/fever and skin rash watery stools Watery red eyes",
+                "treatment_summary": ""
+            }
+        ],
+        "PRESCRIPTION": [
+            {
+                "image": "Image_054.jpg",
+                "ocr_text": "Personal History: Marital Status: Single Married HabitsSTobacco Use Diet veg Non Veg Alcohol Use Yes Any other-specify: Puu aep Family History: Nil Significar Diabetes (DM) Hypertension (HTN) Asthma/COPD -TB Drug Allergy Heart Disease Kidney Disease Liver Diseases Cancer Stroke Seizures Any other-specify J-mong-fogbn ahle do wole wih soppot Allergies:(if yes specify) No Known Allergies Medication Allergy FoodsClif wptPa Spn Bisfhe40a Any other-specify vosn-mo Old Medication Reconciliation: Not Applicable Source of Previous Medication List Previous Prescribed To be Last dose continued Dose Route (Date& taken (Check all that apply) Drug Name in the hospital quency Time) - Patient Old Prescription No - Family Recall No Previous discharge papers Others This patient is not on any prescriptions, over the counter medications or herbal remedies Included in the Treatment Chart General/Physical Examin Vital signs: enlargement Pulse rate /min Pallor/Anaemia Cervical Jaundice Axillar Temp286F SpO2 S6 Cyanosis nguina Weight Kgs Other areas specify Built Any other findings-specify",
+                "treatment_summary": "Personal History: Marital Status: Single Married HabitsSTobacco Use Diet veg Non Veg Alcohol Use Yes Any other-specify: Puu aep Family History: Nil Significar Diabetes (DM) Hypertension (HTN) Asthma/COPD -TB Drug Allergy Heart Disease Kidney Disease Liver Diseases Cancer Stroke Seizures Any other-specify J-mong-fogbn ahle do wole wih soppot Allergies:(if yes specify) No Known Allergies Medication Allergy FoodsClif wptPa Spn Bisfhe40a Any other-specify vosn-mo Old Medication Reconciliation: Not Applicable Source of Previous Medication List Previous Prescribed To be Last dose continued Dose Route (Date& taken (Check all that apply) Drug Name in the hospital quency Time) - Patient Old Prescription No - Family Recall No Previous discharge papers Others This patient is not on any prescriptions, over the counter medications or herbal remedies Included in the Treatment Chart General/Physical Examin Vital signs: enlargement Pulse rate /min Pallor/Anaemia Cervical Jaundice Axillar Temp286F SpO2 S6 Cyanosis nguina Weight Kgs Other areas specify Built Any other findings-specify"
+            },
+            {
+                "image": "Image_092.jpg",
+                "ocr_text": "Sign Date & Dept. Doctor's Notes Time",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_109.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1966 Prescription No: s Date: 30 Jy GirI.TAMPULA IKSHANA SHNA INSTITUTE TOF MEDICAL SCIENCES Ba KF 2Y(s)/Female E2526030060 IPS Dept./Ward: NIL KUMAR.D Dr. - First Time Prescription: Yes/No Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name (In mcg/mg) Inmcg/mg) Name&ID Name &ID INSFENANYL 300my 300mcy Menito XI10 List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50mcg/10 m (Fentanyl) Practitioner Name: 2.INJ.VERFEN 50 mcg/2 Fentanyl Signature .. 3.INJ.VERMOR 10 mg/1 ml (Morphine Sutphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 2.This record shal be produced before the concened authorised otibrs whenever calld upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_110.jpg",
+                "ocr_text": "2MIX JATI92CH MRD 00ITAI8D83A9 lsdsltnoits9 ovaaY noitgnoe emT e pd developed Hyderabad eenog goee (omgom nl) (oropom nl) emsgund Tmn:Ecruvn moc 3mooc IssibeM bsahodtuA apnG baiqCoosto teu smsenoitosi9 yrnCgm.cavv.. emScoV..S 3nm0.RMR ogeH (6s/iqi noM)em.0iAM9v.EA rots imobaraT kynctnadota.pomtaRouon amete ssm snn a psA OHWMO3E R coizzeqrn.dmeiTAoulenpie dunanoow neisq lc zabbs.iciacg.eialamo evuslsrtJneliag.sdito ezenll.enttonouqioeendsna exsmo COIOM loatob.odfmo Protososiltar",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_111.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1967 Prescription No: ISHNA INSTITUTE TOF MEDICAL SCIENCES Date:11/25 by Gir.TAMPULA IKSHANA 2Y(s)/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name In mcg/mg) (In mcg/mg) Name &ID Name &ID Mrhavi (500mca) 100mcg 8018 lom Umq (IAMPULE 63uy Authorised MedicalDR.RNAGRJ List of Narcotic/Opioid Drugs 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2 Fentanyl Signature DE.Rnlagaralan 3.INJ.VERMOR 10 mg/1 ml (Morphine Sulphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp .. 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H 3 Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concerned authorised officers whenever called upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_113.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS HOSPITALS\" NARCOTIC/CONTROL DRUG PRESCRIPTION FORM Prescription No: 1964 2625 ISHNA INSTITUTE OFMEOICAL SCIENCES Date: by.Girl.TAMPULA IKSHANA 2 Y(s/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by Drug Name In mcg/mg (In mcg/mg) Name &ID Name &ID Oms INS.FENTANYL 500mrg 6814 500mcay 500mc9 810 AmpULE DR.SATHVIKA List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2mFentanyl Signature 3.J.VERMOR 10 mg/1 ml (Morphine Sulphate) uIyys .ERMOR 10 mg Morphine Sulphate) Reg No 5.FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression ofthe patient/relative Brief description of the illness: Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concemed authorised officers whenever called upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            }
+        ]
+    }
+}

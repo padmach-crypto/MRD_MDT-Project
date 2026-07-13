@@ -1,0 +1,1390 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "age_gender": "65Y(s) 10M(s) 12D(s)/Female",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "doctor_name": "DR. PRAVEEN KUMAR KULKARNI",
+                "primary_consultant": "DR. PRAVEEN KUMAR KULKARNI",
+                "specialization": "INTERNAL MEDICINE/GENERAL MEDICINE",
+                "ward_room_bed": "TWIN SHARING/9075/9075-A",
+                "address": "H.NO-2-4/1 RAJAPET(V)& (M)",
+                "mobile_no": "9290731624",
+                "admission_date": "29-12-2025 15:38",
+                "death_date_time": "31-12-2025 05:08"
+            },
+            "consultants": [
+                {
+                    "name": "DR. PRAVEEN KUMAR KULKARNI",
+                    "specialization": "MBBS, DNB(Internal Medicine, CCEBDM)",
+                    "role": "Senior Consultant Internal Medicine Specialist"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Sepsis with Septic shock\nAcute kidney injury with severe metabolic acidosis\nAcute liver failure\nThrombocytopenia\nMetastatic Carcinoma of cervix S/P Chemotherapy and radiotherapy\nHypoechoic lesions liver - likely metastasis",
+                "surgery": "Conlusion with CECT abdomen for further workup"
+            },
+            "clinical_information": {
+                "chief_complaints": "Associated with severe abdominal pain since 3 days Progressive associated with dark coloured with noticed yellowish discolouration of eyes since 3 days No h/o fever, cough, chest pain.",
+                "present_history": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning. Assocaledwthsevereabdominalpain'snce3days Progresseasscaldth darkcoore.nocdye$hdscolouratonofysncdays No.ho fever.coughchespain",
+                "past_history": "HTN"
+            },
+            "on_examination": {
+                "pulse_rate": "90/min",
+                "respiratory_rate": "20/min",
+                "blood_pressure": "100/60mmHg",
+                "spo2": "90% AT RA",
+                "temperature": "97.8°F",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft.",
+                "cns": "No FND"
+            },
+            "cause_of_death": {
+                "immediate": "Cardio Pulmonary arrest",
+                "antecedent": "Sepsis with Septic shock",
+                "underlying": "Acute kidney injury with severe metabolic acidosis Hyper Bilirubinemia Transaminitis"
+            },
+            "death_summary": {
+                "death_declared_on": "31/12/25",
+                "death_declared_time": "5:08 AM"
+            },
+            "document_metadata": {
+                "started_by": "Uma",
+                "approved_by": "Dr. Praveen Kumar Kulkarni",
+                "printed_by": "Prameela",
+                "started_on": "02-01-2026 05:25 PM",
+                "approved_on": "2026-01-02 12:05:17",
+                "printed_on": "2026-01-02 17:25:53",
+                "icd_coding_note": "** ICD Coding is based on International Classification of Diseases 11th Revision."
+            },
+            "course_in_hospital": "Patient came to the hospital with above mentioned complains, admitted, appropriate investigations sent and started on Sodium bicarbonate infusion, pantop, meropenem, zofe, NAC, udliv, IV fluids and other supportive management. Investigations done showed 2 D echo -NO RWMA, good LV function, EF 60%. IVC normal respiratory variation. USG abdomen done showed multiple hypoechoic hepatic lesions involving both lobes - likely metastasis, left renal calculi with PUJ calculus causing severe left hydronephrosis and parenchymal"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date": "30/12/25",
+                    "time": "8:25am",
+                    "consultants": [
+                        "Dr Ashreen",
+                        "Dr Provan Kh"
+                    ],
+                    "raw_note": "Clslb Dr Ashun il Dr Pioyankh A- Bgte aock. Att swere malole aedr Jawnole. No wei 6s adoie ALP4388(1) I,son iwod @smb Bigub inwini@sonul #$7+ 759(M) Consoccisy 12s/4g/r0 t Aibrel PR85bp HCO3- 13:9 Bp-aoleo on Nowd! CUe--54R3q/ @Sml RT205 RR-321 Spoy-10g /on kio l Monan CRBS",
+                    "diagnosis": [
+                        "Septic shock",
+                        "AKI",
+                        "Severe metabolic acidosis",
+                        "Jaundice"
+                    ],
+                    "vitals": {
+                        "heart_rate": "85 bpm",
+                        "blood_pressure": "90/60",
+                        "spo2": "100%",
+                        "respiratory_rate": "22 lpm"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.4",
+                            "pco2": "30-50",
+                            "po2": "13.9",
+                            "hco3": "30-50",
+                            "be": "-1.69"
+                        }
+                    ],
+                    "inotropes_infusions": [
+                        {
+                            "drug": "Noradrenaline",
+                            "dose": "@5ml/h"
+                        }
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Colistin",
+                            "day": "D8",
+                            "notes": "Monan CRBS 710"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "CRP",
+                            "value": "52",
+                            "unit": "(T)"
+                        },
+                        {
+                            "test": "TB",
+                            "value": "16.9",
+                            "unit": "15.4/l"
+                        },
+                        {
+                            "test": "ALP",
+                            "value": "388",
+                            "unit": "(T)"
+                        },
+                        {
+                            "test": "ALT",
+                            "value": "206",
+                            "unit": "(T)"
+                        },
+                        {
+                            "test": "AST",
+                            "value": "759",
+                            "unit": "(T)"
+                        },
+                        {
+                            "test": "Creatinine",
+                            "value": "3.2",
+                            "unit": "(T)"
+                        },
+                        {
+                            "test": "Urea",
+                            "value": "76"
+                        },
+                        {
+                            "test": "Na",
+                            "value": "125",
+                            "unit": "4.9"
+                        },
+                        {
+                            "test": "K",
+                            "value": "7.6"
+                        },
+                        {
+                            "test": "pH",
+                            "value": "7.4"
+                        },
+                        {
+                            "test": "HC03",
+                            "value": "13.9"
+                        },
+                        {
+                            "test": "CUE",
+                            "value": "30-50",
+                            "unit": "RBC/ul"
+                        },
+                        {
+                            "test": "PT",
+                            "value": "20.5"
+                        },
+                        {
+                            "test": "INR",
+                            "value": "1.69"
+                        },
+                        {
+                            "test": "CBP",
+                            "value": "12.8",
+                            "unit": "17080"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "No fever, splenomegaly, jaundice"
+                    ],
+                    "treatment_plan": [
+                        "Continue Norad infusion",
+                        "Stop",
+                        "Monitor CRBS 710",
+                        "Tab HEPTERAL young PO Bn"
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "umr_no": "IPSE2526035726"
+            },
+            "doctor_notes": [
+                {
+                    "date": "30/12/15",
+                    "raw_note": "- Tab MARILIV 500mg PO BD\n- Tab NEFROSAVE PO BD\n- Tab NOPOSIS SOCry PO TID\n- CBP, LFT, RFT-Tlm\nShift to 9075a.\nRepeat ABC.",
+                    "antibiotics": [
+                        {
+                            "drug": "MARILIV",
+                            "day": "500mg",
+                            "notes": "PO BD"
+                        },
+                        {
+                            "drug": "NEFROSAVE",
+                            "notes": "PO BD"
+                        },
+                        {
+                            "drug": "NOPOSIS",
+                            "day": "SOCry",
+                            "notes": "PO TID"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "CBP, LFT, RFT",
+                            "value": "Tlm"
+                        }
+                    ],
+                    "other_notes": "Shift to 9075a.\nRepeat ABC."
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "30/08/2023",
+                    "time": "9:45 PM",
+                    "consultants": [
+                        "Dr Kaushal",
+                        "Dr P K"
+                    ],
+                    "raw_note": "Cox rewived\nPain abdomen\nNo Fever Spike\nO/E\nPt conscious, coherent\nTemp: 98F\nBP: 160/90\nPulse: 98\nSpO2: 98%\nCVP: 12\nHR: 80\nPA: Soft, LLQ turbidity\nPlan",
+                    "vitals": {
+                        "heart_rate": "80",
+                        "blood_pressure": "160/90",
+                        "spo2": "98%",
+                        "temperature": "98F"
+                    }
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Iaseeni",
+                "ip_no": "35726",
+                "umr_no": "25260",
+                "ward": "A"
+            },
+            "doctor_notes": [
+                {
+                    "date": "31/12/25",
+                    "time": "5:30 am",
+                    "raw_note": "DEATH NOTES\nPatient developed severe abdominal pain and hypotension at 11pm of 30/12/25 and was managed with IV analgesia for pain and inotrope support was increased. I.V.O hypotension. Patient percutently had hypotension despite of maximal inotrope support followed by non recordable blood pressure and pulse. No attempt for CPR was made in view of DNI/DNR/DNE consent given by the attenders. Patient was declared dead with a flatline ECG @ 6:08 am of on 31/12/25"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "STAT ORDERS",
+                    "parameters": [
+                        {
+                            "name": "Drug",
+                            "result": "Lasix"
+                        },
+                        {
+                            "name": "Dose",
+                            "result": "20mg"
+                        },
+                        {
+                            "name": "Route",
+                            "result": "IV"
+                        },
+                        {
+                            "name": "Administered by",
+                            "result": "Dr Ashwin"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "VERBAL/TELEPHONE DRUG ORDERS"
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [
+        {
+            "iv_fluids": [
+                {
+                    "fluid_name": "RL - Ringer Lactate"
+                },
+                {
+                    "fluid_name": "5% D + Dextrose"
+                },
+                {
+                    "fluid_name": "NS - 0-3% Normal Saline"
+                },
+                {
+                    "fluid_name": "DNS - Dextrose Normal Saline"
+                },
+                {
+                    "fluid_name": "C - Colloid"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "page_no": "2"
+        },
+        {
+            "page_no": "2",
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ-PAN",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "start_date": "29/12/25 OD",
+                    "frequency": "1",
+                    "additional_instructions": "6Am",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ-MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "start_date": "29/12 BD",
+                    "frequency": "2",
+                    "additional_instructions": "1000ml/NS 6Am to 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "INJ-ZOFER",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "start_date": "29/12/25 TID",
+                    "frequency": "3",
+                    "additional_instructions": "6Am - 12pm - 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "4",
+                    "drug_name": "INJ-NAC",
+                    "dose": "60mg",
+                    "route": "IV",
+                    "start_date": "29/12 BD",
+                    "frequency": "2",
+                    "additional_instructions": "6Am - 12pm - 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "5",
+                    "drug_name": "TAB-ODILIV",
+                    "dose": "300mg",
+                    "route": "PO",
+                    "start_date": "29/12 BD",
+                    "frequency": "2",
+                    "additional_instructions": "8Am to 8pm",
+                    "doctor_name": "Dr. Shiva"
+                }
+            ]
+        },
+        {
+            "page_no": "3",
+            "medications": [
+                {
+                    "sno": "6",
+                    "drug_name": "TAB. MAXILLIV",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "start_date": "30/12",
+                    "frequency": "BD",
+                    "additional_instructions": "8am-8pm",
+                    "doctor_name": "Dr. SWVA"
+                },
+                {
+                    "sno": "7",
+                    "drug_name": "TAB. NEFRUSAN",
+                    "route": "PO",
+                    "start_date": "30/12",
+                    "frequency": "BD",
+                    "additional_instructions": "8am-8pm",
+                    "doctor_name": "Dr. SWVA"
+                },
+                {
+                    "sno": "8",
+                    "drug_name": "TAB. NODOSIS",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "start_date": "30/12",
+                    "frequency": "TID",
+                    "additional_instructions": "8am-8pm-8pm",
+                    "doctor_name": "Dr. SWVA"
+                },
+                {
+                    "sno": "9",
+                    "drug_name": "TAB. HEPITAL",
+                    "dose": "500mg",
+                    "route": "PO",
+                    "start_date": "30/12",
+                    "frequency": "BD",
+                    "additional_instructions": "8am-8pm",
+                    "doctor_name": "Dr. SWVA"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "diagnosis": "PSE2526035726",
+                "surgery": "Dr. Praveen Kumar Kulkarni"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "22/09/2018 8:00pm",
+                    "drug_name": "INJ. MAGNESIUM",
+                    "dose": "1gm",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 8:15pm",
+                    "drug_name": "NEB. DUBIGOT",
+                    "dose": "30mg",
+                    "route": "Po",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 6:00pm",
+                    "drug_name": "INJ. HYDROCORT.",
+                    "dose": "200mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 6:30pm",
+                    "drug_name": "INJ. 25% DEXTROSE + INSULIN 1000U",
+                    "dose": "1000U",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 6:45pm",
+                    "drug_name": "INJ. CALCIUM",
+                    "dose": "100mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 7:00pm",
+                    "drug_name": "INJ. IND. POM",
+                    "dose": "1gm",
+                    "route": "IV",
+                    "doctor_signature": "Ashrian",
+                    "administered_by": "Kishne"
+                },
+                {
+                    "date_time": "22/09/2018 7:30pm",
+                    "drug_name": "INJ. ADABICARD",
+                    "dose": "300mg/hr",
+                    "route": "Po",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 8:00pm",
+                    "drug_name": "INJ. ALBUMIN",
+                    "dose": "100ml",
+                    "route": "Trolly",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "22/09/2018 8:30pm",
+                    "drug_name": "INJ. NORAP",
+                    "dose": "100ml",
+                    "route": "Trolly",
+                    "doctor_signature": "Praveen",
+                    "administered_by": "Menhaz"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "30/12/15",
+                    "parameters": [
+                        {
+                            "name": "ABG",
+                            "value": "5.45"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "19/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,240"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "2.31"
+                        },
+                        {
+                            "name": "NR",
+                            "value": "1.15"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "85"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "47"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.23"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "141.4"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "5.1"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "106.8"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "0.1"
+                        }
+                    ]
+                },
+                {
+                    "date": "20/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "12.8"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "38.1"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "11,860"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "1.7"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.43"
+                        }
+                    ]
+                },
+                {
+                    "date": "21/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/12/15",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "12.6"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "38.1"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "11,860"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "1.7"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.43"
+                        }
+                    ]
+                },
+                {
+                    "date": "30/12/15",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/12/25",
+                    "parameters": [
+                        {
+                            "name": "USG abdomen",
+                            "value": "29/12/25"
+                        },
+                        {
+                            "name": "ECG",
+                            "value": "29/12/25"
+                        },
+                        {
+                            "name": "2D echo",
+                            "value": "29/12/25"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "12.8"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "RBC",
+                            "value": "3.13"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "17,080"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "70000"
+                        },
+                        {
+                            "name": "ESR",
+                            "value": "76.0"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "3.26"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "135.0"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "6.4"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "90.6"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "value": "16.9"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "value": "15"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "20.6"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "76.9"
+                        },
+                        {
+                            "name": "Alk Phosphatase",
+                            "value": "58.8"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "value": "7.4"
+                        },
+                        {
+                            "name": "Albumin",
+                            "value": "3.5"
+                        },
+                        {
+                            "name": "Globulin",
+                            "value": "3.9"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "5.20"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "20/11/25",
+                    "parameters": [
+                        {
+                            "name": "MCV",
+                            "value": "91.3"
+                        },
+                        {
+                            "name": "MCH",
+                            "value": "33.0"
+                        },
+                        {
+                            "name": "MCHC",
+                            "value": "36.2"
+                        },
+                        {
+                            "name": "RDW-CV",
+                            "value": "19.6"
+                        },
+                        {
+                            "name": "PT",
+                            "value": "20.5"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/12/25",
+                    "parameters": [
+                        {
+                            "name": "QRS",
+                            "value": "84 ms"
+                        },
+                        {
+                            "name": "QT/QTc Baz",
+                            "value": "380 / 441 ms"
+                        },
+                        {
+                            "name": "PR",
+                            "value": "130 ms"
+                        },
+                        {
+                            "name": "RR, PP",
+                            "value": "726 / 440 ms"
+                        },
+                        {
+                            "name": "P/QRS/T",
+                            "value": "53 / 42 / 34 degrees"
+                        },
+                        {
+                            "name": "Sinus Rhythm with marked sinus arrhythmia",
+                            "value": "Otherwise normal ECG"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/02/25",
+                    "parameters": [
+                        {
+                            "name": "QRS",
+                            "value": "84"
+                        },
+                        {
+                            "name": "QT/QTcbs",
+                            "value": "88/141"
+                        },
+                        {
+                            "name": "PR",
+                            "value": "136"
+                        },
+                        {
+                            "name": "BR/PP",
+                            "value": "736/176"
+                        },
+                        {
+                            "name": "P/QRS/T",
+                            "value": "53/42/34"
+                        },
+                        {
+                            "name": "Sinus rhythm with masked sinus arrhythmia",
+                            "value": "Otherwise normal ECG"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "31/12/25",
+                    "parameters": [
+                        {
+                            "name": "Rate",
+                            "value": "0"
+                        },
+                        {
+                            "name": "PR",
+                            "value": "0"
+                        },
+                        {
+                            "name": "QRS",
+                            "value": "0"
+                        },
+                        {
+                            "name": "QT",
+                            "value": "0"
+                        },
+                        {
+                            "name": "QRS",
+                            "value": "0"
+                        },
+                        {
+                            "name": "P-Axis",
+                            "value": "0"
+                        },
+                        {
+                            "name": "QRS",
+                            "value": "0"
+                        },
+                        {
+                            "name": "12 Lead; Standard Placement",
+                            "value": "0"
+                        },
+                        {
+                            "name": "Unconfirmed Diagnosis",
+                            "value": "Defective ECG"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "31/12/25",
+                    "parameters": [
+                        {
+                            "name": "Rate",
+                            "value": "0"
+                        },
+                        {
+                            "name": "PR",
+                            "value": "0"
+                        },
+                        {
+                            "name": "QRS",
+                            "value": "0"
+                        },
+                        {
+                            "name": "T",
+                            "value": "0"
+                        },
+                        {
+                            "name": "Lead",
+                            "value": "Standard Placement"
+                        },
+                        {
+                            "name": "Unconfirmed Diagnosis",
+                            "value": "Unconfirmed Diagnosis"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "29/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "30/12/25",
+                    "parameters": [
+                        {
+                            "name": "Pen",
+                            "value": "40 mg"
+                        },
+                        {
+                            "name": "Emeet",
+                            "value": "4 mg"
+                        },
+                        {
+                            "name": "Meropenem",
+                            "value": "500 mg"
+                        },
+                        {
+                            "name": "NAC",
+                            "value": "600 mg"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "106"
+                        },
+                        {
+                            "name": "Attender",
+                            "value": "Explained"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "25/02/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "Yes"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "No"
+                        },
+                        {
+                            "name": "RBC",
+                            "value": "No"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "No"
+                        },
+                        {
+                            "name": "N/L/E/M",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "No"
+                        },
+                        {
+                            "name": "ESR",
+                            "value": "No"
+                        },
+                        {
+                            "name": "MP (Smear)",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Dengue IgM",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Para F/V",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Ca",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Mg",
+                            "value": "No"
+                        },
+                        {
+                            "name": "PO4",
+                            "value": "No"
+                        },
+                        {
+                            "name": "INR",
+                            "value": "No"
+                        },
+                        {
+                            "name": "NR",
+                            "value": "No"
+                        },
+                        {
+                            "name": "APTT-Test",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Control",
+                            "value": "No"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "No"
+                        },
+                        {
+                            "name": "PT",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Total bilirubin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Direct bilirubin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Indirect bilirubin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "No"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Alk.Phosphatase",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Total proteins",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Albumin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Globulin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "CPK",
+                            "value": "No"
+                        },
+                        {
+                            "name": "CPK-MB",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Trop-I",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Trop-T",
+                            "value": "No"
+                        },
+                        {
+                            "name": "FDP",
+                            "value": "No"
+                        },
+                        {
+                            "name": "IL-6",
+                            "value": "No"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "No"
+                        },
+                        {
+                            "name": "D Dimer",
+                            "value": "No"
+                        },
+                        {
+                            "name": "LDH",
+                            "value": "No"
+                        },
+                        {
+                            "name": "PCT",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Fibrinogen",
+                            "value": "No"
+                        },
+                        {
+                            "name": "HIV-I&II",
+                            "value": "No"
+                        },
+                        {
+                            "name": "HBsAg",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Anti-HCV",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Ferritin",
+                            "value": "No"
+                        },
+                        {
+                            "name": "C/S Blood",
+                            "value": "No"
+                        },
+                        {
+                            "name": "C/S Urine",
+                            "value": "No"
+                        },
+                        {
+                            "name": "C/S ET",
+                            "value": "No"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "DD/MM/YY",
+                    "parameters": [
+                        {
+                            "name": "1. Patients and Family are educated about the discharge medicine",
+                            "value": "Yes"
+                        },
+                        {
+                            "name": "2. Patients and Family are educated and counselled about diet and nutrition",
+                            "value": "No"
+                        },
+                        {
+                            "name": "3. Patient and family members are explained about discharge process",
+                            "value": "No"
+                        },
+                        {
+                            "name": "4. Patients and family members are explained home exercises",
+                            "value": "No"
+                        },
+                        {
+                            "name": "5. Nursing Discharge counselling points"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "21/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "19/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,240"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "2.31"
+                        },
+                        {
+                            "name": "NR",
+                            "value": "1.15"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "85"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "47"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.23"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "141.4"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "5.1"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "106.8"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "0.1"
+                        }
+                    ]
+                },
+                {
+                    "date": "20/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "12.8"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "38.1"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "11,860"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "1.7"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.43"
+                        }
+                    ]
+                },
+                {
+                    "date": "21/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

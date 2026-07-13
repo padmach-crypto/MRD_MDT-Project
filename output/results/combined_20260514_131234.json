@@ -1,0 +1,127 @@
+{
+    "death_summaries": [
+        {
+            "death_summary": "DEATH SUMMARY",
+            "patient_details": {
+                "patient_name": "Ikshana",
+                "age_gender": "2y/o F",
+                "ip_no": "2526030060",
+                "umr_no": "",
+                "doctor_name": "Dr. Anil Kumar",
+                "ward_room_bed": "12C",
+                "address": "",
+                "admn_date": "07/11/20",
+                "death_date_time": "",
+                "specialization": "",
+                "mobile_no": ""
+            },
+            "primary_consultant": {
+                "name": "Dr. Anil Kumar",
+                "specialization": "",
+                "role": ""
+            },
+            "chief_complaints": "Pole of PA Bandy for Larynx VP VSD, Larynx Post ASD",
+            "present_history": "A 2y/o female child through Vag. Del. Faulty PA Bandy for Larynx VP VSD, Larynx Post ASD planned for Re-do Sternotomy, VSD closure, PA abdomen & ASD closure",
+            "on_examination": {
+                "weight": "",
+                "pr": "",
+                "rr": "",
+                "bp": "",
+                "spo2": "",
+                "cvss": "",
+                "rs": "",
+                "p_a": "",
+                "cns": ""
+            },
+            "_document_type": "DEATH SUMMARY"
+        },
+        {
+            "death_summary": "DEATH SUMMARY",
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "admn_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24",
+                "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "mobile_no": "9948856831"
+            },
+            "primary_consultant": {
+                "name": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "role": "consultant"
+            },
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+            "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+            "_document_type": "DEATH SUMMARY"
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "patient_name": "Giri TAMPULA IKSHANA",
+            "date": "30/11/125",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "date": "11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "100mcg"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "date": "26/11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg"
+        }
+    ],
+    "doctor_notes": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "document_sections": {
+        "DEATH SUMMARY": [
+            {
+                "image": "Image_005.jpg",
+                "ocr_text": "12202512:32PM NBby AMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister Road Krishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-2025 07:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis : Large VSD ASD,S/P PDA Banding Surgery : Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSD,ASD closure,planned for Redo sternotomy VSD,ASD closure and PDA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PDA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o Nl ICU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith"
+            },
+            {
+                "image": "Image_053.jpg",
+                "ocr_text": "KIMS/C.S/F-5 KIMS Baby Girl.TAMPULA IKSHANA HOSPITALS\" PSE2526030060 MLC:Yes/N IN-PATIENT ASSESSMENT RECORD Patient Name: Ikshana Age/Sex Consultant Name: D Anil kane Ward2 Date Chiet Complaints: 0ooy mf History of present illness: P 2yn o Id ynde Cl Jd ghwxy hy d L Bomd No Ulofowr Co Coyh.Weqw Qees Bluih dsu Ix cy Ji0 History of past ilness(lf yes-specify-condition.Duration Nil Significant Hypertension Diabetes Heart disease fon 3rb beyore Lung disease Liver disease Kidney disease Thyroid Anmdcorda Surgeries Any other-specify any Pu vspoye Pos 9sp Known case of pulmonary TB/Cough & fever >2 Weeks Known case of MRSA/VRE/Candida auris infection/fever and skin rash watery stools Watery red eyes"
+            }
+        ],
+        "PRESCRIPTION": [
+            {
+                "image": "Image_054.jpg",
+                "ocr_text": "Personal History: Marital Status: Single Married Habits STobacco Use Diet veg Non Veg Alcohol Use Yes Any other-specify: Puu aep Family History: Nil Significar Diabetics (DM) Hypertension (HTN) Asthma/COPD -TB Drug Allergy Heart Disease Kidney Disease Liver Diseases Cancer Stroke Seizures Any other-specify J-mong-fogbn ahle do wole wih soppot Allergies:(if yes specify) No Known Allergies Medication Allergy Foods Clif wpt Pa Spn Bisfhe40a Any other-specify vosn-mo Old Medication Reconciliation: Not Applicable Source of Previous Medication List Previous Prescribed To be Last dose continued Dose Route (Date& taken (Check all that apply) Drug Name in the hospital quency Time) - Patient Old Prescription No - Family Recall No Previous discharge papers Others This patient is not on any prescriptions, over the counter medications or herbal remedies Included in the Treatment Chart General/Physical Examin Vital signs: enlargement Pulse rate /min Pallor/Anaemia Cervical Jaundice Axillar Temp286F Sp O2 S6 Cyanosis nguina Weight Kgs Other areas specify Built Any other findings-specify"
+            },
+            {
+                "image": "Image_109.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1966 Prescription No: s Date: 30 Jy Gir I.TAMPULA IKSHANA SHNA INSTITUTE TOF MEDICAL SCIENCES Ba KF 2Y(s)/Female E2526030060 IPS Dept./Ward: NIL KUMAR.D Dr. - First Time Prescription: Yes/No Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name (In mcg/mg) Inmcg/mg) Name&ID Name &ID INSFENANYL 300my 300mcy Menito XI10 List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50mcg/10 m (Fentanyl) Practitioner Name: 2.INJ.VERFEN 50 mcg/2 m Fentany Signature .. 3.INJ.VERMOR 10 mg/1 ml (Morphine Sutphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 2.This record shal be produced before the concened authorised otibrs whenever calld upon during the course of their inspection/investigation."
+            },
+            {
+                "image": "Image_110.jpg",
+                "ocr_text": "2MIX JATI92CH MRD 00ITAI8D83A9 lsdsltnoits9 ovaa Y noitgnoe em T e pd bevleosa ydhauaal eenog goee (omgom nl) (oropom nl) emsgund Tmn:Ecruvn moc 3mooc Issibe M bsahodtu A apn G baiq Coosto teu smsenoitosi9 yrn Cgm.cavv.. em Sco V..S 3nm0.RMR oge H (6s/iqi no M)em.0i AM9v.EA rots imobara T kynctnadota.pomta Rouon amete ssm snn a ps A OHWMO3E R coizzeqrn.dmei TAoulenpie dunanoow neisq lc zabbs.iciacg.eialamo evuslsrt Jneliag.sdito ezenll.enttonouqioeendsna exsmo COIOM loatob.odfmo Protososiltar"
+            },
+            {
+                "image": "Image_111.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1967 Prescription No: ISHNA INSTITUTE TOF MEDICAL SCIENCES Date:11/25 by Gir.TAMPULA IKSHANA 2Y(s)/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name In mcg/mg) (In mcg/mg) Name &ID Name &ID Mrhavi (500mca) 100mcg 8018 lom Umq (IAMPULE 63uy Authorised Medical DR.RNAGRJ List of Narcotic/Opioid Drugs 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2 m Fentanyl Signature DE.Rnlagaralan 3.INJ.VERMOR 10 mg/1 ml (Morphine Sulphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp .. 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H 3 Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concerned authorised officers whenever called upon during the course of their inspection/investigation."
+            },
+            {
+                "image": "Image_113.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS HOSPITALS\" NARCOTIC/CONTROL DRUG PRESCRIPTION FORM Prescription No: 1964 2625 ISHNA INSTITUTE OFMEOICAL SCIENCES Date: by.Girl.TAMPULA IKSHANA 2 Y(s/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by Drug Name In mcg/mg (In mcg/mg) Name &ID Name &ID Oms INS.FENTANYL 500mrg 6814 500mcay 500mc9 810 Amp ULE DR.SATHVIKA List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2m Fentanyl Signature 3.J.VERMOR 10 mg/1 ml (Morphine Sulphate) u Iyys .ERMOR 10 mg Morphine Sulphate) Reg No 5.FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression ofthe patient/relative Brief description of the illness: Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concemed authorised officers whenever called upon during the course of their inspection/investigation."
+            }
+        ]
+    }
+}

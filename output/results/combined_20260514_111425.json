@@ -1,0 +1,87 @@
+{
+    "prescriptions": [
+        {
+            "prescription_number": "",
+            "patient_name": "Ikshana",
+            "date": "07/11/20",
+            "drug_name": "",
+            "dosage": ""
+        },
+        {
+            "prescription_number": "",
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "date": "19/11/2025",
+            "drug_name": "",
+            "dosage": ""
+        },
+        {
+            "prescription_number": "",
+            "patient_name": "",
+            "date": "",
+            "drug_name": "",
+            "dosage": ""
+        },
+        {
+            "prescription_number": "1966",
+            "patient_name": "Giri Tampula Ikshana",
+            "date": "30/11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "date": "11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "100mcg"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "date": "26/11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg"
+        }
+    ],
+    "document_sections": {
+        "DEATH SUMMARY": [
+            {
+                "image": "Image_005.jpg",
+                "ocr_text": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PDA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PDA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PDA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith",
+                "treatment_summary": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PDA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PDA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PDA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PDA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith"
+            },
+            {
+                "image": "Image_053.jpg",
+                "ocr_text": "KIMS/C.S/F-5 KIMS Baby Girl.TAMPULA IKSHANA HOSPITALS\" PSE2526030060 MLC:Yes/N IN-PATIENT ASSESSMENT RECORD Patient Name: Ikshana Age/Sex Consultant Name: D Anil kane Ward2 Date Chiet Complaints: 0ooy mf History of present illness: P 2yn oId ynde ClJd ghwxy hy dL Bomd No UlofowrCoCoyh.Weqw Qees Bluih dsuIx cy Ji0 History of past ilness(lf yes-specify-condition.Duration Nil Significant Hypertension Diabetes Heart disease fon 3rb beyore Lung disease Liver disease Kidney disease Thyroid Anmdcorda Surgeries Any other-specify anyPu vspoye Pos 9sp Known case of pulmonary TB/Cough & fever >2 Weeks Known case of MRSA/VRE/Candida auris infection/fever and skin rash watery stools Watery red eyes",
+                "treatment_summary": ""
+            }
+        ],
+        "PRESCRIPTION": [
+            {
+                "image": "Image_054.jpg",
+                "ocr_text": "Personal History: Marital Status: Single Married HabitsSTobacco Use Diet veg Non Veg Alcohol Use Yes Any other-specify: Puu aep Family History: Nil Significar Diabetes (DM) Hypertension (HTN) Asthma/COPD -TB Drug Allergy Heart Disease Kidney Disease Liver Diseases Cancer Stroke Seizures Any other-specify J-mong-fogbn ahle do wole wih soppot Allergies:(if yes specify) No Known Allergies Medication Allergy FoodsClif wptPa Spn Bisfhe40a Any other-specify vosn-mo Old Medication Reconciliation: Not Applicable Source of Previous Medication List Previous Prescribed To be Last dose continued Dose Route (Date& taken (Check all that apply) Drug Name in the hospital quency Time) - Patient Old Prescription No - Family Recall No Previous discharge papers Others This patient is not on any prescriptions, over the counter medications or herbal remedies Included in the Treatment Chart General/Physical Examin Vital signs: enlargement Pulse rate /min Pallor/Anaemia Cervical Jaundice Axillar Temp286F SpO2 S6 Cyanosis nguina Weight Kgs Other areas specify Built Any other findings-specify",
+                "treatment_summary": "Personal History: Marital Status: Single Married HabitsSTobacco Use Diet veg Non Veg Alcohol Use Yes Any other-specify: Puu aep Family History: Nil Significar Diabetes (DM) Hypertension (HTN) Asthma/COPD -TB Drug Allergy Heart Disease Kidney Disease Liver Diseases Cancer Stroke Seizures Any other-specify J-mong-fogbn ahle do wole wih soppot Allergies:(if yes specify) No Known Allergies Medication Allergy FoodsClif wptPa Spn Bisfhe40a Any other-specify vosn-mo Old Medication Reconciliation: Not Applicable Source of Previous Medication List Previous Prescribed To be Last dose continued Dose Route (Date& taken (Check all that apply) Drug Name in the hospital quency Time) - Patient Old Prescription No - Family Recall No Previous discharge papers Others This patient is not on any prescriptions, over the counter medications or herbal remedies Included in the Treatment Chart General/Physical Examin Vital signs: enlargement Pulse rate /min Pallor/Anaemia Cervical Jaundice Axillar Temp286F SpO2 S6 Cyanosis nguina Weight Kgs Other areas specify Built Any other findings-specify"
+            },
+            {
+                "image": "Image_109.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1966 Prescription No: s Date: 30 Jy GirI.TAMPULA IKSHANA SHNA INSTITUTE TOF MEDICAL SCIENCES Ba KF 2Y(s)/Female E2526030060 IPS Dept./Ward: NIL KUMAR.D Dr. - First Time Prescription: Yes/No Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name (In mcg/mg) Inmcg/mg) Name&ID Name &ID INSFENANYL 300my 300mcy Menito XI10 List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50mcg/10 m (Fentanyl) Practitioner Name: 2.INJ.VERFEN 50 mcg/2 Fentanyl Signature .. 3.INJ.VERMOR 10 mg/1 ml (Morphine Sutphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 2.This record shal be produced before the concened authorised otibrs whenever calld upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_110.jpg",
+                "ocr_text": "2MIX JATI92CH MRD 00ITAI8D83A9 lsdsltnoits9 ovaaY noitgnoe emT e pd developed Hyderabad eenog goee (omgom nl) (oropom nl) emsgund Tmn:Ecruvn moc 3mooc IssibeM bsahodtuA apnG baiqCoosto teu smsenoitosi9 yrnCgm.cavv.. emScoV..S 3nm0.RMR ogeH (6s/iqi noM)em.0iAM9v.EA rots imobaraT kynctnadota.pomtaRouon amete ssm snn a psA OHWMO3E R coizzeqrn.dmeiTAoulenpie dunanoow neisq lc zabbs.iciacg.eialamo evuslsrtJneliag.sdito ezenll.enttonouqioeendsna exsmo COIOM loatob.odfmo Protososiltar",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_111.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS NARCOTIC/CONTROL DRUG HOSPITALS\" PRESCRIPTION FORM 1967 Prescription No: ISHNA INSTITUTE TOF MEDICAL SCIENCES Date:11/25 by Gir.TAMPULA IKSHANA 2Y(s)/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by S.No. Drug Name In mcg/mg) (In mcg/mg) Name &ID Name &ID Mrhavi (500mca) 100mcg 8018 lom Umq (IAMPULE 63uy Authorised MedicalDR.RNAGRJ List of Narcotic/Opioid Drugs 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2 Fentanyl Signature DE.Rnlagaralan 3.INJ.VERMOR 10 mg/1 ml (Morphine Sulphate) 4.TAB.VERMOR 10 mg (Morphine Sulphate) Reg No FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp .. 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H 3 Complete postal address of patient (with contact number): Signature/Thumb impression Brief description of the illness: of the patient/relative Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concerned authorised officers whenever called upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            },
+            {
+                "image": "Image_113.jpg",
+                "ocr_text": "KIMS/SEC/NUR/F-11 KIMS HOSPITALS\" NARCOTIC/CONTROL DRUG PRESCRIPTION FORM Prescription No: 1964 2625 ISHNA INSTITUTE OFMEOICAL SCIENCES Date: by.Girl.TAMPULA IKSHANA 2 Y(s/Female E2526030060 PCTICU ANIL KUMAR.D Dept./Ward: First Time Prescription:Yes/N Prescribed Dosage Issued dose Issued by Received by Drug Name In mcg/mg (In mcg/mg) Name &ID Name &ID Oms INS.FENTANYL 500mrg 6814 500mcay 500mc9 810 AmpULE DR.SATHVIKA List of Narcotic/Opioid Drugs Authorised Medical 1.INJ.VERFEN 50 mcg/10 ml (Fentanyl Practitioner Name: 2.INJ.VERFEN 50 mcg/2mFentanyl Signature 3.J.VERMOR 10 mg/1 ml (Morphine Sulphate) uIyys .ERMOR 10 mg Morphine Sulphate) Reg No 5.FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch) Stamp 6.FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch) FORM NO.3E See Rule 52 H (3) Complete postal address of patient (with contact number): Signature/Thumb impression ofthe patient/relative Brief description of the illness: Remarks: Note: 1.This record shall be retained for two years from the date of last entry. 2.This record shall be produced before the concemed authorised officers whenever called upon during the course of their inspection/investigation.",
+                "treatment_summary": ""
+            }
+        ]
+    }
+}

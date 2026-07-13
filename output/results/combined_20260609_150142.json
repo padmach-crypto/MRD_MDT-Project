@@ -1,0 +1,200 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of PA banding for large PM VSD, ASD closure. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "procedure_notes": "The patient was brought in with a history of PA banding for large PM VSD, ASD closure. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula It Shana",
+                "ip_no": "072683060"
+            },
+            "doctor_notes": [
+                {
+                    "date": "18/1/25",
+                    "time": "10 PM",
+                    "raw_note": "CLIB MR. SMILKEMEJER & TOWN\nAC-Mod,\nAtelect,\nR-B-AE(+) mild HSO\nCO2-H2(+) \nPlA-Left\nPP-WF, O2T (free slow)\n- Wt PD\n- Plan and for surgical wound",
+                    "ventilator": {
+                        "mode": "AC-Mod"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.37",
+                            "pco2": "55",
+                            "po2": "31.8"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Sampala Ashana",
+                "ip_no": "24",
+                "umr_no": "6030060"
+            },
+            "doctor_notes": [
+                {
+                    "date": "10/11/25",
+                    "time": "10:30",
+                    "department": "Dept.",
+                    "consultants": [
+                        "SLB Dr. Anilcumarr & Team"
+                    ],
+                    "raw_note": "SLB Dr. Anilcumarr & Team\nSL - slp PA banding\nFor large PM VSP closure\nre Padehadrin\nAc - mod\nAfebrile\nvitals stable\nRJ - SAE @\nCUT - S1r @\nPLA - WIT\nPWF, incopen\nSel\n- Surgery plan\nfor VSP closure\nre PA obstruction"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Jyothi",
+                "ip_no": "26032020"
+            },
+            "doctor_notes": [
+                {
+                    "date": "16/11/25",
+                    "time": "8pm",
+                    "raw_note": "clB no. and Rr burn & Tcm\nO- Rule q*PA Barking\nLarge pm v SD,\nLarge Post-AD\nac-mod\nAtelect\nWab stable\nPla - soft\nPD-WF / CRT (32)\nH2-BA-E +\nW-SW2 +\nAd\nplan for Surg W repair",
+                    "ventilator": {
+                        "mode": "AC MV"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.37",
+                            "pco2": "55",
+                            "po2": "31.8"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Giri Tampula Ikshana",
+                "ip_no": "2526030060",
+                "umr_no": "IPS2526030060",
+                "ward": "124"
+            },
+            "doctor_notes": [
+                {
+                    "date": "14 11 2025",
+                    "time": "@9:15 AM",
+                    "department": "KIMS",
+                    "raw_note": "PCVT",
+                    "other_notes": "Name: Baby. Ikshana\nAge/sex: 2y/p\nI P no: 2526030060\nSurgeon: Dr. Anil Kumar\nSurgery: Rdo VSD closure + PAc bombing\nSite: midline sternotomy\nSurgical events: -No!\nCautery burns: -No!"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 09:57",
+                    "parameters": [
+                        {
+                            "name": "pH",
+                            "result": "7.45",
+                            "normal_range": "7.35-7.45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "32",
+                            "unit": "mmHg",
+                            "normal_range": "35-45",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "95",
+                            "unit": "mmHg",
+                            "normal_range": "80-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SaO2",
+                            "result": "95%",
+                            "normal_range": "95-100%",
+                            "status": "normal"
+                        }
+                    ],
+                    "impression": "Planned for maxil and coronary"
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

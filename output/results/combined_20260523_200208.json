@@ -1,0 +1,233 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                },
+                "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "procedures_done": [
+                    "Re-do Sternotomy",
+                    "VSP closure",
+                    "PA abdomen",
+                    "ASD closure"
+                ]
+            }
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "date": "30/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "300mcg",
+            "issued_dosage": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "date": "11/2/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "-10ml",
+            "route": "(1 AMPOLE)"
+        },
+        {
+            "prescription_number": "1964",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "1",
+            "route": "Ampule"
+        },
+        {
+            "prescription_number": "NA",
+            "date": "15/11/2025",
+            "department": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "drug_name": "None",
+            "prescribed_dosage": "None",
+            "issued_dosage": "None",
+            "frequency": "None",
+            "route": "None",
+            "duration": "None",
+            "instructions": "None"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "raw_note": "CBP - 10.9 7480 < 20,000\n51/43\nBSS - GNB?\nOn D1 Colistin D8\nby TIGECYCLINE D8\nby METRO D2\nby AMPHOB D6\nHypokal K+ → 4.3 → ABG\n24/2 3/12\nOn inf 1/2 NS + 12.5D\n+10ml KCl\n→ 20 ml.\n→ Received K+ correction\nOn Lasix infusion → @ 0.13 mg/kg/day.\nHypoglyc\n6AM - GRBS → 1ml 25% D\n12:1D → 20 ml.\n10AM - GRBS → 103\nGIT - NBM\n",
+                    "diagnosis": [
+                        "Hypokalemia",
+                        "Hypoglycemia",
+                        "Gram Negative Bacteremia/Bacilli"
+                    ],
+                    "vitals": {
+                        "blood_pressure": "10.9"
+                    },
+                    "antibiotics": [
+                        {
+                            "drug": "Colistin",
+                            "day": "D8",
+                            "notes": "by TIGECYCLINE D8"
+                        },
+                        {
+                            "drug": "Metro",
+                            "day": "D2",
+                            "notes": "by METRO D2"
+                        },
+                        {
+                            "drug": "Amphotericin B",
+                            "day": "D6",
+                            "notes": "by AMPHOB D6"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "GRBS",
+                            "value": "1ml 25% D",
+                            "time": "6AM"
+                        },
+                        {
+                            "test": "GRBS",
+                            "value": "103",
+                            "time": "10AM"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "Hypokalemia",
+                        "Hypoglycemia",
+                        "Gram Negative Bacteremia/Bacilli"
+                    ],
+                    "treatment_plan": [
+                        "On D1 Colistin D8",
+                        "by TIGECYCLINE D8",
+                        "by METRO D2",
+                        "by AMPHOB D6",
+                        "On inf 1/2 NS + 12.5D +10ml KCl → 20 ml.",
+                        "→ Received K+ correction",
+                        "On Lasix infusion → @ 0.13 mg/kg/day."
+                    ],
+                    "fluid_management": [
+                        "On inf 1/2 NS + 12.5D +10ml KCl → 20 ml."
+                    ],
+                    "other_notes": "CBP - 10.9 7480 < 20,000\n51/43\nBSS - GNB?"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "17/11/2025 7:00AM to 18/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025 07:22",
+                    "notes": [
+                        "NEBULIZATION GIVEN AS PER CHART",
+                        "NO FEVER SPIKE",
+                        "CASE HAND OVER GIVEN TO RN:BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025 10:28",
+                    "notes": [
+                        "and over given m manisree",
+                        "case of pa bonding",
+                        "vitals stable",
+                        "medication given",
+                        "soft diet"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025 17:58",
+                    "notes": [
+                        "VITALS STABLE",
+                        "MEDICATION GIVEN",
+                        "NO FREASH COMPANTES"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025 20:01",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025 20:54",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN:BRINTHA",
+                        "VIITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025 01:05",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CHILD IS SLEEPING WELL",
+                        "NO FEVER SPIKES"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": []
+}

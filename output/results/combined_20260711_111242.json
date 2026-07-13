@@ -1,0 +1,39 @@
+{
+    "death_summaries": [
+        {
+            "diagnosis": {
+                "diagnosis": "DMUncontroled, NIH, CADSPPTCA.deails, PoorDrug.complance, 26/042026ADAGSRBB8AW, tdegree  slckSoveyun, SeyereMR, Cardlogenicshock.ADHFFC.V.SCA., SeyereJaclicacidosis, 26104/2026mergencyntbation, EmergencyT, MULTIPLEEPISODES OF VENTRICULAR, TACHYCAROIA200DCSHOCK, DEPENDENT, Krishna nsttuteofMedicalSdencesLimited, .sooo, h.mshstnmoodiryb=, 10."
+            },
+            "consultants": []
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "iabp_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

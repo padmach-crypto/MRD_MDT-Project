@@ -1,0 +1,800 @@
+[
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831"
+            },
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+            "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD with features",
+            "death_summary": {
+                "death_date": "04-12-2025",
+                "time_of_death": "07:24"
+            }
+        }
+    },
+    {
+        "image_name": "1220251241PM",
+        "data": {
+            "error": "('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))"
+        }
+    },
+    {
+        "image_name": "support",
+        "data": {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA KSHANAA",
+                "ip_number": "IPJSE2526030060",
+                "mr_number": "MRSE2529055129",
+                "kims": "KIMS-ICS/EF/03"
+            },
+            "doctor_notes": {
+                "corrections_given": "given and maintenance was continued.",
+                "central_line_reinserted": "On 26th November 2025, reinserted central line under all aseptic conditions.",
+                "baby_shifted_to_picu": "Later baby was shifted to PICU.",
+                "baby_on_mechanical_ventilatory_support": "Baby was continued on mechanical ventilatory support."
+            },
+            "inpatient_assessment_record": {
+                "abdominal_distension": "Baby had abdominal distension not passing stools screening USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine.",
+                "x_ray_ect_abdomen": "X-ray erect abdomen was done s/o pneumoperitoneum.",
+                "paediatric_surgeon_opinion": "paediatric surgeon opinion was taken and baby was taken for exploratory laporotomy with resection of gangrenous bowel and ileostomy was done.",
+                "clinical_deterioration": "In view of clinical deterioration repeat blood culture, serial ABG were sent.",
+                "blood_culture_acinetobacter_baumannii": "Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity.",
+                "hemodynamics": "Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support.",
+                "desaturation_with_bradycardia": "Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline and bag and tube ventilation followed by maximal ventilatory and inotropic support)."
+            },
+            "discharge_summary": {
+                "resuscitative_efforts": "Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 07:24 AM on 4th December 2025."
+            },
+            "death_summary": {
+                "cause_of_death": {
+                    "immediate_cause": "ARDS",
+                    "antecedent_cause": "Sepsis with shock",
+                    "underlying_cause": "S/p VSD, ASD, S/p PA Debanding"
+                }
+            },
+            "investigations": [
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "PH",
+                    "result": "7.30",
+                    "normal_range": "7.350-7.450"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "PCO2",
+                    "result": "45 mmHg",
+                    "normal_range": "32.0-45.0 mmHg"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "PO2",
+                    "result": "64 mmHg",
+                    "normal_range": "75.0-100.0 mmHg"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CNA+",
+                    "result": "135 mmol/L",
+                    "normal_range": "134.0-146.0 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CK+",
+                    "result": "3.8 mmol/L",
+                    "normal_range": "3.5-5.5 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CCL",
+                    "result": "mmol/L",
+                    "normal_range": "96-108 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CCA++",
+                    "result": "1.18 mmol/L",
+                    "normal_range": "1.15-1.32 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CLAC",
+                    "result": "0.8 mmol/L",
+                    "normal_range": "0.5-1.6 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CGLU",
+                    "result": "3.9 mmol/L",
+                    "normal_range": "3.9-6.1 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CTHB",
+                    "result": "g/dL",
+                    "normal_range": "-.- g/dL"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "SO2",
+                    "result": "90%",
+                    "normal_range": "-.- %"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "HCTC",
+                    "result": "49%",
+                    "normal_range": "-.- %"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "FO2HBE",
+                    "result": "-.- %",
+                    "normal_range": "-.- %"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "FCOHB",
+                    "result": "-.- %",
+                    "normal_range": "-.- %"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CA++(7.4)",
+                    "result": "1.13",
+                    "normal_range": "null"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "FMETHB",
+                    "result": "%",
+                    "normal_range": "null"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "FHHBE",
+                    "result": "%",
+                    "normal_range": "-.- %"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CTBIL",
+                    "result": "-.- %",
+                    "normal_range": "null"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CHCO3(P.ST)C",
+                    "result": "21.3 mmol/L",
+                    "normal_range": "-.- mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CHCO3-(P)C",
+                    "result": "22.1 mmol/L",
+                    "normal_range": "22.0-28.0 mmol/L"
+                },
+                {
+                    "datetime": "19-11-2025 09:57",
+                    "parameter": "CTCO2(B)C",
+                    "result": "null",
+                    "normal_range": "null"
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "11220251241PM",
+        "data": {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_number": "IP2526030060",
+                "mr_number": "MR2526055129",
+                "kims_icsef": "03"
+            },
+            "doctor_notes": {
+                "cto2e": "Vol%",
+                "ch_c": null,
+                "ch_t_c": null,
+                "thbc": "15.2 g/dL",
+                "be_b": "-4.4 mmol/L",
+                "cbase_b_ox_c": null,
+                "cbase_ecf_ox_c": "-4.3"
+            },
+            "inpatient_assessment_record": {
+                "ph": "7.47",
+                "pco2": "29 mmHg",
+                "po2": "227 mmHg",
+                "cna+": "137 mmol/L",
+                "ck+": "3.7 mmol/L",
+                "ccl": "mmol/L",
+                "cca++": "0.73 mmol/L",
+                "clac": "1.7 mmol/L",
+                "cglu": "4.8 mmol/L",
+                "cthb": "g/dL",
+                "so2": "100%",
+                "hctc": "33%",
+                "fo2hbe": "%",
+                "fcohb": null,
+                "ca++": "0.75",
+                "fmethb": "%",
+                "fhhbe": "%",
+                "ctbil": null,
+                "chco3_p_st_c": "23.6 mmol/L",
+                "chco3_p_c": "21.1 mmol/L",
+                "ctco2_b_c": null,
+                "ctco2_p_c": null,
+                "cto2e": "Vol%",
+                "ch_c": null,
+                "ch_t_c": null,
+                "thbc": "10.2 g/dL",
+                "be_b": "-1.8 mmol/L",
+                "cbase_b_ox_c": null,
+                "cbase_ecf_ox_c": "-2.6"
+            },
+            "discharge_summary": {
+                "ph": "7.48",
+                "pco2": "25 mmHg",
+                "po2": "247 mmHg"
+            },
+            "investigations": [
+                {
+                    "datetime": "19-11-2025 13:13",
+                    "ph": "7.47",
+                    "pco2": "29 mmHg",
+                    "po2": "227 mmHg",
+                    "cna+": "137 mmol/L",
+                    "ck+": "3.7 mmol/L",
+                    "ccl": "mmol/L",
+                    "cca++": "0.73 mmol/L",
+                    "clac": "1.7 mmol/L",
+                    "cglu": "4.8 mmol/L",
+                    "cthb": "g/dL",
+                    "so2": "100%",
+                    "hctc": "33%",
+                    "fo2hbe": "%",
+                    "fcohb": null,
+                    "ca++": "0.75",
+                    "fmethb": "%",
+                    "fhhbe": "%",
+                    "ctbil": null,
+                    "chco3_p_st_c": "23.6 mmol/L",
+                    "chco3_p_c": "21.1 mmol/L",
+                    "ctco2_b_c": null,
+                    "ctco2_p_c": null,
+                    "cto2e": "Vol%",
+                    "ch_c": null,
+                    "ch_t_c": null,
+                    "thbc": "10.2 g/dL",
+                    "be_b": "-1.8 mmol/L",
+                    "cbase_b_ox_c": null,
+                    "cbase_ecf_ox_c": "-2.6"
+                },
+                {
+                    "datetime": "19-11-2025 14:18",
+                    "ph": "7.48",
+                    "pco2": "25 mmHg",
+                    "po2": "247 mmHg"
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "error": "{\"error\":\"an error was encountered while running the model: GGML_ASSERT(a-\\u003ene[2] * 4 == b-\\u003ene[0]) failed\"}"
+        }
+    },
+    {
+        "image_name": "122025241PM",
+        "data": {
+            "error": "('Connection aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None))"
+        }
+    },
+    {
+        "image_name": "KIMSCSF5",
+        "data": {
+            "patient_details": {
+                "patient_name": "Tkshana",
+                "age": "24",
+                "sex": "F",
+                "consultant_name": "Dr. Anil Kumar",
+                "ward": "2",
+                "date": "07/11/2021"
+            },
+            "inpatient_assessment_record": {
+                "chief_complaints": "Pole of PA Bandy for Laryg. PN VSP, Laryg. Post ASD",
+                "history_of_present_illness": "A 24 yr old female child through Way She pants Pole of PA Bandy for Laryg PN VSP, Laryg. Post ASD planned for Re-do Sternum, VSP closure, PA abdomen & ASD closure. No Uto fever, cold, cough, weight loss, Blush discolor cy lid",
+                "history_of_past_illness": {
+                    "hypertension": null,
+                    "diabetes": null,
+                    "heart_disease": "Rheum for 3 months",
+                    "lung_disease": null,
+                    "liver_disease": null,
+                    "kidney_disease": null,
+                    "thyroid": "Aneurconda",
+                    "surgeries": null,
+                    "any_other": "AnytPu vspaye Ros ase"
+                }
+            }
+        }
+    },
+    {
+        "image_name": "Personal History",
+        "data": {
+            "patient_details": {
+                "marital_status": "Single",
+                "diet": "Veg",
+                "allergies": "Candida, 1st without support, Bipsylline at 1/2 age",
+                "medication_allergy": "Non-Consa"
+            },
+            "inpatient_assessment_record": {
+                "personal_history": {
+                    "habits": {
+                        "tobacco_use": "No",
+                        "alcohol_use": "No"
+                    },
+                    "family_history": {
+                        "diabetes": "No",
+                        "hypertension": "No",
+                        "asthma_copd": "No",
+                        "tb": "No",
+                        "drug_allergy": "No",
+                        "heart_disease": "No",
+                        "kidney_disease": "No",
+                        "liver_diseases": "No",
+                        "cancer": "No",
+                        "stroke": "No",
+                        "seizures": "No"
+                    },
+                    "allergies": {
+                        "medication_allergy": "No Known Allergies",
+                        "food_allergy": "Candida, 1st without support, Bipsylline at 1/2 age"
+                    }
+                },
+                "general_physical_examination": {
+                    "vital_signs": {
+                        "pulse_rate": "112/min",
+                        "heart_rate": "112/min",
+                        "blood_pressure": "98/60 mmHg",
+                        "respiratory_rate": "27/min",
+                        "temperature": "98.6 F",
+                        "spo2": "95%",
+                        "weight": null,
+                        "built": null
+                    },
+                    "appearance": {
+                        "pallor_anemia": "No",
+                        "jaundice": "No",
+                        "cyanosis": "No",
+                        "edema": "No",
+                        "dyspnea": "No"
+                    },
+                    "lymph_enlargement": {
+                        "cervical": "No",
+                        "axillary": "No",
+                        "inguinal": "No",
+                        "other_areas": "No"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image_name": "Pain Assessment Tool",
+        "data": {
+            "patient_details": {
+                "gender": "female",
+                "age": "50",
+                "date_of_birth": "1973-01-01"
+            },
+            "inpatient_assessment_record": {
+                "pain_assessment_tool": {
+                    "applicable": true,
+                    "pain_score": 5,
+                    "site": "abdomen",
+                    "duration": "acute",
+                    "characters": "sharp",
+                    "aggravating_factors": "eating",
+                    "relieving_factors": "rest",
+                    "risk_for_fall": "no"
+                },
+                "systematic_examination": {
+                    "cardiovascular_system": {
+                        "findings": "hypertension",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "respiratory_system": {
+                        "findings": "asthma",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "gastro_intestinal_system": {
+                        "findings": "nausea, vomiting",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "genito_urinary_system_examination": {
+                        "findings": "female",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "nervous_system": {
+                        "findings": "na",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "musculoskeletal_system": {
+                        "findings": "na",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "head_eye_ent": {
+                        "findings": "na",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "skin": {
+                        "findings": "na",
+                        "abnormalities": "no abnormality detected"
+                    },
+                    "gynaecology_obstetrics": {
+                        "findings": "na",
+                        "abnormalities": "no abnormality detected"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image_name": "Provisional Diagnosis",
+        "data": {
+            "patient_details": {
+                "name": "Kajababu",
+                "date_of_birth": null,
+                "gender": null,
+                "address": null,
+                "contact": null,
+                "insurance": null
+            },
+            "doctor_notes": {
+                "diagnosis": "PLUC PA Baby for Jcngp PM USG, Jcngp Post ASO",
+                "plan_of_care": "- GO blood",
+                "treatment_advised": "- Redostomy, + USG Clear + PA debulky + Dish Clear",
+                "diet_plan": {
+                    "oral": {
+                        "clean_fluids": true,
+                        "liquid_diet": false,
+                        "solid": false,
+                        "normal_soft": false,
+                        "bland_soft": false,
+                        "normal": false,
+                        "normal_bland": false,
+                        "diabetic": false,
+                        "low_salt": false,
+                        "salt_free": false,
+                        "low_fat_cholesterol": false,
+                        "renal_wt_reducing": false,
+                        "enteral_rt_ng_feed": false,
+                        "enteral_peg_feed": false,
+                        "enteral_jj_feed": false,
+                        "parenteral": false,
+                        "nmb": true
+                    }
+                },
+                "expected_outcome": "Healthy"
+            },
+            "discharge_summary": {
+                "doctor_name": "Dr. Mahaveer",
+                "doctor_signature": "Signature",
+                "date": "15/11/22",
+                "time": "4:30 pm",
+                "consultant_name": "Dr. Dilip",
+                "consultant_signature": "Signature"
+            },
+            "investigations": [
+                {
+                    "name": "Redostomy",
+                    "date": "15/11/22",
+                    "time": "4:30 pm"
+                },
+                {
+                    "name": "USG Clear",
+                    "date": "15/11/22",
+                    "time": "4:30 pm"
+                },
+                {
+                    "name": "PA debulky",
+                    "date": "15/11/22",
+                    "time": "4:30 pm"
+                },
+                {
+                    "name": "Dish Clear",
+                    "date": "15/11/22",
+                    "time": "4:30 pm"
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "KIMSCSF114",
+        "data": {
+            "patient_details": {
+                "name": "Tapmula lrshadge",
+                "age": "8",
+                "sex": "F",
+                "ward": "",
+                "i_p_no": "6030060"
+            },
+            "doctor_notes": {
+                "date_time": "18/1/25 10 PM",
+                "dept": "",
+                "doctor_notes": [
+                    "cllb Mr. Smilkemnfw & Down",
+                    "DL Flu clo PA Banding for large PMVCD, clomex & PA embolism by",
+                    "Ac mod",
+                    "Afebrile",
+                    "R-B-AE(+) mild QSO",
+                    "CQ-(+) R2(+)",
+                    "pIA-nt",
+                    "fa8",
+                    "wg Rn",
+                    "f r~ c",
+                    "bym mi"
+                ]
+            },
+            "investigations": [
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "Ac mod"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "Afebrile"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "R-B-AE(+) mild QSO"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "CQ-(+) R2(+)"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "pIA-nt"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "fa8"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "wg Rn"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "f r~ c"
+                },
+                {
+                    "datetime": "18/1/25 10 PM",
+                    "investigation": "bym mi"
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "Date ",
+        "data": {
+            "patient_details": {
+                "name": "Mr. Anil Sir",
+                "department": "clslo",
+                "team": "gteem"
+            },
+            "doctor_notes": {
+                "date_time": "1220251232PM",
+                "department": "clslo",
+                "notes": [
+                    "plulcelpa bcnely",
+                    "pm c VSD for chlour & pa absolving",
+                    "G-mos",
+                    "Ifh",
+                    "Oss-m",
+                    "Jmwew",
+                    "p1A-S+",
+                    "no&h L",
+                    "Aeu",
+                    "plomI fpv",
+                    "Whw Im yJ"
+                ]
+            },
+            "investigations": [
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "plulcelpa bcnely"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "pm c VSD for chlour & pa absolving"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "G-mos"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "Ifh"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "Oss-m"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "Jmwew"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "p1A-S+"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "no&h L"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "Aeu"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "plomI fpv"
+                },
+                {
+                    "datetime": "1220251232PM",
+                    "investigation": "Whw Im yJ"
+                }
+            ]
+        }
+    },
+    {
+        "image_name": "Bqly grolgamplaeksnana",
+        "data": {
+            "patient_details": {
+                "name": "Baby girl Sampala Ashana",
+                "date_of_birth": "16/1/25",
+                "time_of_birth": "10:30 AM",
+                "dept": "SLP",
+                "doctor_notes": "SLP Dr. Anil Kumar & Team",
+                "investigations": [
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "SLP PA banding for large PM VSD closure re PDA had"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "Ac mod"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "Afebr"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "Nitals stable"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "RJ - RAE +"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "CUI - SUI +"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "PLA - SOFT"
+                    },
+                    {
+                        "datetime": "16/1/25 10:30 AM",
+                        "investigation": "PB-WF, INCREAS"
+                    }
+                ],
+                "discharge_summary": {
+                    "datetime": "16/1/25 10:30 AM",
+                    "discharge_summary": "Surgery plan for VSD closure re PA clotting"
+                }
+            }
+        }
+    },
+    {
+        "image_name": "KIMSCSF114",
+        "data": {
+            "patient_details": {
+                "name": "Prphana",
+                "age": "24YR",
+                "sex": "F",
+                "ward": "2",
+                "i_p_no": "26032020"
+            },
+            "doctor_notes": {
+                "date_time": "10/1/25 8PM",
+                "dept": "2",
+                "doctor_notes": [
+                    "clsB no An RY tumor & tcm",
+                    "Q- pleu q44pA Bathy",
+                    "large pm usn",
+                    "large post-AD",
+                    "AC mod",
+                    "Atelect",
+                    "Wash stable",
+                    "PLA - soft",
+                    "PD-WF / CRT (32)",
+                    "M-BA-E +",
+                    "W-SW +",
+                    "plan for surgery repair"
+                ]
+            },
+            "inpatient_assessment_record": {
+                "date_time": "10/1/25 8PM",
+                "dept": "2",
+                "inpatient_assessment_record": [
+                    "clsB no An RY tumor & tcm",
+                    "Q- pleu q44pA Bathy",
+                    "large pm usn",
+                    "large post-AD",
+                    "AC mod",
+                    "Atelect",
+                    "Wash stable",
+                    "PLA - soft",
+                    "PD-WF / CRT (32)",
+                    "M-BA-E +",
+                    "W-SW +",
+                    "plan for surgery repair"
+                ]
+            },
+            "discharge_summary": {
+                "date_time": "10/1/25 8PM",
+                "dept": "2",
+                "discharge_summary": [
+                    "clsB no An RY tumor & tcm",
+                    "Q- pleu q44pA Bathy",
+                    "large pm usn",
+                    "large post-AD",
+                    "AC mod",
+                    "Atelect",
+                    "Wash stable",
+                    "PLA - soft",
+                    "PD-WF / CRT (32)",
+                    "M-BA-E +",
+                    "W-SW +",
+                    "plan for surgery repair"
+                ]
+            },
+            "investigations": [
+                {
+                    "datetime": "10/1/25 8PM",
+                    "dept": "2",
+                    "investigations": [
+                        "clsB no An RY tumor & tcm",
+                        "Q- pleu q44pA Bathy",
+                        "large pm usn",
+                        "large post-AD",
+                        "AC mod",
+                        "Atelect",
+                        "Wash stable",
+                        "PLA - soft",
+                        "PD-WF / CRT (32)",
+                        "M-BA-E +",
+                        "W-SW +",
+                        "plan for surgery repair"
+                    ]
+                }
+            ]
+        }
+    }
+]

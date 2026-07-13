@@ -1,0 +1,117 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl.Tampla Ikshana",
+                "ip_no": "IPS2528080060",
+                "umr_no": "2",
+                "age_gender": "2 Years",
+                "doctor_name": "Dr.ANIL KUMAR, D",
+                "ward": "PCT(0) I.P."
+            },
+            "iv_fluids": [
+                {
+                    "date": "20/11/21",
+                    "fluid_name": "DNS",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:45 pm",
+                    "nurse_sign": "K.S"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "20/11/21",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "8pm",
+                    "end_time": "8:30 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/21",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "9:00 pm",
+                    "end_time": "10pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5:30 am",
+                    "end_time": "6:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:00 am",
+                    "end_time": "7:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11:00 pm",
+                    "end_time": "12 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INO. MICOPHENUM",
+                    "ml_per_hr": "20ml",
+                    "drops_per_min": "-",
+                    "start_time": "8:20 pm",
+                    "end_time": "9 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INO. FLUCONAZOLE",
+                    "ml_per_hr": "35",
+                    "drops_per_min": "-",
+                    "start_time": "3 pm",
+                    "end_time": "8:40 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/25",
+                    "medication_name": "INO. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5 pm",
+                    "end_time": "6 pm",
+                    "nurse_sign": "K.S"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

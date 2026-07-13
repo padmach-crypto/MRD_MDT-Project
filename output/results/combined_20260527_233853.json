@@ -1,0 +1,306 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "ip_no": "IPSE2526035728",
+                "umr_no": "MRSE2425025434",
+                "ward": "KIMS-IC/EF/03"
+            },
+            "doctor_notes": [
+                {
+                    "date": "2025-12-31",
+                    "time": "09:43:57",
+                    "department": "KIMS | EHR",
+                    "consultants": [
+                        "Dr. Praveen Kumar Kulkarni"
+                    ],
+                    "raw_note": "Thrombocytopenia Carcinoma cervix with metastasis",
+                    "diagnosis": [
+                        "Thrombocytopenia",
+                        "Carcinoma cervix with metastasis"
+                    ]
+                }
+            ]
+        },
+        {
+            "doctor_notes": [
+                {
+                    "date": "30/12/25",
+                    "time": "8:25am",
+                    "consultants": [
+                        "Dr Ashreen",
+                        "Dr Provan"
+                    ],
+                    "raw_note": "CLSIB Dr Ashreen J Dr Provan Kh. A - Septic shock. AKI è severe metabolic acidosis. Jaundice. Case survived No fever, splenomegaly, ascites, jaundice. On norad @5ml/h Bicarb infusion @20ml/h. % PT is conscious, obeying commands. Afebrile. PR - 85bpm BP - 90/60 on Norad @ 5ml/h RR - 221m SpO2 - 100% on R/O 1L O2 USC - 515L RS - BA++ Advise - Continue Norad infusion - Stop - Monitor GRBS 710 (infusion) - Tab HEPTERAL young PO 8hr",
+                    "diagnosis": [
+                        "Septic shock",
+                        "Acute Kidney Injury (AKI)",
+                        "Severe Metabolic Acidosis",
+                        "Jaundice"
+                    ],
+                    "vitals": {
+                        "heart_rate": "85bpm",
+                        "blood_pressure": "90/60",
+                        "spo2": "100%",
+                        "respiratory_rate": "221m"
+                    },
+                    "abg": [
+                        {
+                            "ph": "7.4",
+                            "pco2": "13.9",
+                            "spo2": "100%"
+                        }
+                    ],
+                    "inotropes_infusions": [
+                        {
+                            "drug": "Noradrenaline",
+                            "dose": "5ml/h"
+                        }
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Tab HEPTERAL",
+                            "day": "young",
+                            "notes": "PO 8hr"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "CRP",
+                            "value": "52 (T)"
+                        },
+                        {
+                            "test": "TB",
+                            "value": "16.9-15.4/1s"
+                        },
+                        {
+                            "test": "ALP",
+                            "value": "388 (T)"
+                        },
+                        {
+                            "test": "ALT",
+                            "value": "206 (T)"
+                        },
+                        {
+                            "test": "AST",
+                            "value": "759 (T)"
+                        },
+                        {
+                            "test": "Creatinine",
+                            "value": "3.2 (T)"
+                        },
+                        {
+                            "test": "Urea",
+                            "value": "76"
+                        },
+                        {
+                            "test": "Na",
+                            "value": "K"
+                        },
+                        {
+                            "test": "K",
+                            "value": "U"
+                        },
+                        {
+                            "test": "12s/6.4/90"
+                        },
+                        {
+                            "test": "pH",
+                            "value": "7.4"
+                        },
+                        {
+                            "test": "HCO3",
+                            "value": "13.9"
+                        },
+                        {
+                            "test": "CUE",
+                            "value": "30-50RBC/ul"
+                        },
+                        {
+                            "test": "PT",
+                            "value": "20.5"
+                        },
+                        {
+                            "test": "INR",
+                            "value": "1.69"
+                        },
+                        {
+                            "test": "CBP"
+                        },
+                        {
+                            "test": "GRBS",
+                            "value": "710",
+                            "notes": "(infusion)"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "Septic shock",
+                        "Acute Kidney Injury (AKI)",
+                        "Severe Metabolic Acidosis",
+                        "Jaundice"
+                    ],
+                    "treatment_plan": [
+                        "Continue Norad infusion",
+                        "Stop",
+                        "Monitor GRBS 710 (infusion)",
+                        "Tab HEPTERAL young PO 8hr"
+                    ],
+                    "fluid_management": [
+                        "Bicarb infusion @20ml/h"
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mis. Lakshmi Somasani"
+            },
+            "doctor_notes": [
+                {
+                    "consultants": [
+                        "Dr. Praveen Kumar Kulkarni"
+                    ],
+                    "raw_note": "25/11/2023 8:00pm INJ MAGNESIUM 1gm IV Dr. Praveen menhaz 25/11/2023 8:15pm NEB-DUBICORT 3deep PO Dr. Praveen menhaz 25/11/2023 9:00pm INJ HYDROCORT. 200mg IV Dr. Praveen menhaz 25/11/2023 9:30pm INJ 25% DEXTROSE + 1000ml INOVOLOL 1000ml IV Duprava H.C. menhaz 25/11/2023 10:00pm INJ CALCIUM 100ml IV Dr. Praveen menhaz 25/11/2023 10:30pm APB IND 1gm W Adrian kishne 25/11/2023 11:00pm INJ ADABICARD 300ml/hr PO Dr. Praveen menhaz 25/11/2023 5:00pm INJ ALBUMIN 100ml IV Dr. Praveen menhaz",
+                    "diagnosis": [
+                        "Δ"
+                    ],
+                    "inotropes_infusions": [
+                        {
+                            "drug": "APB IND",
+                            "dose": "1gm",
+                            "unit": "W",
+                            "route": "W"
+                        },
+                        {
+                            "drug": "INJ ADABICARD",
+                            "dose": "300ml/hr",
+                            "route": "PO"
+                        }
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "INJ ALBUMIN"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi So Wasani",
+                "ip_no": "ERW",
+                "umr_no": "IPSE2526035726",
+                "ward": "ERW"
+            },
+            "doctor_notes": [
+                {
+                    "date": "29/12/21",
+                    "time": "4:29pm",
+                    "department": "KIMS",
+                    "consultants": [
+                        "B. Lavanya",
+                        "Veda Sade"
+                    ],
+                    "raw_note": "ear rings and its chain. pain. Yellow chair. green to the afterload. Patient having two teardal rings can't able to remove. 29/12/21 initial dietary guidelines have been explained to patient & attendant. 29/12/21 Tab Cedilime 300mg. Inj Emeset 4mg. Explained and gave to pt. Explained about fall prevention & yellow 10 band. Whitish discoloration present on the left leg. Reddish discoloration present on the left hand",
+                    "diagnosis": [
+                        "Fall",
+                        "Skin Discoloration"
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Tab Cedilime",
+                            "day": "29/12/21",
+                            "notes": "300mg"
+                        },
+                        {
+                            "drug": "Inj Emeset",
+                            "day": "29/12/21",
+                            "notes": "4mg"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "Ear rings and its chain",
+                        "Pain",
+                        "Yellow chair",
+                        "Green to the afterload",
+                        "Fall",
+                        "Skin Discoloration"
+                    ],
+                    "treatment_plan": [
+                        "Initial dietary guidelines have been explained to patient & attendant",
+                        "Explained about fall prevention & yellow 10 band"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [
+        {
+            "patient_details": {
+                "patient_name": "Lakshmi Somasani",
+                "age": "65",
+                "sex": "F",
+                "ip_no": "026439"
+            },
+            "counselling_entries": [
+                {
+                    "date": "29/12/25",
+                    "time": "3:15",
+                    "information_provided": "Admit this patient under Dr. Proveen kk",
+                    "counselor_name": "Dr. Proveen kk"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Laxshmi Somasani",
+                "age": "64m",
+                "sex": "Female",
+                "ward": "ERU"
+            },
+            "counselling_entries": [
+                {
+                    "date": "30/12/25",
+                    "time": "6pm",
+                    "information_provided": "Caj Pen 40mg, Caj Emeset 4mg, Caj Meropenem 500mg, Caj NAC 600mg. Explained and gave to patient.",
+                    "to_whom": "Attender",
+                    "counselor_name": "P"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "date": "29.12.2025 15:31:16",
+            "doctor_name": "KING",
+            "department": "KIM",
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "ip_no": "IPSE256005/25",
+                "umr_no": "05 Vizag",
+                "age_gender": "F 45"
+            },
+            "notes": "Sinus rhythm with marked sinus arrhythmia Otherwise normal ECG"
+        },
+        {
+            "doctor_name": "Dr. Shiva"
+        }
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

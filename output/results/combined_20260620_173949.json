@@ -1,0 +1,362 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) M(s) 21D(s) Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR, D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTI NAGAR",
+                "mobile_no": "9948856833",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of OCF, H/o VSD, ASD, PDA."
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "procedure_notes": "The patient was brought in with a follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025",
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula Ikhana",
+                "age_gender": "2y/F",
+                "diagnosis": "PA Banding for Large PMVSD & Large PDA ASD"
+            },
+            "asa_grade": "IV",
+            "general_information": {
+                "build": "1 Pool",
+                "weight": "64 kgs",
+                "smoking": "No",
+                "alcohol": "No"
+            },
+            "cvs": {
+                "pr": "120",
+                "heart_sounds": "S1 S2"
+            },
+            "respiration": {
+                "cough_uri": "No",
+                "expectoration": "No",
+                "lungs": "NAD"
+            },
+            "cns": {
+                "level_of_consciousness": "Clear",
+                "seizures": "NAD"
+            },
+            "musculo_skeletal": {
+                "neck_movements": "NAD",
+                "teeth": "NAD",
+                "intubation_difficulty": "NAD"
+            },
+            "comorbidities": {
+                "hypothyroid": "O"
+            },
+            "previous_anaes_experience": "PA Banding (2023)",
+            "investigations": {
+                "blood_group": "AB",
+                "hb": "17",
+                "tlc": "12,240",
+                "platelets": "2.31",
+                "pt": "14.0",
+                "inr": "1.15"
+            },
+            "special_investigations": {
+                "ekg": "NSR-112",
+                "cxr": "RVH",
+                "echo": "Tight PA Band"
+            },
+            "advice": [
+                "Case accepted ASA IV",
+                "NBM 8hrs priority",
+                "Shift to OT on call",
+                "Arrange adequate blood products",
+                "Informed Consent"
+            ],
+            "remarks_problems": "Delayed Metabolism",
+            "anaesthetist_name": "Krishna Institute of Medical Science",
+            "date": "15/03/2023"
+        }
+    ],
+    "cardio_pulmonary_rehab": [
+        {
+            "patient_details": {
+                "patient_name": "Babygirl T. Prashana",
+                "age": "2yrs",
+                "sex": "female",
+                "umr_no": "25260 55109",
+                "ip_no": "25260 35060",
+                "diagnosis": "CHD: VSD + Pulmonary Artery Banding"
+            },
+            "sessions": [
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "1st POD",
+                    "lines_in": "2nd pop lines in Dsca's in 9am",
+                    "pre_vitals": {
+                        "bp": "95/59",
+                        "hr": "150 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "110/4",
+                        "hr": "134 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussion given",
+                        "Tracheal tickling done",
+                        "Splinted cough - not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navia) 908934"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "2nd POD",
+                    "lines_in": "3rd pop lines in Dsca's in 3pm",
+                    "pre_vitals": {
+                        "bp": "133/63",
+                        "hr": "145 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "118/64",
+                        "hr": "134 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussion given",
+                        "Tracheal tickling done",
+                        "Splinted cough - not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navia) 908934"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "3rd POD",
+                    "lines_in": "4th pop lines in Dsca's in 8:30am",
+                    "pre_vitals": {
+                        "bp": "166/52",
+                        "hr": "140 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "118/62",
+                        "hr": "138 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussion given",
+                        "Tracheal tickling done",
+                        "Splinted cough - not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navia) 908934"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "4th POD",
+                    "lines_in": "4th pop lines in Dsca's in 3pm",
+                    "pre_vitals": {
+                        "bp": "135/61",
+                        "hr": "133 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "80/55",
+                        "hr": "140 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory in left side lying position",
+                        "Suction done",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navia) 908934"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "BABY GIRL RAMAPULA",
+                "age": "2YR FEMALE",
+                "sex": "FEMALE",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "diagnosis": "CARDIOTHORACIC SURGERY"
+            },
+            "sessions": [
+                {
+                    "date": "15/11/2025",
+                    "post_op_day": "1st POD",
+                    "lines_in": "Wheel-Chair",
+                    "time": "19:30",
+                    "pre_vitals": {
+                        "bp": "100/56 mmHg",
+                        "hr": "112 BPM",
+                        "spo2": "98 %RA"
+                    },
+                    "physiotherapist": "Dr P.Anil"
+                }
+            ]
+        },
+        {
+            "sessions": [
+                {
+                    "date": "15-11-2025",
+                    "post_op_day": "1st POD",
+                    "physiotherapist": "G Manisree"
+                }
+            ]
+        }
+    ],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "12:29:04 PM",
+            "measurements": {
+                "rate": "143",
+                "pr": "123",
+                "qrsd": "124",
+                "qt": "329",
+                "qtc": "508"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "144",
+                "t": "-34"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "No further analysis is attempted",
+                "Missing lead(s): V1, V2, V3, V4, V5, V6",
+                "Not enough leads could be measured"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "2.5",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "date_time": "19/11/25",
+            "measurements": {
+                "rate": "92",
+                "pr": "125",
+                "qrsd": "30",
+                "qt": "97",
+                "qtc": "98"
+            }
+        },
+        {
+            "date_time": "09:15 AM to 6:30 PM"
+        }
+    ],
+    "surgical_safety_checklists": [
+        {
+            "patient_name": "Baby Girl: Ishkana",
+            "ip_no": "2526030060",
+            "age": "2yrs",
+            "sex": "Female",
+            "date": "19/10/2021",
+            "sign_in": {
+                "time": "10:12",
+                "identity_confirmed": "Yes",
+                "procedure_confirmed": "Yes",
+                "consent_confirmed": "Yes",
+                "site_marking_confirmed": "Yes",
+                "anaesthesia_safety_check_complete": "Yes",
+                "pulse_oximeter_functioning": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_risk": "No",
+                "risk_of_blood_loss_500ml": "No",
+                "iv_access_fluids_planned": "No",
+                "warmers_present": "Yes",
+                "hair_removal_checked": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introduced_by_name_role": "Yes",
+                "patient_identity_confirmed": "Yes",
+                "site_confirmed": "Yes",
+                "procedure_confirmed": "Yes",
+                "antibiotic_prophylaxis_given_60min": "No",
+                "dvt_prophylaxis_given": "No"
+            },
+            "sign_out": {
+                "time": "6:06",
+                "name_of_procedure_recorded": "No",
+                "instrument_sponge_needle_counts_correct": "No",
+                "specimen_labelling_correct": "No",
+                "equipment_problems_to_address": "No",
+                "surgeon_reviewed_key_concerns": "No"
+            },
+            "surgeon_name": "Dr. Anil Kumar",
+            "anaesthetist_name": "Dr. Anil Kumar",
+            "nurse_coordinator_name": "Sridhar"
+        }
+    ],
+    "ward_transfer_records": [],
+    "investigation_result_charts": []
+}

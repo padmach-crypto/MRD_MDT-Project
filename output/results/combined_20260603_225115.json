@@ -1,0 +1,473 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "done:s/o gaseous distensjono",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to have a large VSD and ASD with no signs of congestive heart failure. The patient was found to have a large VSD and ASD with no signs of congestive heart failure.",
+                "procedure_notes": "The patient was taken to the operating room for a redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding",
+                "causes": [
+                    "Jmmodlate.causeofDeathARDS",
+                    "Antecedent cause of DeathSepsis wotnshod"
+                ]
+            },
+            "course_in_hospital": "Patient Name PAEDIATRIC CARDIOTHORACIC SURGERY 9948856833 DIAGNOSIS Redosfenotomy Redo B Debandingna Weght64g PRe2/min RR29/m BP98/60mmHg VSS12 Diagnosiss Latge VSD/ASD.S/pRA Banding Surgery Findings Cardomegalywhdilated RARV Aanesion pesentover hea Remostasis:chocked Chestclosure done."
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 13:13",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.47",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "29",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CA+ (7.4)",
+                            "result": "0.75",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FHHEBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "normal_range": "-",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 14:18",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.48",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "25",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CA+ (7.4)",
+                            "result": "0.75",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FHHEBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "normal_range": "-",
+                            "status": "normal"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

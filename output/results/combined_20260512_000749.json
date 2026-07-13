@@ -1,0 +1,63 @@
+{
+    "hospital_name": "Krishna Institute Of Medical Sciences Limited",
+    "address": "1-8-31/1, Minister Road, Krishna Nagar Colony, Secunderabad",
+    "phone": "040-44885000/040-27840980",
+    "email": "assistance@kimshospitals.com",
+    "website": "www.kimshospitals.com",
+    "department": "DEPARTMENT OF PAEDIATRIC CARDIOTHORACIC SURGERY",
+    "death_summary": "DEATH SUMMARY",
+    "patient_details": {
+        "patient_name": "Baby Girl Tampula Ikshana",
+        "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+        "ip_no": "IPSE2526030060",
+        "umr_no": "MRSE2526055129",
+        "doctor_name": "DR. ANIL KUMAR. D",
+        "ward_room_bed": "PCTICU/PCTICU/BED-3",
+        "address": "25-8-620, SHANTHI NAGAR",
+        "admn_date": "15-11-2025 16:28",
+        "death_date_time": "04-12-2025 07:24",
+        "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+        "mobile_no": "9948856831"
+    },
+    "primary_consultant": {
+        "name": "DR. ANIL KUMAR DHARMAPURAM",
+        "specialization": "Paediatric Cardiothoracic Surgery",
+        "role": "consultant"
+    },
+    "diagnosis": "Large VSD, ASD, S/P PA Banding",
+    "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+    "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+    "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+    "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+    "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD with features",
+    "patient_name": "Baby GT TAMPULA IKSHANA",
+    "ip_number": "IPSE2528030060",
+    "mrse_number": "MRSE2528055129",
+    "kims_cs_ef": "03",
+    "on_examination": {
+        "weight": "6.4 kg",
+        "pr": "112/min",
+        "rr": "29/min",
+        "bp": "98/60 mm Hg",
+        "spo2": "95% on room air",
+        "cvss": "S1S2+",
+        "rs": "B/L AE+, clear",
+        "p_a": "Soft. BS+. No organomegaly",
+        "cns": "NAD"
+    },
+    "course_in_the_hospital": {
+        "operation_notes": {
+            "diagnosis": "Large VSD/ASD. S/p PA Banding"
+        },
+        "surgery": "Redo sternotomy and Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD (19/11/2025)",
+        "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+        "procedure": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done.",
+        "re_exploration": "Re-exploration done from 8 PM to 9 PM"
+    },
+    "course_in_the_hospital_details": {
+        "description": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding."
+    },
+    "post_surgery": {
+        "after_sending_required_investigations": "baby was taken for VSD closure with PA Debanding on 19th November 2025. was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj. Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium"
+    }
+}

@@ -1,0 +1,140 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025",
+                "diagnosis": "Dlagnosiss, TageVSDASDS/PPABanding, Redosfenotomy Redo B Debandingna"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of DCD."
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025",
+                "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+                "procedure_notes": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch. TV tested, found competent. ASD repaired with a pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "death_summary": {
+                "death_declared_on": "04-12-2025",
+                "death_declared_time": "07:24"
+            },
+            "course_in_hospital": "After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025. was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Ventil-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025",
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+, No organomegaly",
+                "cns": "NAD"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "iabp_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [
+        {
+            "date": "19/10/23",
+            "sign_in": {
+                "time": "09:00",
+                "patient_confirmed_identity": "Yes",
+                "patient_confirmed_site": "Yes",
+                "patient_confirmed_procedure": "Yes",
+                "patient_confirmed_consent": "Yes",
+                "surgeon_confirmed_marking": "Yes",
+                "anaesthetist_confirmed_completeness": "Yes",
+                "anaesthetist_confirmed_pulse_oximeter": "Yes",
+                "anaesthetist_confirmed_following": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_aspiration_risk": "No",
+                "risk_of_blood_loss": "No",
+                "diathermy_pad_electrosurgical": "No",
+                "surgical_profile_virology": "No",
+                "warmers_present": "Yes",
+                "hair_removal_checked": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introductions_confirmed": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_patient": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_site": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_procedure": "Yes",
+                "surgeon_reviewed_critical_steps": "Yes",
+                "anaesthesia_team_reviewed_concerns": "Yes",
+                "nursing_team_confirmed_sterility": "Yes",
+                "antibiotic_prophylaxis_given": "No",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "12:00",
+                "procedure_name_recorded": "Yes",
+                "instrument_sponge_needle_counts_correct": "Yes",
+                "specimen_labelling_confirmed": "Yes",
+                "equipment_problems_addressed": "Yes",
+                "surgeon_anaes_nurse_reviewed_recovery_concerns": "Yes"
+            },
+            "surgeon_name": "Dr. Anil Kumar",
+            "anaesthetist_name": "Dr. Naveen",
+            "nurse_coordinator_name": "Sridhar"
+        }
+    ],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

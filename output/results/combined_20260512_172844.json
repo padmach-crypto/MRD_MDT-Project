@@ -1,0 +1,40 @@
+{
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "patient_name": "Jy GirI.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "30/11/25",
+            "ward_department": "PITILU",
+            "drug_name": "INJ: FENTANYL",
+            "dosage": "300mcg",
+            "prescription_details": {
+                "prescribed_dosage": "300mcg",
+                "issued_dose": "300mcg",
+                "issued_by": "Sengoddu",
+                "received_by": "Mounika"
+            }
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "300mcg",
+            "prescription_details": "10ml (1ampule)"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "26/11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INS.FENTANYL",
+            "dosage": "500mcg",
+            "prescription_details": "INS.FENTANYL"
+        }
+    ],
+    "_document_type": "narcotic_form"
+}

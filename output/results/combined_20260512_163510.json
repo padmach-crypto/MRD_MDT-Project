@@ -1,0 +1,49 @@
+{
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "patient_name": "Jy GirI.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "30/11/125",
+            "ward_department": "PITILU",
+            "drug_name": "INJ: FENTANYL",
+            "dosage": "1 mcg",
+            "issued_dose": "1 mcg",
+            "issued_by": "Sengoddu",
+            "received_by": "Mounika",
+            "authorised_doctor": "Dr. Nageswara",
+            "reg_number": "25",
+            "prescription_details": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "1 mcg",
+            "issued_dose": "1 mcg",
+            "issued_by": "Madhavi",
+            "received_by": "Jonna",
+            "authorised_doctor": "DR.R.NAGARAJA",
+            "reg_number": "2584"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "26/11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "1 mcg",
+            "issued_dose": "1 mcg",
+            "issued_by": "Uma 6814",
+            "received_by": "Aarthi 40",
+            "authorised_doctor": "DR.SATHVIKA",
+            "reg_number": "2641",
+            "prescription_details": "Ampule"
+        }
+    ],
+    "_document_type": "narcotic_form"
+}

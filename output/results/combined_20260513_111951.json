@@ -1,0 +1,13 @@
+{
+    "prescription_number": "1964",
+    "patient_name": "Giri Tampula Ikshana",
+    "ip_number": "E2526030060",
+    "date": "26/11/25",
+    "ward_department": "PCTICU",
+    "drug_name": "INJ. FENTANYL",
+    "dosage": "25mcg",
+    "prescription_details": {
+        "prescribed_dosage": "300mcg",
+        "issued_dose": "300mcg"
+    }
+}

@@ -1,0 +1,158 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to have a large VSD and ASD with no signs of congestive heart failure. The patient was found to have a large VSD and ASD with no signs of congestive heart failure.",
+                "procedure_notes": "The patient was taken to the operating room for a redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025. Was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. Started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. In due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date_time": "18/11/25 10pm",
+                    "raw_note": "cllb Mr. Anil Kumar Jnr & Team\nDL Flu clo PA Banding\nfor large PMVCD, clomos & PA embolism by\nAc mod,\nAtelecto,\nR-B-AE(+) mild CHO\nCv)-CH2(+\npla - R-Left\nPP-WF, O2T (free slow\n- Wt RD\n- Plan and for\nsurgical wound)"
+                },
+                {
+                    "date_time": "14/12/25",
+                    "dept": "Dept.",
+                    "raw_note": [
+                        "vals25 closlo m. Amil sir & team",
+                        "D - Fluconazole PA bending",
+                        "pm c VSD for closure & PA absolving",
+                        "Ac - mid",
+                        "Atelect",
+                        "CD - S2 E",
+                        "murmur",
+                        "RBP - BAE",
+                        "pla - soft",
+                        "PPW/ Cnt (32)",
+                        "Aeu",
+                        "Planned for",
+                        "Mri and conc"
+                    ],
+                    "sign": "Aeu"
+                },
+                {
+                    "date_time": "10/11/25 10:30am",
+                    "dept": "Dept.",
+                    "raw_note": "SLB Mr. Anilcumarr & Team\nSLP PA banding\nFor large PM VSD closure\nRe PDA/haem\nAc-mid\nAfebrile\nVitals stable\nRJ- SAE\nCUI-SVR\nPLA-WIT\nPB-WF, uncorrected\nSurgery plan\nFor VSD closure\nRe PDA closure/day",
+                    "sign": "Ael"
+                },
+                {
+                    "date_time": "16/12 8pm",
+                    "raw_note": [
+                        "clB no. Amil & R Turner & Tcun",
+                        "O- Plate q*SPA Banting",
+                        "Large pm V SD",
+                        "Large Post-AD",
+                        "Ac-mod",
+                        "Abdomic stable",
+                        "PLA - soft",
+                        "PD-WF / CRT (32)",
+                        "PS-BA-E +",
+                        "W-SW +",
+                        "plan for surgical repair"
+                    ]
+                },
+                {
+                    "date_time": "@9:15 A.M.",
+                    "dept": "KIMS",
+                    "raw_note": [
+                        "PCRT",
+                        "5164 KIMS",
+                        "14 11 2025",
+                        "5219 KIMS",
+                        "17 11 2025",
+                        "pe 6 Emulating",
+                        "20 11 2025",
+                        "325",
+                        "KIMS",
+                        "18 11 2025",
+                        "24 11 2025",
+                        "Name: Baby. Ikshana",
+                        "Age/sex: 2y/p",
+                        "I P no.: 2526030060",
+                        "Surgeon: Dr. Anil Kumar",
+                        "Surgery: Rodo VSD closure + PDA lombing",
+                        "Site: midline sternotomy",
+                        "Surgical events: -N/1",
+                        "Cautery burns: -N/1"
+                    ],
+                    "sign": "G.B"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "investigation_result_charts": []
+}

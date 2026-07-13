@@ -1,0 +1,157 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (17/11/2025 7:00AM to 18/11/2025 7:00AM) of Nurse's Progress Notes",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "07:22",
+                    "notes": [
+                        "NEBULIZATION GIVEN AS PER CHART",
+                        "NO FEVER SPIKE",
+                        "CASE HAND OVER GIVEN TO RN:BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "10:28",
+                    "notes": [
+                        "and over given m manisree",
+                        "case of pa bonding",
+                        "vitals stable",
+                        "medication given",
+                        "soft diet"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "17:58",
+                    "notes": [
+                        "VITALS STABLE",
+                        "MEDICATION GIVEN",
+                        "NO FRESH COMPLAINTS"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "20:01",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTS",
+                        "HAND OVER GIVEN RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "20:54",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN:BRINTHA",
+                        "VIITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "01:05",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CHILD IS SLEEPING WELL",
+                        "NO FEVER SPIKES"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (03/12/2025 7:00AM to 04/12/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 08:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 12:00",
+                    "assessment": "Risk for fall related to NOT KEEPING SIDE RAILS",
+                    "intervention": "Assess the patient physical and mental status and modified fall risk assessment. Educate the patient and family for prevention of fall/injury Orient the patient on room facility and nurse call bell",
+                    "rationale": "To prevent fall",
+                    "evaluation": "Patient is prevented from fall"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": []
+}

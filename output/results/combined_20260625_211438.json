@@ -1,0 +1,319 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mr Venu Gopal Rao D",
+                "age_gender": "73Y(s) 4M(s) 25D(s)/Male",
+                "ip_no": "IPSE2627003593",
+                "umr_no": "UMR000145015",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "ward_room_bed": "ICCU (B3)/B3CLICCU/CLICCU3",
+                "address": "3-6-36/ 11 HEMAYATH NAGAR",
+                "mobile_no": "8008953245",
+                "admission_date": "02-05-2026",
+                "death_date_time": "29/04/2026 02:00 AM"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant Cardiologist"
+                },
+                {
+                    "name": "Dr. Sumitha",
+                    "specialization": "Nephrology"
+                },
+                {
+                    "name": "Dr. Pratik",
+                    "role": "Consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "CAD - ACS - QRBBB, AWMI",
+                "first_degree": "First-degree AV Block, Severe LV dysfunction, Severe MR",
+                "cardiogenic_shock": "Cardiogenic shock, ADHF FC IV, SCAI - C",
+                "severe_lactic_acidosis": "Severe lactic acidosis",
+                "emergency_intubation": "Emergency Intubation ,IABP + Emergency TPI",
+                "multiple_episodes": "MULTI"
+            },
+            "course_in_hospital": "KIMSJEHR HOSPITALS\" pleuraleffusion InectiousdiseaseOPraukyconsultationtakennviewofnreasedwec. adysed around 2 ompatlenhadhypotenston AugP 50)wlhnorad 1 omh Dobutamne.Smhrlncreased. norad 2 Smthstoppednj Dobutaminesaredonyasoprssininusion Paienthadpralstenmet.Acdoss Nephrology reylaydavisedCRTr 2 hrs Paenthad braycardahypotonsoncPRglvens. pe ACprotoclprognosisexlained. topaintltenders Despitethresusctate. measyres RsCn achieved. and. dedareddeathat 02:20 am: on.2904/2026",
+            "cause_of_death": {
+                "immediate": "Cardiopulmonary arrest",
+                "antecedent": "CAD - ACS - QRBBB AMI",
+                "underlying": "CHB, Severe LV dysfunction, Cardiogenic shock / SEPS, AKI - OLIGURIC",
+                "causes": [
+                    "CAD-ACS-QRBBBAWM",
+                    "CHB.Severe.dysjondlon",
+                    "Cardlogengshodk/sEPIS",
+                    "AKI-OLIGURIC"
+                ]
+            },
+            "death_summary": {
+                "death_declared_on": "29/04/2026",
+                "death_declared_time": "02:00 AM",
+                "death_notes": "Despite the resuscitative measures ROSC not achieved and declared death at 02:00am on 29/04/2026"
+            },
+            "document_metadata": {
+                "started_on": "02-05-2026 12:44 PM"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "26-04-2026 21:51",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.19",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "32 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "130 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "134 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "6.0 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.51 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "11.3 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "21.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "- - g/dL",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "98 %",
+                            "unit": "%",
+                            "normal_range": "- - %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "47 %",
+                            "unit": "%",
+                            "normal_range": "- - %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBHE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHBE",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CA+(T,4)",
+                            "result": "0.47",
+                            "normal_range": "null",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FHHBE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- - %",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CHC03(P,ST)C",
+                            "result": "13.4 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHC03(P,PC)C",
+                            "result": "12.2 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "- - Vol%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mr.VENKAT GOPAL RAO D",
+                "ip_no": "IPSE2627003593",
+                "diagnosis": "C.O.P."
+            },
+            "stat_orders": [
+                {
+                    "date_time": "14/07/2017",
+                    "drug_name": "HEPARIN",
+                    "dose": "5000U",
+                    "route": "IV",
+                    "doctor_signature": "Dr.Saccida"
+                }
+            ]
+        },
+        {}
+    ],
+    "ecg_reports": [
+        {
+            "date_time": "29/04/2026 02:29",
+            "measurements": {
+                "rate": "60",
+                "pr": "120",
+                "qrsd": "120",
+                "qt": "320",
+                "qtc": "480"
+            },
+            "axis": {
+                "p": "0",
+                "qrs": "0",
+                "t": "0"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "Analysis Error (70)"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "0.15",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "measurements": {
+                "rate": "70",
+                "pr": "234",
+                "qrsd": "166",
+                "qt": "500",
+                "qtc": "539"
+            },
+            "axis": {
+                "p": "73",
+                "qrs": "94",
+                "t": "96"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "Ventricular paced rhythm",
+                "No further analysis attempted due to paced rhythm"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25",
+                "limb_mm_per_mv": "19.0",
+                "chest_mm_per_mv": "19.0"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": []
+}

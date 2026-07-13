@@ -1,0 +1,47 @@
+{
+    "death_summaries": [
+        {
+            "course_in_hospital": "Krishna Institute Of Medical Sclences.Limilted Phpne/ax0404885000/p40-27840980 Emallassstante@kmshpsptalscom |lwebste www. kimshospas. com DEPARTMENTOP PAEDIATRICCARDIOTHORACIC SURGERY DEATH SUMMARY Patient Name Baby GMTAMPULAIKSHANA Age/Gender 2 Ys)M(s)21 D()Female IPSE 2526030060 Admn Date 1511-20251628 UMRNO. MRSE 2526055129 Doath Date& 0412-20250724 Time Doctor Name: DR.ANILKUMARD Specialzation PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/BedPcTicU/e. cncU/eED-3 Mobile No 9948856833 Adaress, 258620 SHANTHNAGAR PRIMARY CONSUETANT DRANILKUMARDHARMAPURAM Paedatic Cardiomoracie Surgery consujlant DIAGNOSIS TageVSDASDS/PPABanding Redosfenotomy Redo B Debandingna ardacrepajcor VsD/ASD.done. on19 M/2025 FollowpcaseofPAbaning. came forlarge. emVspAspcosure.Admedrorurhermnagement 2 years old/emalachid:Brought bythe-parentss allowrup. caseoPA Bandingforarge MysD.ASp closurs,plamed for Redo stemolomy Vsp/AsDclosurerandPA Debanding. 2 years Smonthsola female baby mdergent Bandingand.PDAQbsure af 112 monthofage arKMS Kondapun. Birn History DCDA.Tnpretemwee Kmergency. scs.Abnormardopplers/sAJuRWeght 210 gam.HoNicoamissionjnviewof. preterm.Bw. careormonth.Laterhadin S0295%.nroom. a ASoft.BSNoorganomegaly Operation Notess Diagnosiss Latge VSD/ASD.S/pRA Banding Surgery Redostenotomyand.RedojCR-PA Debanding Jnracardjac. repairofVSb/Asp(9 n32 Findings heart greatanenes Pbandincs.Large Sub Cardomegalywhdilated RARV Aanesion pesentover hea oc. vSDwinaorticovemde.Large AsD+ Redo sternotomy done Adhesjonreleased GpBesiablishedPAbanddissecled Cooledto 2 s LVaented Aortaarossdampedrootiplegagiven.RAopened,ysD.repairedwh pencardial. patchtoyguteLVoaorta. RVTmusclebundencisedPAbanddissededremoved.PA opaned,tepaired. bymakinga. separale posterot. wallandaugmentdantenoyat. pericardalpach Ttestedfoynd. competentsreparedwth Remostasis: chocked Chestclosure done. Reexploration. done troms.Pmtog. eM A2 years: od femaleschid prougntby theparentss afollowup. case afPa Banding for CargepysASD cosure planned or RedostemotomyVSDAs closure andPADebanding. Altersending. reguiredinyestigatlons. baby wastakenforvs DiclosurevjhPA.Debandng ongth Novemben 2025.aselecivelyntybated. andater surgeryshiedto Cicuhinstonmochanioalyentlaton suppor Jotropessnbiswere. continued ClosedmoniongsaongwRS uneoutpulchesttubedrain/weredone.Ventiatorysuppartgraduallyfaparedandshntedsfo VontcPAP ndatorto/HENCsuppont Ondh.PDbabyhadkabnormamovements Seizures/babyasrenubated andconnd n mhnesuppostaed oPhnobafon Pada Nuro opinionwastakenadyisedtostat. andMDotneyillonnvestlgationssuggestiyeobabyhaving persisfent thombocyopenia and dull look tachycardahypoglycemia teatressuggestiveofseps Platelsandtanusonse gie Bloodcturwreentinfocosissespecraltopinion was k niswereraddn duecourbayhpestet hypoa pasim correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025",
+            "cause_of_death": {
+                "causes": [
+                    "Jmmodlate.causeofDeathARDS",
+                    "Antecedent cause of DeathSepsis wotnshod",
+                    "INVESTIGATIONS DONEDURING THECOURSE OR STAY"
+                ],
+                "immediate": "ARDS",
+                "antecedent": "Sepsis wotnshod"
+            },
+            "on_examination": {
+                "per_abdomen": "done:s/o gaseous distensjono"
+            },
+            "consultants": []
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [
+        {
+            "progress_notes": [
+                {
+                    "notes": "Date: | ProgrmenMan20202.08 | WAITNGFOR SURGERY | WO.FEVEASPIKES | CHILDISSLEEPINGWELC. | i,l"
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

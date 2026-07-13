@@ -1,0 +1,714 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of PA banding for large PM VSD, ASD closure. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD with pulmonary hypertension. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "procedure_notes": "The patient was taken to the operating room for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD with pulmonary hypertension. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025"
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "date": "30/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "300mcg",
+            "issued_dosage": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "-10ml",
+            "route": "(1 AMPULE)"
+        },
+        {
+            "prescription_number": "1964",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "1",
+            "route": "AMPULE"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date_time": "18/11/25 10pm",
+                    "raw_note": "cllb Mr. Anil Kumar Jnr & Team\nDL Flu clo PA Banding\nfor large PMVCD, clomos & PA embolism by\nAc mod,\nAtelecto,\nR-B-AE(+) mild CHO\nCv)-CH2(+\npla - R-Left\nPP-WF, O2T (free slow\n- Wt RD\n- Plan and for\nsurgical wound)"
+                },
+                {
+                    "date_time": "10/12/25 9:45pm",
+                    "dept": "Dept.",
+                    "raw_note": "vals25 closlo m. Amil sir & team\nD - Fluconazole PA bending\npm c VSD for closure & PA absolving.\nAc - mid.\nStemic\nCD - S2 E\nmum\nR.P. BAE E\npla - soft\nPPWY CNT (3200)\n\nAeu\nPlanned for\nmusi cul concerM",
+                    "sign": "Aeu"
+                },
+                {
+                    "date_time": "10/11/25 10:30am",
+                    "dept": "Dept.",
+                    "raw_note": [
+                        "SLB Dr. Anilcumarr & Team",
+                        "SLP PA banding",
+                        "For large PM VSD closure",
+                        "Re PDA/haem",
+                        "Ac Med",
+                        "Afebrile",
+                        "Vitals Stable",
+                        "RJ - SAE +",
+                        "CUT - S1r +",
+                        "PLA - WIT",
+                        "PO-WF, INCREAS",
+                        "Skel",
+                        "- Surgery plan",
+                        "For VSD closure",
+                        "Re PDA clotting"
+                    ],
+                    "sign": "Ael"
+                },
+                {
+                    "date_time": "16/12 8pm",
+                    "raw_note": [
+                        "clB no. Amil & R Turner & Tcun",
+                        "O- Plate q*SPA Banting",
+                        "Large pm V SD",
+                        "Large Post-AD",
+                        "Ac-mod",
+                        "Abdomic stable",
+                        "PLA - soft",
+                        "PD-WF / CRT (32)",
+                        "PS-BA-E +",
+                        "W-SW +",
+                        "plan for surgical repair"
+                    ]
+                },
+                {
+                    "date_time": "@9:15 A.M.",
+                    "dept": "KIMS",
+                    "raw_note": [
+                        "PCRT",
+                        "5164 KIMS",
+                        "14 11 2025",
+                        "5219 KIMS",
+                        "17 11 2025",
+                        "pe 6 Emulating",
+                        "20 11 2025",
+                        "325",
+                        "KIMS",
+                        "18 11 2025",
+                        "24 11 2025",
+                        "Name: Baby. Ikshana",
+                        "Age/sex: 2y/p",
+                        "I.P no.: 2526030060",
+                        "Surgeon: Dr. Anil Kumar",
+                        "Surgery: Rodo VSD closure + PDA ligation",
+                        "Site: midline sternotomy",
+                        "Surgical events: - Nil",
+                        "Cautery burns: - Nil"
+                    ],
+                    "sign": "G.B"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 15:33",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.44",
+                            "normal_range": "7.350 - 7.450"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "35 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "199 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "147 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.3 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "5.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.86 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "3.3 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L"
+                        },
+                        {
+                            "name": "CGU",
+                            "result": "5.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100 %",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "42 %",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FO2HB",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CA+/(7.4)",
+                            "result": "0.87",
+                            "unit": "-",
+                            "normal_range": "-"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "date_time": "19-11-2025 15:33",
+                    "parameters": [
+                        {
+                            "name": "CNA+",
+                            "result": "140 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "0.77 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.77 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "2.2 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L"
+                        },
+                        {
+                            "name": "CGU",
+                            "result": "5.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100 %",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33 %",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FO2HB",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CA+/(7.4)",
+                            "result": "0.80",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "FHHE",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CHCO3(PST)C",
+                            "result": "22.0 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "18.6 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "22.0 - 28.0 mmol/L"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "22.0 - 28.0 mmol/L"
+                        },
+                        {
+                            "name": "CTCO2",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CHC",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+/(7C)",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2 g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-3.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.5 - 3.0 mmol/L"
+                        },
+                        {
+                            "name": "CBASE(B,OX)C",
+                            "result": "-",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CBASE(ECF,OX)C",
+                            "result": "-4.9",
+                            "unit": "-",
+                            "normal_range": "-"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG) - DATE TIME",
+                    "date_time": "04-22-2025 07:24:44 AM",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.4",
+                            "normal_range": "7.35-7.45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "36",
+                            "unit": "mmHg",
+                            "normal_range": "35-45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "100",
+                            "unit": "mmHg",
+                            "normal_range": "80-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "pH",
+                            "result": "7.4",
+                            "normal_range": "7.35-7.45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "36",
+                            "unit": "mmHg",
+                            "normal_range": "35-45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "100",
+                            "unit": "mmHg",
+                            "normal_range": "80-100",
+                            "status": "normal"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl.Tampla Ikshana",
+                "ip_no": "IPS2528080060",
+                "umr_no": "2",
+                "age_gender": "2 Years",
+                "doctor_name": "Dr.ANIL KUMAR D",
+                "ward": "PC10"
+            },
+            "iv_fluids": [
+                {
+                    "date": "2011/11/25",
+                    "fluid_name": "DNS",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:45 pm",
+                    "nurse_sign": "K.S"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "8pm",
+                    "end_time": "8:30 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "9:00 pm",
+                    "end_time": "10pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5:30 am",
+                    "end_time": "6:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:00 am",
+                    "end_time": "7:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11:00 am",
+                    "end_time": "12 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INO. MICOPHENUM",
+                    "ml_per_hr": "20ml",
+                    "drops_per_min": "-",
+                    "start_time": "2:20 pm",
+                    "end_time": "3 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INO. FLUCONAZOLE",
+                    "ml_per_hr": "35",
+                    "drops_per_min": "-",
+                    "start_time": "3 pm",
+                    "end_time": "3:40 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "2011/11/25",
+                    "medication_name": "INO. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5 pm",
+                    "end_time": "6 pm",
+                    "nurse_sign": "K.S"
+                }
+            ]
+        },
+        {
+            "iv_medications": [
+                {
+                    "date": "21/11/2021",
+                    "medication_name": "Inj. Fluconazole",
+                    "ml_per_hr": "35ml",
+                    "drops_per_min": "-",
+                    "start_time": "9AM",
+                    "end_time": "10AM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "21/11/2021",
+                    "medication_name": "Inj. pam",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11AM",
+                    "end_time": "12PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "21/11/2021",
+                    "medication_name": "Inj. Metronidazole",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "1PM",
+                    "end_time": "2PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "21/11/2021",
+                    "medication_name": "Inj. pam",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5PM",
+                    "end_time": "6PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "22/11/2021",
+                    "medication_name": "Inj. Fluconazole",
+                    "ml_per_hr": "17ml",
+                    "drops_per_min": "-",
+                    "start_time": "8PM",
+                    "end_time": "9PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "22/11/2021",
+                    "medication_name": "Inj. Paracetamol",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11AM",
+                    "end_time": "12PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "22/11/2021",
+                    "medication_name": "Inj. Paracetamol",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5PM",
+                    "end_time": "6PM",
+                    "nurse_sign": "Vijaya"
+                },
+                {
+                    "date": "23/11/2021",
+                    "medication_name": "Inj. Nefropenam",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "6AM",
+                    "end_time": "7AM",
+                    "nurse_sign": "Vijaya"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl. TAMPULA IKSHANA",
+                "ip_no": "IP62526030060"
+            },
+            "stat_orders": [
+                {
+                    "drug_name": "INS - VITAMIN",
+                    "dose": "1.92mg",
+                    "route": "S/C"
+                },
+                {
+                    "drug_name": "Neb. 31/NS",
+                    "dose": "3L",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "Neb. Lomide",
+                    "dose": "363g",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "Neb 31/NS",
+                    "dose": "2ml",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "31/NS",
+                    "dose": "2ml",
+                    "route": "P/N"
+                },
+                {
+                    "drug_name": "30m31/NS NEB",
+                    "dose": "3ml",
+                    "route": "P/N"
+                },
+                {
+                    "drug_name": "31/NS NEB",
+                    "dose": "3ml",
+                    "route": "P/N"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [
+        {}
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "investigation_result_charts": []
+}

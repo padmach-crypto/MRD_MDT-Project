@@ -1,0 +1,398 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to have a large VSD and ASD with no signs of congestive heart failure. The patient was found to have a large VSD and ASD with no signs of congestive heart failure.",
+                "procedure_notes": "The patient was taken to the operating room for a redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Get Tampula Iksha",
+                "ip_no": "IP#IPSE2526030090",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "Dr. Anil Kumar Dhamapuram"
+            },
+            "iv_fluids": [
+                {
+                    "date": "25-11-2025",
+                    "fluid_name": "1/2DNS 10% FLUID",
+                    "start_time": "16:00"
+                },
+                {
+                    "date": "24-11-2025",
+                    "fluid_name": "IVF DNS CHANGED",
+                    "start_time": "07:29"
+                },
+                {
+                    "date": "23-11-2025",
+                    "fluid_name": "25 D STOPED",
+                    "start_time": "08:04"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "25-11-2025",
+                    "medication_name": "10 % dextrose iv given",
+                    "start_time": "23:00"
+                },
+                {
+                    "date": "25-11-2025",
+                    "medication_name": "10 % DEX BOLUS GIVEN",
+                    "start_time": "07:27"
+                },
+                {
+                    "date": "23-11-2025",
+                    "medication_name": "25 D STOPED",
+                    "start_time": "08:04"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula Iksia",
+                "ip_no": "IP/IPS2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "Dr. Anil Kumar Dhamapuram"
+            },
+            "grbs_readings": [
+                {
+                    "sno": "13",
+                    "date": "19-11-2025",
+                    "time": "00:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10%DEXTROSE GIVEN",
+                    "medication_advice": "No data",
+                    "instruction": "Samitha",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "14",
+                    "date": "19-11-2025",
+                    "time": "19:58",
+                    "grbs_value": "151",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "No data",
+                    "instruction": "Aarthi",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "12",
+                    "date": "20-11-2025",
+                    "time": "02:30",
+                    "grbs_value": "51",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10%DEXTROSE GIVEN IV",
+                    "medication_advice": "No data",
+                    "instruction": "Samitha",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Nagarajran.R"
+                },
+                {
+                    "sno": "11",
+                    "date": "20-11-2025",
+                    "time": "06:00",
+                    "grbs_value": "84",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "No data",
+                    "instruction": "Samitha",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Nagarajran.R"
+                },
+                {
+                    "sno": "10",
+                    "date": "20-11-2025",
+                    "time": "10:00",
+                    "grbs_value": "39",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10 D dextros given",
+                    "medication_advice": "No data",
+                    "instruction": "Vanaja",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "9",
+                    "date": "20-11-2025",
+                    "time": "12:00",
+                    "grbs_value": "30",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10 D DEXTROUS GIVEN",
+                    "medication_advice": "No data",
+                    "instruction": "Vanaja",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "4",
+                    "date": "21-11-2025",
+                    "time": "09:16",
+                    "grbs_value": "208",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "No data",
+                    "instruction": "SARASWATHI",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "3",
+                    "date": "21-11-2025",
+                    "time": "11:00",
+                    "grbs_value": "109",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "No data",
+                    "instruction": "vijayalakshmi",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "8",
+                    "date": "21-11-2025",
+                    "time": "14:00",
+                    "grbs_value": "80",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "No data",
+                    "instruction": "Vanaja",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "7",
+                    "date": "21-11-2025",
+                    "time": "17:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "No data",
+                    "instruction": "Vanaja",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "19:00",
+                    "grbs_value": "83",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "RESTARTED 25%D INFUSION",
+                    "medication_advice": "No data",
+                    "instruction": "vijayalakshmi",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "6",
+                    "date": "21-11-2025",
+                    "time": "20:01",
+                    "grbs_value": "54",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "No data",
+                    "instruction": "Vanaja",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "2",
+                    "date": "21-11-2025",
+                    "time": "21:00",
+                    "grbs_value": "91",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "negative",
+                    "ketones": "NA",
+                    "remarks": "25%D 12ML GIVEN BOLUS",
+                    "medication_advice": "No data",
+                    "instruction": "vijayalakshmi",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                },
+                {
+                    "sno": "5",
+                    "date": "21-11-2025",
+                    "time": "23:51",
+                    "grbs_value": "99",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "NA",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Dextrose given",
+                    "medication_advice": "No data",
+                    "instruction": "SARASWATHI",
+                    "administered_by": "GRBS",
+                    "submitted_by": "GRBS",
+                    "source": "Dr. Anil Kumar Dhamapuram"
+                }
+            ],
+            "total_readings": 14
+        }
+    ],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {},
+        {
+            "patient_details": {
+                "patient_name": "BABY GIRL RAMAPULA",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129"
+            }
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IP:2526030060",
+                "umr_no": "MRSE2526055129"
+            },
+            "page_no": "3/4",
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "N/A",
+                    "dose": "N/A",
+                    "route": "N/A",
+                    "start_date": "24-11-2025 09:00",
+                    "frequency": "N/A",
+                    "duration": "N/A",
+                    "additional_instructions": "N/A",
+                    "doctor_name": "Dr.Rama rao Bhogodi"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

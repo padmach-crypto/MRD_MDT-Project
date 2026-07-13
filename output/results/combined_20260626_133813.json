@@ -1,0 +1,559 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Anjaneyulu Mutyala",
+                "age_gender": "57Y(s) 5M(s) 7D(s)/Male",
+                "ip_no": "IPSE2526032000",
+                "umr_no": "UMR0001283702",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "MICU-II/L-5DCCW/L-5DCCW6",
+                "address": "TARNAKA",
+                "mobile_no": "9885091800",
+                "admission_date": "01-12-2025 07:09",
+                "death_date_time": "12-12-2025 10:57"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "C/o chest discomfort since morning, LRTI since 10 days.",
+                "present_history": "Patient is a known case of DM, HTN. Presented with complaints of chest discomfort this morning for which he was brought into emergency, diagnosed with CAD - ACS - Post wall MI, VT/VF → 8 cycles → ROSC of CPR. S/p Cardiac arrest, S/p Mechanical ventilation, severe lactic acidosis. Admitted here for evaluation and"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [
+        {
+            "patient_details": {
+                "umr_no": "00 012",
+                "ip_no": "3702",
+                "diagnosis": "CAD - LPTT; Hypoxic Ischemic insult"
+            },
+            "sessions": [
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "1st POD",
+                    "lines_in": "19/25",
+                    "time": "8:30pm",
+                    "pre_vitals": {
+                        "bp": "115/60",
+                        "hr": "115bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "115/60",
+                        "hr": "115bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Muscle assessment - BIL-UL not assessable",
+                        "BIL side lying chest physiotherapy with mechanical vibrators followed up by suctioning",
+                        "Passive ROM from Breviex to the BIL UL QU gently",
+                        "Chest vibration given",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Positioning done",
+                        "Suction done"
+                    ],
+                    "physiotherapist": "Dr.Sasi"
+                },
+                {
+                    "date": "5/12/25",
+                    "post_op_day": "10th POD",
+                    "lines_in": "12/25",
+                    "time": "10:00AM-10:30AM",
+                    "pre_vitals": {
+                        "bp": "116/60",
+                        "hr": "116bpm",
+                        "spo2": "95%",
+                        "lms": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "114/60",
+                        "hr": "114bpm",
+                        "spo2": "100%",
+                        "lms": "100%"
+                    },
+                    "treatment": [
+                        "Muscle assessment done - Not assessable",
+                        "Chest physio & mechanical vibrators given in B/L side lying positions",
+                        "ROM ents to B/L UL & LL SL"
+                    ],
+                    "physiotherapist": "Dr.Sasi"
+                },
+                {
+                    "date": "6/12/25",
+                    "post_op_day": "11th POD",
+                    "lines_in": "12/25",
+                    "time": "10:00AM-10:30AM",
+                    "pre_vitals": {
+                        "bp": "121/60",
+                        "hr": "121bpm",
+                        "spo2": "94%",
+                        "lms": "94%"
+                    },
+                    "post_vitals": {
+                        "bp": "112/60",
+                        "hr": "112bpm",
+                        "spo2": "90%",
+                        "lms": "90%"
+                    },
+                    "treatment": [
+                        "Muscle assessment done - Not assessable",
+                        "Chest physio & mechanical vibrators given in B/L side lying positions followed up by suctioning",
+                        "ROM ents to B/L UL & LL SL"
+                    ],
+                    "physiotherapist": "Dr.Sasi"
+                },
+                {
+                    "date": "8/12/25",
+                    "post_op_day": "13th POD",
+                    "lines_in": "10/25",
+                    "time": "8:14AM",
+                    "pre_vitals": {
+                        "bp": "112/60",
+                        "hr": "112",
+                        "spo2": "94%",
+                        "lms": "94%"
+                    },
+                    "post_vitals": {
+                        "bp": "107/50",
+                        "hr": "107bpm",
+                        "spo2": "90%",
+                        "lms": "90%"
+                    },
+                    "treatment": [
+                        "Muscle assessment done - Not assessable",
+                        "Chest physio & mechanical vibrators given in B/L side lying positions followed up by suctioning",
+                        "ROM ents to B/L UL & LL SL",
+                        "T.O done & Pocket sticking"
+                    ],
+                    "physiotherapist": "Dr.Sasi"
+                },
+                {
+                    "date": "8/12/25",
+                    "post_op_day": "13th POD",
+                    "lines_in": "11/26",
+                    "time": "2:01PM",
+                    "pre_vitals": {
+                        "bp": "112/60",
+                        "hr": "121",
+                        "spo2": "98%",
+                        "lms": "98%"
+                    },
+                    "post_vitals": {
+                        "bp": "125/60",
+                        "hr": "120",
+                        "spo2": "98%",
+                        "lms": "98%"
+                    },
+                    "treatment": [
+                        "Muscle assessment done - Not assessable",
+                        "Chest physio & mechanical vibrators given in B/L side lying positions followed up by suctioning",
+                        "ROM ents to B/L UL & LL SL",
+                        "T.O done & Pocket sticking"
+                    ],
+                    "physiotherapist": "Dr.Sasi"
+                }
+            ]
+        }
+    ],
+    "family_counselling": [
+        {
+            "patient_details": {
+                "patient_name": "Mr.MUTHYALA ANJANEYULU",
+                "age": "37 Yrs/Male",
+                "ward": "68",
+                "ip_no": "IPS2526032000"
+            },
+            "counselling_entries": [
+                {
+                    "date": "11/12/25",
+                    "time": "7:30",
+                    "information_provided": "All Document. Retow to Pt. Attender. @Pt. Intocration Done INER. @Pt. Folks KEEP IN ER. @18g AND 20g Venflon T514 IN ER AND 18g Reooff IN ER.",
+                    "patient_attendant_name": "SON",
+                    "counselor_name": "MISS PAIKAM"
+                },
+                {
+                    "date": "21/12/25",
+                    "time": "9:10 AM",
+                    "information_provided": "Dietral Dietany guidelny has been explained to Patient & Attender",
+                    "patient_attendant_name": "Blaugh",
+                    "counselor_name": "Gayath"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [
+        {
+            "date": "12/12/25",
+            "ip_no": "252603000",
+            "transfusions": [
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "220",
+                    "bag_number": "13239",
+                    "expiry_date": "19/12/26",
+                    "start_time": "3am",
+                    "stop_time": "8:28pm",
+                    "transfusion_reaction": "NO",
+                    "doctor_sign": "Dip",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "225",
+                    "bag_number": "13242",
+                    "expiry_date": "19/12/26",
+                    "start_time": "3:20pm",
+                    "stop_time": "3:55pm",
+                    "transfusion_reaction": "NO",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "190",
+                    "bag_number": "13813",
+                    "expiry_date": "2/12/26",
+                    "start_time": "3:30pm",
+                    "stop_time": "4:04pm",
+                    "transfusion_reaction": "NO",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "220",
+                    "bag_number": "13289",
+                    "expiry_date": "19/12/26",
+                    "start_time": "4:04pm",
+                    "stop_time": "4:30pm",
+                    "transfusion_reaction": "1",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "220",
+                    "bag_number": "13275",
+                    "expiry_date": "19/12/26",
+                    "start_time": "4:30pm",
+                    "stop_time": "5pm",
+                    "transfusion_reaction": "11",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "13/10/25",
+                    "expiry_date": "13/10/25",
+                    "start_time": "5pm",
+                    "stop_time": "5:30pm",
+                    "transfusion_reaction": "11",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "14042",
+                    "expiry_date": "13/10/25",
+                    "start_time": "5:30pm",
+                    "stop_time": "6pm",
+                    "transfusion_reaction": "1",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "14035",
+                    "expiry_date": "13/10/25",
+                    "start_time": "6pm",
+                    "stop_time": "6:30pm",
+                    "transfusion_reaction": "11",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "14026",
+                    "expiry_date": "13/10/25",
+                    "start_time": "6:30pm",
+                    "stop_time": "7pm",
+                    "transfusion_reaction": "1",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "14027",
+                    "expiry_date": "13/10/25",
+                    "start_time": "7pm",
+                    "stop_time": "7:30pm",
+                    "transfusion_reaction": "11",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60",
+                    "bag_number": "14111",
+                    "expiry_date": "9/10/25",
+                    "start_time": "9pm",
+                    "doctor_sign": "A",
+                    "nurse_sign": "A"
+                }
+            ]
+        }
+    ],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "16-12-2025 15:45 AM",
+            "measurements": {
+                "rate": "117",
+                "pr": "170",
+                "qrsd": "20",
+                "qt": "98",
+                "qtc": "82"
+            },
+            "axis": {
+                "p": "S1S2",
+                "qrs": "BAE",
+                "t": "Soft"
+            },
+            "lead_placement": "No FND",
+            "diagnosis": "Cardiorespiratory arrest, Septic shock, Acute kidney injury, CAD-Posterior wall MI ventricular fibrillation, Status post arrest revival hypoxic encephalopathy"
+        }
+    ],
+    "surgical_safety_checklists": [
+        {
+            "date": "5/2023",
+            "surgeon_name": "Dr. Nagapudi",
+            "anaesthetist_name": "Dr. M. Rajesh",
+            "nurse_coordinator_name": "Dr. M. Rajesh"
+        }
+    ],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mr.MOHYALA ANJANEYULU",
+                "ip_no": "IPSE2525032000",
+                "ward": "ER"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "ER",
+                    "date": "11/12/25",
+                    "time": "7:05AM",
+                    "sign": "2"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "RR",
+                    "to_ward": "ICCU",
+                    "date": "1/12/25",
+                    "time": "8:20AM",
+                    "sign": "2"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "ICCU",
+                    "to_ward": "CCU",
+                    "date": "1/12/25",
+                    "time": "10:20AM",
+                    "sign": "2"
+                },
+                {
+                    "sno": "4",
+                    "from_ward": "CCU",
+                    "to_ward": "ICCU",
+                    "date": "1/12/25",
+                    "time": "12:25PM",
+                    "sign": "2"
+                },
+                {
+                    "sno": "5",
+                    "from_ward": "REW",
+                    "to_ward": "7th OT",
+                    "date": "5/12/25",
+                    "time": "3:45PM",
+                    "sign": "4"
+                },
+                {
+                    "sno": "6",
+                    "from_ward": "7th OT",
+                    "to_ward": "REW",
+                    "date": "5/12/25",
+                    "time": "5:30PM",
+                    "sign": "4"
+                },
+                {
+                    "sno": "7",
+                    "from_ward": "(CCU)",
+                    "to_ward": "M2",
+                    "date": "6/12/25",
+                    "time": "12:25PM",
+                    "sign": "8"
+                },
+                {
+                    "sno": "8",
+                    "from_ward": "M-2",
+                    "to_ward": "billing",
+                    "date": "12/12/25",
+                    "time": "11A",
+                    "sign": "8"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "11/12/25",
+                    "room_bed_no": "ICCU",
+                    "consultant_name": "Dr. Sudhindra (PT)",
+                    "signature": "Sudhindra"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "11/12/25",
+                    "room_bed_no": "ICCU",
+                    "consultant_name": "Dr. Mahesh Endelli (PT)",
+                    "signature": "Mahesh Endelli"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "19/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,240"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "2.31"
+                        },
+                        {
+                            "name": "NR",
+                            "value": "1.15"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "85"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "47"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.23"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "141.4"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "5.1"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "106.8"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "0.1"
+                        }
+                    ]
+                },
+                {
+                    "date": "20/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "12.8"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "38.1"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "11,860"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "1.7"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.43"
+                        }
+                    ]
+                },
+                {
+                    "date": "21/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "11.9"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "35.4"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,970"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "55,000"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "investigation_records": []
+}

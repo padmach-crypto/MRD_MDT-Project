@@ -1,0 +1,179 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. LAKSHMI SOMASANI",
+                "ip_no": "IPSE256005/25",
+                "umr_no": "05 Vizagam"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. UDILIV",
+                    "dose": "100mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr. KULAKARNI"
+                }
+            ]
+        },
+        {
+            "page_no": "2",
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. PAN",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "OD",
+                    "additional_instructions": "6Am",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ. MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "BD",
+                    "additional_instructions": "in 100ml/NS, 6Am to 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "INJ. ZOFER",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "additional_instructions": "6Am 12pm 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "4",
+                    "drug_name": "INJ. NAC",
+                    "dose": "60mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "additional_instructions": "6Am 12pm 6pm",
+                    "doctor_name": "Dr. Shiva"
+                },
+                {
+                    "sno": "5",
+                    "drug_name": "TAB. UDILIV",
+                    "dose": "300mg",
+                    "route": "P/O",
+                    "start_date": "29/12/25",
+                    "frequency": "BD",
+                    "additional_instructions": "8am to 8pm",
+                    "doctor_name": "Dr. Shiva"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Mis. Lakshmi Somasani",
+                "diagnosis": "PSE2526035726",
+                "surgery": "Dr. Praveen Kumar Kulkarni"
+            },
+            "stat_orders": [
+                {
+                    "date_time": "29/12 8:00pm",
+                    "drug_name": "INJ. MAGNESIUM ASPARTATE",
+                    "dose": "1gm",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "NEB BUDICORT",
+                    "dose": "BD",
+                    "route": "NEB",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. HYDROCORT",
+                    "dose": "200mg",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. 25% DEXTROSE + INSULIN 100U/100ml",
+                    "dose": "100ml",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. CALCIUM GLUCONATE",
+                    "dose": "10ml",
+                    "route": "IV",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. INDOPHOR",
+                    "dose": "1gm",
+                    "route": "W",
+                    "doctor_signature": "Dr. Adrian",
+                    "administered_by": "Kishne"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "SYP. ADABICARD",
+                    "dose": "30ml/hr",
+                    "route": "PO",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. ALBUMIN",
+                    "dose": "100ml",
+                    "route": "IM",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                },
+                {
+                    "date_time": "29/12 8:15pm",
+                    "drug_name": "INJ. NORAP",
+                    "dose": "10ml/hr",
+                    "route": "IM",
+                    "doctor_signature": "Dr. Praveen",
+                    "administered_by": "Menhaz"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

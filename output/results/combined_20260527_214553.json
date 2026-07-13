@@ -1,0 +1,409 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "age_gender": "65Y(s) 10M(s) 12D(s)/Female",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "primary_consultant": "DR. PRAVEEN KUMAR KULKARNI",
+                "specialization": "INTERNAL MEDICINE/GENERAL MEDICINE",
+                "ward_room_bed": "TWIN SHARING/9075/9075-A",
+                "address": "H.NO-2-4/1 RAJAPET(V)& (M)",
+                "mobile_no": "9290731624",
+                "admission_date": "29-12-2025 15:38",
+                "death_date_time": "31-12-2025 05:08"
+            },
+            "consultants": [
+                {
+                    "name": "DR. PRAVEEN KUMAR KULKARNI",
+                    "specialization": "MBBS, DNB(Internal Medicine, CCEBDM)",
+                    "role": "Senior Consultant Internal Medicine Specialist"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "C/o SOB since 1 week\nAbdominal pain\nYellowish discoloration of eyes since 3 days",
+                "present_history": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning.",
+                "diagnosis": "Sepsis with Septic shock\nAcute kidney injury with severe metabolic acidosis\nAcute liver failure\nThrombocytopenia\nMetastatic Carcinoma of cervix S/P Chemotherapy and radiotherapy\nHypoechoic lesions liver - likely metastasis"
+            },
+            "course_in_hospital": {
+                "summary": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning."
+            },
+            "cause_of_death": {
+                "immediate_cause": "SEPTIC SHOCK",
+                "antecedent_cause": "CARCINOMA CERVIX",
+                "underlying_cause": "C METS"
+            },
+            "investigations_by_date": [
+                {
+                    "date": "31-12-2025",
+                    "investigations": [
+                        {
+                            "investigation_name": "ABG",
+                            "parameters": [
+                                {
+                                    "parameter": "pH",
+                                    "value": "7.15"
+                                },
+                                {
+                                    "parameter": "PCO2",
+                                    "value": "55 mm Hg"
+                                },
+                                {
+                                    "parameter": "PO2",
+                                    "value": "50 mm Hg"
+                                },
+                                {
+                                    "parameter": "HCO3",
+                                    "value": "15 mmol/L"
+                                },
+                                {
+                                    "parameter": "BE",
+                                    "value": "-10 mmol/L"
+                                },
+                                {
+                                    "parameter": "Lactate",
+                                    "value": "10 mmol/L"
+                                }
+                            ],
+                            "impression": "Severe metabolic acidosis with respiratory alkalosis"
+                        }
+                    ]
+                }
+            ],
+            "death_summary": {
+                "death_declared_on": "31-12-2025",
+                "death_declared_time": "05:08",
+                "death_notes": "Patient expired due to septic shock and multi-organ failure"
+            }
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "KIMS/C.S/F-16A",
+            "date": "25/11/25",
+            "drug_name": "INJ. MAGNESIUM",
+            "prescribed_dosage": "1gm",
+            "frequency": "IV"
+        },
+        {
+            "prescription_number": "81",
+            "date": "29/12/25",
+            "drug_name": "INJ-PAN",
+            "prescribed_dosage": "40mg",
+            "frequency": "OD",
+            "route": "IV",
+            "instructions": "6Am"
+        },
+        {
+            "prescription_number": "82",
+            "date": "29/12/25",
+            "drug_name": "INJ-MEROPENEM",
+            "prescribed_dosage": "500mg",
+            "frequency": "BD",
+            "route": "IV",
+            "instructions": "1000ml/NS 6Am to 6pm"
+        },
+        {
+            "prescription_number": "83",
+            "date": "29/12/25",
+            "drug_name": "INJ-ZOFER",
+            "prescribed_dosage": "40mg",
+            "frequency": "TID",
+            "route": "IV",
+            "instructions": "6Am 12pm 6pm"
+        },
+        {
+            "prescription_number": "84",
+            "date": "29/12/25",
+            "drug_name": "INJ-NAC",
+            "prescribed_dosage": "600mg",
+            "frequency": "TID",
+            "route": "IV",
+            "instructions": "6Am 12pm 6pm"
+        },
+        {
+            "prescription_number": "85",
+            "date": "29/12/25",
+            "drug_name": "TAB-ODILIV",
+            "prescribed_dosage": "300mg",
+            "frequency": "BD",
+            "route": "PO",
+            "instructions": "8Am to 8pm"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Sc Masani",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "60 YS",
+                "ward": "ERW"
+            },
+            "doctor_notes": [
+                {
+                    "date": "30/07/2019",
+                    "time": "9 am",
+                    "raw_note": "Ultrasound Abdomen\n18.3cm, enlarged in size & Heterogenous echotexture. Show multiple hypochoric lesion in both lobes of the liver. Largest measuring 84 x 31mm in segment VIII. No HCC. Not vascular (? contracted)\nPV - Nooral\nPancreas - Nooral\nSpleen - 7.3, Normal\nRK - 11 x 3.3cm, Normal size, echotexture & CBD preserved.\nLK - 14 x 7.5cm, Fuzzy in fire, severe hydronephrosis is seen with thinned out renal parenchyma. It shows multiple calculi (approx. Measuring 8 & 1mm in Medialysis Pelvis & ureteric junction).\nUterus - Not visualised\nOvary - Not visualised\nAlso the free fluid in pelvis & peritoneal cavity\nImp: 1) Multiple Hypochoric hepatic lesions involving both lobes - Likely Mets\n2) Left renal calculi with pus calculi causing severe left hydronephrosis & parenchymal thinning.\nAd - Correlation with CECT abdomen for further workup.",
+                    "diagnosis": [
+                        "Multiple Hypochoric hepatic lesions involving both lobes - Likely Mets",
+                        "Left renal calculi with pus calculi causing severe left hydronephrosis & parenchymal thinning"
+                    ]
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Lakshmi Somasani",
+                "umr_no": "026539"
+            },
+            "doctor_notes": [
+                {
+                    "date": "29/12/25",
+                    "time": "3:15 AM/PM",
+                    "department": "209 IM",
+                    "consultants": [
+                        "Dr. Proveen kk"
+                    ],
+                    "raw_note": "Admit this patient under Dr. Proveen kk Dept. 209 IM Admit today on: 29/12/25 Provisional Diagnosis: Acute abdomen, Jaundice Condition: Stable/Serious/Critical Get Advised: Nil Orally/Regular/Diabetic/Fluid/Other Lab Orders: Imaging Orders: Las for Admit Enclosed Procedure Orders: IV Orders: Drug Orders: Signature: Dr. Proveen kk",
+                    "diagnosis": [
+                        "Acute abdomen",
+                        "Jaundice"
+                    ],
+                    "clinical_problems": [
+                        "Acute abdomen",
+                        "Jaundice"
+                    ],
+                    "treatment_plan": [
+                        "Admit this patient under Dr. Proveen kk Dept. 209 IM",
+                        "Admit today on: 29/12/25",
+                        "Provisional Diagnosis: Acute abdomen, Jaundice",
+                        "Condition: Stable/Serious/Critical",
+                        "Get Advised: Nil Orally/Regular/Diabetic/Fluid/Other",
+                        "Lab Orders: Imaging Orders: Las for Admit Enclosed",
+                        "Procedure Orders: IV Orders: Drug Orders:"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Sc Masani",
+                "umr_no": "IPSE2526035726",
+                "age_gender": "66 Years/Female",
+                "doctor_name": "Dr. PRAVEEN XUMA KULKARNI"
+            },
+            "vitals": {
+                "blood_pressure": "100/56",
+                "blood_pressure_unit": "mmHg",
+                "spo2": "98",
+                "spo2_mode": "%RA",
+                "level_of_consciousness": "Alert",
+                "heart_rate": "85",
+                "heart_rate_unit": "BPM",
+                "temperature": "98",
+                "temperature_unit": "F",
+                "respiratory_rate": "12",
+                "respiratory_rate_unit": "RPM",
+                "weight": "6.4",
+                "weight_unit": "Kg",
+                "height": "74",
+                "height_unit": "cm",
+                "bmi": "10.96",
+                "bmi_category": "Underweight"
+            },
+            "assessment": {
+                "orientation_to_patient": "Room, A/C, TV",
+                "speech": "Normal",
+                "impairment_disability": "None",
+                "ability_to_eat": "Fully dependent",
+                "ability_to_bath": "Fully dependent",
+                "allergies_adverse_reactions": "None",
+                "medication_reconciliation": "T. TELMA, T. AMLODIPINE",
+                "source_of_previous_medication": "Patient Old Prescription",
+                "sleeping_pattern": "Normal",
+                "respiration_breathing_pattern": "Normal",
+                "gastrointestinal_condition": "Normal",
+                "bowel": "Regular",
+                "bladder": "Normal",
+                "skin": "Warm",
+                "pressure_sore": "None",
+                "fluid_intake_process": "Oral",
+                "appetite": "Fair",
+                "diet": "Veg",
+                "intake_mode": "Oral",
+                "coping_mechanism": "Un-cooperative",
+                "family_needs": "No",
+                "spiritual_needs": "No",
+                "language_spoken": "Telugu",
+                "pain_assessment": "No Pain(0)"
+            },
+            "completed_by": "Nursing Initial Assessment Done by"
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "doctor_name": "Dr. Praveen Kumar Kulkarni",
+                "ward": "PCTICU"
+            },
+            "iv_fluids": [
+                {
+                    "date": "2025-12-31",
+                    "fluid_name": "Sodium bicarbonate",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "Pantop",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                },
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "Meropenem",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                },
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "Zofe",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                },
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "NAC",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                },
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "Udiliv",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                },
+                {
+                    "date": "2025-12-31",
+                    "medication_name": "IV fluids",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "100",
+                    "start_time": "09:43:57"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi So Wasani",
+                "age": "65 Yrs/Female",
+                "sex": "F",
+                "ward": "ER",
+                "ip_no": "2526035726"
+            },
+            "counselling_entries": [
+                {
+                    "date": "29/12/25",
+                    "time": "4:00pm",
+                    "information_provided": "ear rings and its chain, pain, yellow chair, green to the aftercare, patient having two toe nail rings can't able to remove",
+                    "to_whom": "Daughter",
+                    "patient_attendant_name": "B. Lavanya",
+                    "counselor_name": "Kirthna Lavani"
+                },
+                {
+                    "date": "29/12/25",
+                    "time": "4:29pm",
+                    "information_provided": "initial dietary guidelines have been explained to patient & attendant",
+                    "to_whom": "Daughter",
+                    "patient_attendant_name": "B. Lavanya",
+                    "counselor_name": "Veda Sade"
+                },
+                {
+                    "date": "29/12/25",
+                    "time": "4:29pm",
+                    "information_provided": "Tab Cedilime 300mg, Inj Emeset 4mg explained and gave to pt. Explained about fall prevention & yellow 10 band, whitish discoloration present on the left leg, reddish discoloration present on the left hand",
+                    "to_whom": "Daughter",
+                    "patient_attendant_name": "B. Lavanya",
+                    "counselor_name": "Veda Sade"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Mrs. Laxshmi Somasani",
+                "age": "64m",
+                "sex": "Female",
+                "ward": "ERU"
+            },
+            "counselling_entries": [
+                {
+                    "date": "30/12/25",
+                    "time": "6pm",
+                    "information_provided": "Caj Pen 40mg, Caj Emeset 4mg, Caj Meropenem 500mg, Caj NAC 600mg. Explained and gave to patient.",
+                    "to_whom": "Attender",
+                    "counselor_name": "P"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "29122025 15:31:16",
+            "hospital": "KIMS HOSPITAL SEC-BAD",
+            "patient_details": {
+                "patient_name": "Mrs. Lakshmi Somasani",
+                "ip_no": "IP2526005725",
+                "umr_no": "05 VENKATESA",
+                "doctor_name": "DR. P.M. KULAKARNI"
+            },
+            "measurements": {
+                "rate": "81 bpm",
+                "pr": "130 ms",
+                "qrsd": "84 ms",
+                "qt": "380 / 441 ms",
+                "qtc": "726 / 440 ms"
+            },
+            "axis": {
+                "p": "53 / 42",
+                "qrs": "34 degrees"
+            },
+            "lead_placement": "12 Lead; Standard Placement",
+            "diagnosis": "Sinus rhythm with marked sinus arrhythmia",
+            "interpretation_notes": [
+                "Otherwise normal ECG"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25 mm/sec",
+                "limb_mm_per_mv": "10 mm/mV",
+                "chest_mm_per_mv": "10.0 mm/mV",
+                "filter_hz": "0.04-20 Hz"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

@@ -1,0 +1,104 @@
+{
+    "death_summaries": [
+        {
+            "death_summary": "DEATH SUMMARY",
+            "patient_details": {
+                "patient_name": "Ikshana",
+                "age_gender": "24yrs F",
+                "ip_no": "252620060",
+                "umr_no": "IPS2526030060",
+                "doctor_name": "Dr. Anil Kumar",
+                "ward_room_bed": "12C",
+                "address": "",
+                "admn_date": "07/11/20",
+                "death_date_time": "",
+                "specialization": "",
+                "mobile_no": ""
+            },
+            "primary_consultant": {
+                "name": "Dr. Anil Kumar",
+                "specialization": "",
+                "role": ""
+            },
+            "chief_complaints": "Pole of PA Bandy for Larynx VSP, Larynx Post ASD",
+            "present_history": "A 24yr old female child through Vag. She pants Pole of PA Bandy for Larynx VSP, Larynx Post ASD planned for Re-do sternotomy, VSP closure, PA abdomen & ASD closure no Vio fever, cold, cough, weight loss, Blush discoloration of lid",
+            "on_examination": {
+                "weight": "",
+                "pr": "",
+                "rr": "",
+                "bp": "",
+                "spo2": "",
+                "cvss": "",
+                "rs": "",
+                "p_a": "",
+                "cns": ""
+            },
+            "_document_type": "DEATH SUMMARY"
+        },
+        {
+            "death_summary": "DEATH SUMMARY",
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "admn_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24",
+                "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "mobile_no": "9948856831"
+            },
+            "primary_consultant": {
+                "name": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "role": "consultant"
+            },
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+            "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+            "on_examination": {
+                "weight": "",
+                "pr": "",
+                "rr": "",
+                "bp": "",
+                "spo2": "",
+                "cvss": "",
+                "rs": "",
+                "p_a": "",
+                "cns": ""
+            },
+            "_document_type": "DEATH SUMMARY"
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "patient_name": "Giri Tampula Ikshana",
+            "date": "30/11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "10mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "date": "11/2/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "0mcg"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "date": "26/11/25",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "10mcg"
+        }
+    ],
+    "doctor_notes": [],
+    "nursing_notes": [],
+    "lab_reports": []
+}

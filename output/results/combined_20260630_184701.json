@@ -1,0 +1,393 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl.Tampla Ikshana",
+                "ip_no": "IPS2528080060",
+                "umr_no": "2",
+                "age_gender": "2 Years",
+                "doctor_name": "Dr.ANIL KUMAR, D",
+                "ward": "PCT(0) I.P."
+            },
+            "iv_fluids": [
+                {
+                    "date": "20/11/2025",
+                    "fluid_name": "DNS",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:45 pm",
+                    "nurse_sign": "K.S"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "8pm",
+                    "end_time": "8:30 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "9:00 pm",
+                    "end_time": "10pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5:30 am",
+                    "end_time": "6:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:00 am",
+                    "end_time": "7:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11:00 pm",
+                    "end_time": "12 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INO. MICOPHENUM",
+                    "ml_per_hr": "20ml",
+                    "drops_per_min": "-",
+                    "start_time": "8:20 pm",
+                    "end_time": "9 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INO. FLUCONAZOLE",
+                    "ml_per_hr": "35",
+                    "drops_per_min": "-",
+                    "start_time": "3 pm",
+                    "end_time": "8:40 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INO. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5 pm",
+                    "end_time": "6 pm",
+                    "nurse_sign": "K.S"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [
+        {
+            "patient_details": {
+                "patient_name": "TAMPULA IKSHANA",
+                "ward": "pow",
+                "ip_no": "030060"
+            },
+            "counselling_entries": [
+                {
+                    "date": "27/11",
+                    "time": "11AM",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "28/11",
+                    "time": "4PM",
+                    "information_provided": "Mother's father visited the child",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "29/11",
+                    "time": "11AM",
+                    "information_provided": "Mother came and visited the child in ICU",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "30/11",
+                    "time": "11:30 AM",
+                    "information_provided": "Father came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "11/12",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "12/12",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Vijay"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [
+        {
+            "date": "19/11/25",
+            "ip_no": "0526030060",
+            "transfusions": [
+                {
+                    "blood_product": "PRBC",
+                    "quantity_volume": "314",
+                    "bag_number": "13155",
+                    "expiry_date": "21/12/25",
+                    "start_time": "10:28 AM",
+                    "stop_time": "12 PM",
+                    "transfusion_reaction": "Min"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "220 ml",
+                    "bag_number": "12904",
+                    "expiry_date": "9/12/26",
+                    "start_time": "2 PM",
+                    "stop_time": "2:50 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60 ml",
+                    "bag_number": "13249",
+                    "expiry_date": "23/12/25",
+                    "start_time": "3:45 PM",
+                    "stop_time": "4 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "194 ml",
+                    "bag_number": "13248",
+                    "expiry_date": "13/12/26",
+                    "start_time": "4 PM",
+                    "stop_time": "4:30 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60 ml",
+                    "bag_number": "15243",
+                    "expiry_date": "23/12/25",
+                    "start_time": "5:45 PM",
+                    "stop_time": "5:20 PM",
+                    "transfusion_reaction": "NO"
+                }
+            ]
+        }
+    ],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "12:29:04 PM",
+            "measurements": {
+                "rate": "143",
+                "pr": "123",
+                "qrsd": "124",
+                "qt": "329",
+                "qtc": "508"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "144",
+                "t": "-34"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "No further analysis is attempted",
+                "Missing lead(s): V1, V2, V3, V4, V5, V6",
+                "Not enough leads could be measured"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "2.5",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE25260300000",
+                "age": "2 Y/o/Female",
+                "sex": "Female",
+                "ward": "12"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "12TC",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "12TC",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "PICU",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. Sudhindu 'V (PT)'"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "01/12/25",
+                    "consultant_name": "Dr. S. Arunach Reddy / Dr. Manoj"
+                }
+            ]
+        },
+        {
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "12TC",
+                    "to_ward": "ICU",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "PCTICU",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "ML",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "room_bed_no": "ICU Bed No.1",
+                    "consultant_name": "Dr. R / Dr. S"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

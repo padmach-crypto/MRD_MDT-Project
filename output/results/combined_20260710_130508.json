@@ -1,0 +1,200 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mr Venu Gopal Rao D",
+                "age_gender": "73Y(s) 4M(s) 25D(s)/Male",
+                "ip_no": "IPSE2627003593",
+                "umr_no": "UMR0001145015",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "ICCU (B3)/B3CLICCU/CLICCU3",
+                "address": "3-6-36/ 11 HEMAYATH NAGAR",
+                "mobile_no": "8008953245",
+                "admission_date": "26-04-2026 18:33",
+                "death_date_time": "29-04-2026 02:20"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant Cardiologist"
+                }
+            ],
+            "cause_of_death": {
+                "immediate": "Cardiogenic shock, ADHF FC IV, SCAI - C, Severe lactic acidosis",
+                "antecedent": "Emergency Intubation, IABP + Emergency TPI",
+                "underlying": "DM - Uncontrolled, HTN, CAD - S/P PTCA ? details, Poor Drug compliance, (26/04/2026) CAD - ACS - QRBBB, AWMI, First-degree AV Block, Severe LV dysfunction, Severe MR, MULTIPLE EPISODES OF VENTRICULAR TACHYCARDIA → 200 J DC SHOCK → TPI DEPENDENT"
+            },
+            "death_summary": {
+                "death_declared_on": "29-04-2026",
+                "death_declared_time": "02:20"
+            },
+            "document_metadata": {
+                "started_on": "02-05-2026 12:44 PM",
+                "printed_on": "02-05-2026 12:44 PM"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "iabp_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "26/04/26",
+                    "parameters": [
+                        {
+                            "name": "Creatinine",
+                            "value": "1.79"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "140.0"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "7.5"
+                        },
+                        {
+                            "name": "Chloride",
+                            "value": "104.3"
+                        },
+                        {
+                            "name": "Random Plasma Sugar",
+                            "value": "473"
+                        },
+                        {
+                            "name": "Total Bilirubin",
+                            "value": "1.3"
+                        },
+                        {
+                            "name": "Direct Bilirubin",
+                            "value": "0.7"
+                        },
+                        {
+                            "name": "Indirect Bilirubin",
+                            "value": "0.6"
+                        },
+                        {
+                            "name": "Alkaline Phosphatase",
+                            "value": "65"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "value": "178"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "value": "186"
+                        },
+                        {
+                            "name": "Total Protein",
+                            "value": "7.2"
+                        },
+                        {
+                            "name": "Albumin",
+                            "value": "4.0"
+                        },
+                        {
+                            "name": "Globulin",
+                            "value": "3.2"
+                        },
+                        {
+                            "name": "A/G Ratio",
+                            "value": "1.2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "results": [
+                {
+                    "date": "26/04/26",
+                    "parameters": [
+                        {
+                            "name": "Haemoglobin",
+                            "value": "14.7"
+                        },
+                        {
+                            "name": "Haematocrit(PCV)",
+                            "value": "43.6"
+                        },
+                        {
+                            "name": "RBC Count",
+                            "value": "5.02"
+                        },
+                        {
+                            "name": "WBC Count",
+                            "value": "15,060"
+                        },
+                        {
+                            "name": "Platelet count",
+                            "value": "3.45"
+                        },
+                        {
+                            "name": "Mean Cell Volume (MCV)",
+                            "value": "86.9"
+                        },
+                        {
+                            "name": "Mean Cell Haemoglobin (MCH)",
+                            "value": "29.4"
+                        },
+                        {
+                            "name": "Mean Cell Haemoglobin Concentration (MCHC)",
+                            "value": "33.7"
+                        },
+                        {
+                            "name": "RDW - CV",
+                            "value": "12.5"
+                        },
+                        {
+                            "name": "Polymorphs",
+                            "value": "77"
+                        },
+                        {
+                            "name": "Lymphocytes",
+                            "value": "20"
+                        },
+                        {
+                            "name": "Eosinophils",
+                            "value": "00"
+                        },
+                        {
+                            "name": "Monocytes",
+                            "value": "03"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "investigation_records": [],
+    "treatment_charts": []
+}

@@ -1,0 +1,1527 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Anjaneyulu Mutyala",
+                "age_gender": "57Y(s) 5M(s) 7D(s)/Male",
+                "ip_no": "IPSE2526032000",
+                "umr_no": "UMR0001283702",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "MICU-II/L-5DCCW/L-5DCCW6",
+                "address": "TARNAKA",
+                "mobile_no": "9885091800",
+                "admission_date": "01-12-2025 07:09",
+                "death_date_time": "12-12-2025 10:57"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "C/o chest discomfort since morning, LRTI since 10 days.",
+                "present_history": "Patient is a known case of DM, HTN. Presented with complaints of chest discomfort this morning for which he was brought into emergency, diagnosed with CAD - ACS - Post wall MI, VT/VF → 8 cycles → ROSC of CPR. S/p Cardiac arrest, S/p Mechanical ventilation, severe lactic acidosis. Admitted here for evaluation and"
+            }
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "20547",
+            "date": "26/11/25",
+            "department": "TICU",
+            "drug_name": "INJ. Fentanyl",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg"
+        },
+        {
+            "prescription_number": "20546",
+            "date": "5/12/25",
+            "department": "BCCU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg"
+        },
+        {
+            "prescription_number": "20545",
+            "date": "30/11/25",
+            "department": "ICU",
+            "drug_name": "FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date_time": "01/02/2015 7:30AM",
+                    "raw_note": "C/S By DR. M.Mounikyan\n56 year old Male\nHTN/ DM/ Obesity\nC/o cough: 10 days, productive\nnot assoc fever\nC/o SOB: fc-II-II\n@ 5AM: Abdominal Discomfort\naround 6AM today morning patient developed sudden onset Unresponsive\nCame to kims at presentation. patient unresponsive.\nECG - VT/VF\nII shock (200 J)\nII Pulsive electrical activity.\nCPR - appu ACLS protocol.\nII (5 cycles)\nROSC.\nAt intubated & mechanical ventilation"
+                },
+                {
+                    "raw_note": [
+                        "O/E",
+                        "Pt Unconscious",
+                        "Intubated",
+                        "CUS-Sign",
+                        "re/BAED",
+                        "PR-136bpm",
+                        "BP-130/60mmHg",
+                        "SpO2-94% on MV",
+                        "FiO2-80%",
+                        "Admit in ICU",
+                        "1. Inf. Magnesium 20mg IV/AT",
+                        "2. Inf. Calcium Gluconate",
+                        "3. Inf. Sodium Bicarbonate",
+                        "4. Inf. Noradrenaline @ 2ml/hr Infusion",
+                        "5. Continue BP/SpO2/PE monitoring",
+                        "6. Foley's Catheterization"
+                    ]
+                },
+                {
+                    "date_time": "01/12/25 1:15pm",
+                    "raw_note": [
+                        "01/12/25 1:15pm",
+                        "Pr received from cathlab",
+                        "SIP @ 10 per 100 ml",
+                        "on MIV",
+                        "on Norad @ 3ml/h",
+                        "on Fenta @ 5ml/h",
+                        "on Atra @ 5ml/h",
+                        "on H2O @ 4ml/h",
+                        "on Lasix @ 2ml/h",
+                        "ABG: pH: 7.18 mmHg",
+                        "PR: 124",
+                        "Advis:",
+                        "- TECOMT Tey OD",
+                        "- T BACTERIOM BW",
+                        "- T. NOKOS BRY HP",
+                        "- inj. HAS acn h GROS S.C. 7120",
+                        "- inj. cetium 15gm & RQ"
+                    ],
+                    "sign": "S"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG) - 01-12-2025 08:55",
+                    "date_time": "01-12-2025 08:55",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.22",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "47 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "high"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "48 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "133 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "4.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "99 - 108 mmol/L"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.89 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "5.7 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "18.1 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTHB",
+                            "result": "g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "- -"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "74 %",
+                            "unit": "%",
+                            "normal_range": "- -",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "41 %",
+                            "unit": "%",
+                            "normal_range": "- -",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HB",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- -"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CA+ (7,4)",
+                            "result": "0.83"
+                        },
+                        {
+                            "name": "FMETHB",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- -"
+                        },
+                        {
+                            "name": "FH+BE",
+                            "result": "%",
+                            "unit": "%",
+                            "normal_range": "- -"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "17.8 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "- -",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "19.2 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "- -",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Cl+ C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "12.7 g/dL",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-8.4 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-8.5"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "CPK-MB - 01-12-2025 09:24",
+                    "date_time": "01-12-2025 09:24",
+                    "parameters": [
+                        {
+                            "name": "CPK-MB",
+                            "result": "2.65 ng/ml",
+                            "unit": "ng/ml",
+                            "normal_range": "1.04 - 4.55 ng/ml",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "TROPONIN-I - 01-12-2025 09:24",
+                    "date_time": "01-12-2025 09:24",
+                    "parameters": [
+                        {
+                            "name": "TROPONIN - I HS",
+                            "result": "17.76 pg/ml",
+                            "unit": "pg/ml",
+                            "normal_range": "0.5 - 12.0 pg/ml",
+                            "status": "high"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ELECTROLYTES - 01-12-2025 09:24",
+                    "date_time": "01-12-2025 09:24",
+                    "parameters": [
+                        {
+                            "name": "SODIUM",
+                            "result": "136.9 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "137 - 145 mmol/L",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG) + CREATININE",
+                    "date_time": "01-12-2025 09:30",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.056",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "45.0 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "50.0 mmHg",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "132 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.3 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "1.02 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.9 - 1.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "108 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "98 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "335 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "high"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "14.4 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCREA",
+                            "result": "10.6 g/dL",
+                            "unit": "g/dL",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "99.4 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "32.9 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHB",
+                            "result": "0.6 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FH2BHE",
+                            "result": "0.5 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "98.5 %",
+                            "unit": "%",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTBIL",
+                            "result": "null",
+                            "unit": "mmol/L"
+                        },
+                        {
+                            "name": "CBASE(B)/C",
+                            "result": "-17.6 mmol/L",
+                            "unit": "mmol/L"
+                        },
+                        {
+                            "name": "CBASE(ECF)/C",
+                            "result": "-16.3 mmol/L",
+                            "unit": "mmol/L"
+                        },
+                        {
+                            "name": "CHCOX(PST)/C",
+                            "result": "11.4 mmol/L",
+                            "unit": "mmol/L"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "16.1 Vol%",
+                            "unit": "Vol%"
+                        },
+                        {
+                            "name": "CHCO3-(P)/C",
+                            "result": "mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L"
+                        },
+                        {
+                            "name": "CTCO2(B)/C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTCO2(ECF)/C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTCO2(PST)/C",
+                            "result": "null"
+                        },
+                        {
+                            "name": "CTO2C",
+                            "result": "null"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "RANDOM PLASMA SUGAR",
+                    "date_time": "01-12-2025 09:24",
+                    "parameters": [
+                        {
+                            "name": "RANDOM PLASMA",
+                            "result": "331 mg/dl",
+                            "unit": "mg/dl",
+                            "normal_range": "70 - 200 mg/dl",
+                            "status": "high"
+                        },
+                        {
+                            "name": "GLUCOSE",
+                            "result": "null"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "CREATININE",
+                    "date_time": "01-12-2025 09:24",
+                    "parameters": [
+                        {
+                            "name": "CREATININE",
+                            "result": "0.71 mg/dl",
+                            "unit": "mg/dl",
+                            "normal_range": "0.68 - 1.25 mg/dl",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "EGFR",
+                            "result": ">90.00 ml/min/1.73m2",
+                            "unit": "ml/min/1.73m2",
+                            "normal_range": ">85 ml/min/1.73m2",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "date_time": "01-12-2025 09:48",
+                    "parameters": [
+                        {
+                            "name": "POTASSIUM",
+                            "result": "4.0 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHLORIDE",
+                            "result": "104.9 mmol/L",
+                            "unit": "mmol/L",
+                            "normal_range": "98.0 - 107.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "NOTE",
+                            "result": "null"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "COMPLETE BLOOD COUNT",
+                    "date_time": "01-12-2025 09:52",
+                    "parameters": [
+                        {
+                            "name": "HAEMOGLOBIN",
+                            "result": "10.5 gm%",
+                            "unit": "g/dL",
+                            "normal_range": "13.0 - 17.0 gm%",
+                            "status": "low"
+                        },
+                        {
+                            "name": "HAEMATOCRIT (PCV)",
+                            "result": "33.6 Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "40.0 - 50.0 Vol%",
+                            "status": "low"
+                        },
+                        {
+                            "name": "RBC COUNT",
+                            "result": "4.28 Millions/cumm",
+                            "unit": "Millions/cumm",
+                            "normal_range": "4.5 - 5.5 Millions/cumm",
+                            "status": "low"
+                        },
+                        {
+                            "name": "WBC COUNT",
+                            "result": "19.280 cells/cumm",
+                            "unit": "cells/cumm",
+                            "normal_range": "4000 - 10000 cells/cumm",
+                            "status": "high"
+                        },
+                        {
+                            "name": "PLATELET COUNT",
+                            "result": "2.78 Lakhs/Cumm",
+                            "unit": "Lakhs/Cumm",
+                            "normal_range": "1.5 - 4.1 Lakhs/Cumm",
+                            "status": "low"
+                        },
+                        {
+                            "name": "MEAN CELL VOLUME (MCV)",
+                            "result": "78.6 fl",
+                            "unit": "fl",
+                            "normal_range": "83 - 101 fl",
+                            "status": "high"
+                        },
+                        {
+                            "name": "MEAN CELL HAEMOGLOBIN (MCH)",
+                            "result": "24.5 pg",
+                            "unit": "pg",
+                            "normal_range": "27 - 32 pg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "MEAN CELL HAEMOGLOBIN CONCENTRATION (MCHC)",
+                            "result": "31.3 g/l",
+                            "unit": "g/l",
+                            "normal_range": "31.5 - 34.5 g/l",
+                            "status": "low"
+                        },
+                        {
+                            "name": "RDW - CV",
+                            "result": "16.1 %",
+                            "unit": "%",
+                            "normal_range": "11.6 - 14.0 %",
+                            "status": "high"
+                        },
+                        {
+                            "name": "BLASTS",
+                            "result": "null"
+                        },
+                        {
+                            "name": "PROMYELOCYTES",
+                            "result": "null"
+                        },
+                        {
+                            "name": "MYELOCYTES",
+                            "result": "03"
+                        },
+                        {
+                            "name": "METAMYELOCYTES",
+                            "result": "02"
+                        },
+                        {
+                            "name": "BAND FORMS",
+                            "result": "null"
+                        },
+                        {
+                            "name": "POLYMORPHS",
+                            "result": "72 %",
+                            "unit": "%",
+                            "normal_range": "40 - 80 %",
+                            "status": "high"
+                        },
+                        {
+                            "name": "LYMPHOCYTES",
+                            "result": "15 %",
+                            "unit": "%",
+                            "normal_range": "20 - 40 %",
+                            "status": "low"
+                        },
+                        {
+                            "name": "EOSINOPHILS",
+                            "result": "02 %",
+                            "unit": "%",
+                            "normal_range": "1.0 - 6.0 %",
+                            "status": "low"
+                        },
+                        {
+                            "name": "MONOCYTES",
+                            "result": "06 %",
+                            "unit": "%",
+                            "normal_range": "2.0 - 10.0 %",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BASOPHILS",
+                            "result": "00 %",
+                            "unit": "%",
+                            "normal_range": "0 - 2 %"
+                        },
+                        {
+                            "name": "PROLYMPHOCYTES",
+                            "result": "null"
+                        },
+                        {
+                            "name": "ABNORMAL CELLS/PLASMA CELLS",
+                            "result": "null"
+                        },
+                        {
+                            "name": "ATYPICAL CELLS",
+                            "result": "null"
+                        },
+                        {
+                            "name": "REACTIVE LYMPHOCYTES",
+                            "result": "null"
+                        },
+                        {
+                            "name": "COMMENT",
+                            "result": "null"
+                        },
+                        {
+                            "name": "NOTE",
+                            "result": "null"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "BLOOD GROUPING AND RH",
+                    "date_time": "01-12-2025 09:52",
+                    "parameters": [
+                        {
+                            "name": "BLOOD GROUP",
+                            "result": "B"
+                        },
+                        {
+                            "name": "RH (D) TYPING",
+                            "result": "Positive (+Ve)"
+                        },
+                        {
+                            "name": "NOTE",
+                            "result": "null"
+                        },
+                        {
+                            "name": "METHOD",
+                            "result": "Column Agglutination Technique (forward and reverse grouping done)"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "HIV 1 & 2 Antibody test",
+                    "date_time": "01-12-2025 10:28",
+                    "parameters": [
+                        {
+                            "name": "RESULT",
+                            "result": "Non-Reactive (0.10)",
+                            "normal_range": "Non-Reactive: 0.0 - 0.89, Borderline: 0.90 - 0.99, Reactive: >= 1.0",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HIV 1 & 2",
+                            "result": "Negative: < 0.25, Positive: >= 0.25",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HIV 1 & 2",
+                            "result": "NA"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "16-12-2025 15:45 AM",
+            "measurements": {
+                "rate": "117",
+                "pr": "170",
+                "qrsd": "20",
+                "qt": "98",
+                "qtc": "AT"
+            },
+            "axis": {
+                "p": "S1S2",
+                "qrs": "BAE",
+                "t": "Soft"
+            },
+            "lead_placement": "No FND",
+            "diagnosis": "Two vessel disease + Branch vessel disease",
+            "interpretation_notes": [
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications",
+                "TIMI III flow achieved",
+                "Post operative was uneventful",
+                "No complications"
+            ]
+        },
+        {
+            "measurements": {
+                "rate": "134",
+                "pr": "95",
+                "qrsd": "299",
+                "qt": "447",
+                "qtc": "69"
+            },
+            "axis": {
+                "p": "40",
+                "qrs": "69",
+                "t": "72"
+            },
+            "lead_placement": "12 Lead, Standard Placement",
+            "diagnosis": "Sinus Tachycardia",
+            "interpretation_notes": [
+                "Abnormal P-wave progression, e.g. transition >0 in V2",
+                "Baseline wander in lead(s) V1",
+                "Unconfirmed Diagnosis",
+                "OTHERWISE NORMAL ECG"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "date_time": "06-Dec-25 5:05:27 AM",
+            "measurements": {
+                "rate": "109",
+                "pr": "141",
+                "qrsd": "142",
+                "qt": "345",
+                "qtc": "465"
+            },
+            "axis": {
+                "p": "51",
+                "qrs": "27",
+                "t": "58"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "BORDERLINE ECG",
+            "interpretation_notes": [
+                "Sinus tachycardia",
+                "Borderline intraventricular conduction delay",
+                "Abnormal r-wave progression, early craniation"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [
+        {
+            "date": "5/2023",
+            "surgeon_name": "Dr. Nagapudi",
+            "anaesthetist_name": "Dr. M. Rajesh",
+            "coordinator_nurse_name": "Dr. M. Rajesh"
+        }
+    ],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "19/11/25",
+                    "parameters": [
+                        {
+                            "name": "Hb",
+                            "value": "17.1"
+                        },
+                        {
+                            "name": "PCV",
+                            "value": "52.0"
+                        },
+                        {
+                            "name": "WBC",
+                            "value": "12,240"
+                        },
+                        {
+                            "name": "Platelets",
+                            "value": "2.31"
+                        },
+                        {
+                            "name": "NR",
+                            "value": "1.15"
+                        },
+                        {
+                            "name": "RBS (Glucose)",
+                            "value": "85"
+                        },
+                        {
+                            "name": "Urea",
+                            "value": "47"
+                        },
+                        {
+                            "name": "Creatinine",
+                            "value": "0.23"
+                        },
+                        {
+                            "name": "Sodium",
+                            "value": "141.4"
+                        },
+                        {
+                            "name": "Potassium",
+                            "value": "5.1"
+                        },
+                        {
+                            "name": "Chlorides",
+                            "value": "106.8"
+                        },
+                        {
+                            "name": "CRP",
+                            "value": "0.1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "investigation_records": []
+}

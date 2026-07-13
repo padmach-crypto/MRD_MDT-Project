@@ -1,0 +1,114 @@
+{
+    "patient_name": "Baby Girl TAMPULA IKSHANA",
+    "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+    "ip_no": "IPSE2526030060",
+    "admin_date": "15-11-2025 16:28",
+    "umr_no": "MRSE2526055129",
+    "doctor_name": "DR. ANIL KUMAR. D",
+    "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+    "ward_room_bed": "PCTICU/PCTICU/BED-3",
+    "mobile_no": "9948856831",
+    "address": "25-8-620, SHANTHI NAGAR",
+    "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+    "diagnosis": "Large VSD, ASD, S/P PA Banding",
+    "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+    "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+    "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+    "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+    "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+    "hospital": "KIMS",
+    "department": "HOSPITALS",
+    "age": "2 yr",
+    "sex": "F",
+    "consultant_name": "Dr. Anil Kumar",
+    "ward": "12",
+    "date": "07/11/20",
+    "history_of_present_illness": "A 2 yr old female child through Vag. She presents Hole of PA bandy for Larynx VSP, Larynx Post ASD planned for Re-do Sternum, VSP closure, PA banding & ASD closure. No Ulofow, CoCo, Weight loss, Blush discoloration of lid",
+    "history_of_past_illness": {
+        "hypertension": "Nil Significant",
+        "heart_disease": "Rheum for 3 months",
+        "liver_disease": "Before",
+        "lung_disease": "Nil Significant",
+        "kidney_disease": "Nil Significant",
+        "thyroid": "Aneurysm",
+        "surgeries": "Nil Significant",
+        "any_other_specify": "Larynx VSP, Larynx Post ASD",
+        "known_case_of_pulmonary_TB": "Nil Significant",
+        "known_case_of_MRSA_VRE_Candida_auris_infection_fever_and_skin_rash": "Nil Significant",
+        "watery_stools": "Nil Significant",
+        "watery_red_eyes": "Nil Significant"
+    },
+    "Personal_History": {
+        "Marital_Status": "Single",
+        "Habits": {
+            "Tobacco_Use": "No",
+            "Alcohol_Use": "No"
+        },
+        "Diet": "Veg",
+        "Any_other": "Puu aep"
+    },
+    "Family_History": {
+        "Diabetics_DM": false,
+        "Hypertension_HTN": false,
+        "Asthma_COPD": false,
+        "TB": false,
+        "Drug_Allergy": false,
+        "Heart_Disease": false,
+        "Kidney_Disease": false,
+        "Liver_Diseases": false,
+        "Cancer": false,
+        "Stroke": false,
+        "Seizures": false,
+        "Any_other": "J-mong-fogbn able to work with support"
+    },
+    "Allergies": {
+        "Medication_Allergy": false,
+        "Foods": "Clif wptPa Spn",
+        "Any_other": "Bisfhe40a"
+    },
+    "Old_Medication_Reconciliation": {
+        "Source_of_Previous_Medication_List": {
+            "Patient_Old_Prescription": false,
+            "Family_Recall": false,
+            "Previous_Discharge_Papers": false,
+            "Others": false,
+            "This_patient_is_not_on_any_prescriptions_over_the_counter_medications_or_herbal_rem": false,
+            "Included_in_the_Treatment_Chart": false
+        },
+        "Previous_Prescribed_Drug_Name": {
+            "To_be_continued_in_the_hospital": {
+                "Yes": false,
+                "No": false
+            },
+            "Dose": "",
+            "Route": "",
+            "Frequency": "",
+            "Last_dose_taken": ""
+        }
+    },
+    "General_Physical_Examination": {
+        "Vital_Signs": {
+            "Pulse_rate": "110/min",
+            "Heart_Rate": "110/min",
+            "BP": "98/60 mmHg",
+            "Resp_rate": "24/min",
+            "Temp": "98.6 F",
+            "SpO2": "95 %",
+            "Weight": "",
+            "Built": ""
+        },
+        "Appearance": {
+            "Pallor_Anaemia": false,
+            "Jaundice": false,
+            "Cyanosis": false,
+            "Edema": false,
+            "Dyspnoea": false
+        },
+        "L_N_enlargement": {
+            "Cervical": false,
+            "Axillary": false,
+            "Inguinal": false,
+            "Other_areas_specify": ""
+        }
+    }
+}

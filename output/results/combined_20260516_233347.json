@@ -1,0 +1,579 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "procedures_done": [
+                    "Re-do Sternotomy",
+                    "VSD closure",
+                    "PA Abnormality",
+                    "ASD closure"
+                ]
+            },
+            "investigations_by_date": [
+                {
+                    "date": "31/12/2005",
+                    "investigations": [
+                        {
+                            "investigation_name": "ABG",
+                            "parameters": [
+                                {
+                                    "parameter": "pH",
+                                    "value": "7.37"
+                                },
+                                {
+                                    "parameter": "PCO2",
+                                    "value": "55"
+                                },
+                                {
+                                    "parameter": "PO2",
+                                    "value": "31"
+                                },
+                                {
+                                    "parameter": "PaO2",
+                                    "value": "68"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "date": "30/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "300mcg",
+            "issued_dosage": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "date": "11/2/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "-10ml",
+            "route": "(1 AMPOLE)"
+        },
+        {
+            "prescription_number": "1964",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "1",
+            "route": "Ampule"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "raw_note": "CBP - 10.9 7480 < 20,000\nBSS - GNB?\nOn D1 Colistin D8\nby TIGECYCLINE D8\nby METRO D2\nby AMPHOR D6\nHypokal K+ → 4.3 → ABG\n2412 3112\nOn inf 1/2 NS+ 12.5D\n+10ml KCl\n→ 20 7ml.\n→ Received K+ correction\nOn Lasix infusion → @ 0.13 mg/kg/day.\nHypoglyc\n6AM - GRBS → 1ml 25% D\n121D → 20 7ml.\n10AM - GRBS → 103\nGIT - NBM\n",
+                    "diagnosis": [
+                        "Hypokalemia",
+                        "Hypoglycemia",
+                        "Gram Negative Bacteremia/Bacilli"
+                    ],
+                    "antibiotics": [
+                        {
+                            "drug": "Colistin",
+                            "day": "D8"
+                        },
+                        {
+                            "drug": "Tigecycline",
+                            "day": "D8"
+                        },
+                        {
+                            "drug": "Metronidazole",
+                            "day": "D2"
+                        },
+                        {
+                            "drug": "Amphotericin B",
+                            "day": "D6"
+                        }
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "GRBS",
+                            "value": "103",
+                            "time": "10AM"
+                        },
+                        {
+                            "test": "GRBS",
+                            "value": "1",
+                            "unit": "ml",
+                            "time": "6AM",
+                            "notes": "25% D"
+                        },
+                        {
+                            "test": "GRBS",
+                            "value": "20",
+                            "unit": "7ml",
+                            "time": "121D"
+                        }
+                    ],
+                    "clinical_problems": [
+                        "Hypokalemia",
+                        "Hypoglycemia",
+                        "Gram Negative Bacteremia/Bacilli"
+                    ],
+                    "treatment_plan": [
+                        "On D1 Colistin D8",
+                        "by TIGECYCLINE D8",
+                        "by METRO D2",
+                        "by AMPHOR D6",
+                        "On inf 1/2 NS+ 12.5D",
+                        "+10ml KCl",
+                        "→ 20 7ml.",
+                        "→ Received K+ correction",
+                        "On Lasix infusion → @ 0.13 mg/kg/day."
+                    ],
+                    "fluid_management": [
+                        "On inf 1/2 NS+ 12.5D",
+                        "+10ml KCl",
+                        "→ 20 7ml."
+                    ],
+                    "other_notes": "CBP - 10.9 7480 < 20,000\nBSS - GNB?"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "17/11/2025 7:00AM to 18/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "07:22",
+                    "notes": [
+                        "NEBULIZATION GIVEN AS PER CHART",
+                        "NO FEVER SPIKE",
+                        "CASE HAND OVER GIVEN TO RN:BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "10:28",
+                    "notes": [
+                        "and over given m manisree",
+                        "case of pa bonding",
+                        "vitals stable",
+                        "medication given",
+                        "soft diet"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "17:58",
+                    "notes": [
+                        "VITALS STABLE",
+                        "MEDICATION GIVEN",
+                        "NO FREASH COMPANTES"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "20:01",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "20:54",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN:BRINTHA",
+                        "VIITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "01:05",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CHILD IS SLEEPING WELL",
+                        "NO FEVER SPIKES"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "age_gender": "27/Female",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "nursing_station": "BS 7TH PAEDIATRIC CTICU WING",
+                "admission_date": "19-11-2025 09:40"
+            },
+            "initial_insertion": {
+                "insertion_type": "ET Intubation/Tracheostomy intubation",
+                "insertion_done_by": "Dr. Nagarajan.R",
+                "date_of_placement": "19-11-2025 09:40",
+                "tube_size": "5",
+                "no_of_attempts": "1",
+                "event_type": "Elective",
+                "reason_for_intubation": "cardiac surgery",
+                "aseptic_technique_followed": "Yes",
+                "sterile_equipment_used": "Yes",
+                "handwash_after_procedure": "Yes",
+                "mouth_inspection_oral_suction": "No",
+                "waste_discarded_appropriately": "Yes"
+            },
+            "removal_details": {
+                "removed_by": "Dr. Nagarajan.R",
+                "removed_date": "21-11-2025 19:38"
+            },
+            "maintenance_bundle": [
+                {
+                    "date": "21-11-2025 (Day 3)",
+                    "day": "M",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "NO",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "NO"
+                        }
+                    ]
+                },
+                {
+                    "date": "20-11-2025 (Day 2)",
+                    "day": "M",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        }
+                    ]
+                },
+                {
+                    "date": "19-11-2025 (Day 1)",
+                    "day": "M",
+                    "checklist_items": [
+                        {
+                            "item": "Head end elevation 30 - 45 degree",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Adherence to hand hygiene",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Mask worn",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Daily oral care with CHG mouthwash",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Endotracheal suctioning done followed by oral suctioning",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Subglottic suction",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Postural/lateral rotation",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Disconnected ventilator tube covered with sterile material",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Thermovent (to be changed everyday)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Servoguard (to be changed every 72 hours)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Cuff Pressure(25-30 cm H2O)",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "DVT prophylaxis",
+                            "morning": "YES",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Sedation vacation",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        },
+                        {
+                            "item": "Assessment of readiness to remove - documented?",
+                            "morning": "NO",
+                            "evening": "YES",
+                            "night": "YES"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_initial_assessments": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2528055129",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ip_number": "IPSE2526030060",
+                "ward_room": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "doa": "15/11/2025 16:28"
+            },
+            "completed_by": "Samhitha",
+            "task_completed_time": "03-12-2025 08:00"
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": []
+}

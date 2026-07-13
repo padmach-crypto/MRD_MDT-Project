@@ -1,0 +1,23 @@
+{
+    "patient_details": {
+        "patient_name": "Baby Gir Tampula Ikshana",
+        "ip_no": "IPSE2526030060",
+        "umr_no": "MRSE2526055129",
+        "age_gender": "2 years old female child",
+        "doctor_name": "DR.ANILKUMAR.D",
+        "ward_room_bed": "PCTICU/PCTICU/BED-3",
+        "address": "9948856831\n25-8-620SHANTHINAGAR",
+        "admission_date": "15-11-2025 16:28",
+        "death_date_time": "04-12-202507:24",
+        "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY"
+    },
+    "vitals": [
+        {
+            "weight": "6.4 kg",
+            "pr": "112/min",
+            "rr": "29/min",
+            "bp": "98/60 mm Hg",
+            "spo2": "95% on room air"
+        }
+    ]
+}

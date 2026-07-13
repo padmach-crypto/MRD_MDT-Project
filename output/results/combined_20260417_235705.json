@@ -1,0 +1,342 @@
+[
+    {
+        "image_name": "KIMSCSF73",
+        "data": {
+            "document_type": "death_summary",
+            "document_title": "MEDICAL CERTIFICATE OF CAUSE OF DEATH",
+            "demographics": {
+                "name": "TAMPULA IKKHANA",
+                "patient_name": "TAMPULA IKKHANA",
+                "age": "2 years",
+                "gender": "Male",
+                "uhid": "",
+                "ip_no": "PICO",
+                "doctor": "Dr PRATHIK",
+                "hospital": "KRISHNA INSTITUTE OF MEDICAL SCIENCES"
+            },
+            "clinical": {
+                "cause_of_death": "ARDS (a) SEPTIC SHOCK",
+                "immediate_cause": "ARDS (a) SEPTIC SHOCK",
+                "antecedent_cause": "REFRACTORY HYPORALEMIA",
+                "other_significant_conditions": "VENTRICULAR SEPTAL DEFECT (P A BANDING)",
+                "manner_of_death": "Natural",
+                "how_injury_occurred": "",
+                "pregnancy_associated": "No"
+            },
+            "procedures": {
+                "admission_date": "04/12/2025",
+                "discharge_date": "04/12/2025",
+                "admission_time": "7:24 a.m.",
+                "discharge_time": "7:24 a.m."
+            }
+        }
+    },
+    {
+        "image_name": "04122025 1154AM",
+        "data": {
+            "document_type": "progress_notes",
+            "document_title": "Nurse's Progress Notes",
+            "demographics": {
+                "name": "BABY GIRL TAMPULA IKSHANA",
+                "patient_name": "BABY GIRL TAMPULA IKSHANA",
+                "age": "2Y",
+                "gender": "FEMALE",
+                "uhid": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "doctor": "ANIL KUMAR.D",
+                "hospital": "KIMS"
+            },
+            "vitals": {
+                "bp": "",
+                "pulse": "",
+                "temp": "",
+                "spo2": ""
+            },
+            "lab_results": {
+                "hb": "",
+                "wbc": "",
+                "platelets": ""
+            },
+            "medications": {
+                "inj_kcl_1_6_ml_correction_given": "",
+                "inj_meropenum_iv_given": "",
+                "inj_paracetomal_iv_given": "",
+                "inj_pantoprazole_iv_given": "",
+                "inj_fluconazole_iv_given": ""
+            },
+            "clinical": {
+                "diagnosis": "",
+                "complaints": "",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgeries": ""
+            },
+            "others": {
+                "date": "28/11/2025 7:00AM to 29/11/2025 7:00AM",
+                "progress_notes_documented_by": "Vanaja",
+                "progress_notes_documented_on": "28-11-2025 07:00",
+                "monitored_the_vitals_and_recorded_post_opertive_cardiac_theroic_chart": "",
+                "grbs_checked": "",
+                "et_os_suction_done": "",
+                "abg_report_collected": "",
+                "rt_position_checked": "",
+                "rt_feeds_12_ml_given_added_protein_powder": "",
+                "limb_excreses_done": "",
+                "mgso4_applied_leg_and_hand": "",
+                "administration_the_medication_as_per_doctor_order": "",
+                "case_hand_over_given_to_rn_aarthi": ""
+            }
+        }
+    },
+    {
+        "image_name": "Patint NameBabyGTAMPULAIKSHANAIPPSE2528030060 MRSE2525055129",
+        "data": {
+            "document_type": "progress_notes",
+            "document_title": "Nurse's Progress Notes",
+            "demographics": {
+                "name": "BABY GIRL TAMPULA IKSHANA",
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "age": "2Y",
+                "gender": "FEMALE",
+                "uhid": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "doctor": "ANIL KUMAR, D",
+                "hospital": "KIMS"
+            },
+            "vitals": {
+                "bp": "",
+                "pulse": "",
+                "temp": "",
+                "spo2": ""
+            },
+            "lab_results": {
+                "hb": "",
+                "wbc": "",
+                "platelets": ""
+            },
+            "medications": {
+                "list": [
+                    "INJ MEROPENUM IV GIVEN",
+                    "INJ PANTOPRAZOLE IV GIVEN",
+                    "INJ PARACETOMAL IV GIVEN",
+                    "INJ COLISTIAN IV GIVEN"
+                ]
+            },
+            "clinical": {
+                "diagnosis": "",
+                "complaints": "",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgeries": ""
+            },
+            "others": {
+                "date": "30-11-2025",
+                "time": "07:00",
+                "notes": [
+                    "MONITERED THE VITALS AND RECORDED POST OPERATIVE CARDIAC THEROIC CHART",
+                    "ET OS SUCTION DONE",
+                    "RT POSITION CHECKED",
+                    "RT FEEDS 12 ML GIVEN",
+                    "GRBS CHECKED",
+                    "ADMINISTRATION THE MEDICATION THE MEDICATION ASA PER DOCTOR ORDER",
+                    "PENDING NILL",
+                    "CASE HAND OVER GIVEN TO RN INDHUJA"
+                ]
+            }
+        }
+    },
+    {
+        "image_name": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+        "data": {
+            "document_type": "case_sheet",
+            "document_title": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+            "demographics": {},
+            "vitals": {},
+            "lab_results": {},
+            "medications": {},
+            "clinical": {},
+            "procedures": {},
+            "others": {
+                "Medical Certificate Section": {
+                    "1.1Medico Legal Cartificate": "Yes",
+                    "1.2Medical Certificate of Cause of Death": "No"
+                },
+                "Doctor Section": {
+                    "2.1ER Doctor Assessment": "No",
+                    "2.2Inpatient Assessment Record": "Yes",
+                    "2.3Doctor Progress Notes": "No",
+                    "2.4Discharge Summary": "No"
+                },
+                "Assessment and Monitoring Section": {
+                    "3.1Drug Preon Records": "No",
+                    "3.2Mews clinical record (EHR)": "No",
+                    "3.3Input and output chart (EHR)": "No",
+                    "3.4GRBS (EHR)": "No"
+                },
+                "Diagnostic Reports": {
+                    "4.1A8G": "No",
+                    "4.2ECG": "No",
+                    "4.3Lab Reports (EHR)": "No",
+                    "4.4Radiology Reports (EHR)": "No",
+                    "4.5Others": "No"
+                },
+                "Safety And Quality Section": {
+                    "5.1Consents": "No",
+                    "5.2OT Booklet": "No",
+                    "5.3Restricted Microbial Form": "No",
+                    "5.4Clinical Pathways": "No",
+                    "5.5Neonatal Record Form": "No",
+                    "5.6ICU Family meeting Record": "No",
+                    "5.7LAMA Consent Forms": "No",
+                    "5.8Other specialty forms": "No"
+                },
+                "Multidisciplinary Records Section": {
+                    "6.1Traditional Screening": "No",
+                    "6.2Diet Chart": "No",
+                    "6.3Physiotherapy Notes": "No",
+                    "6.4Respiratory Therapist Notes": "No",
+                    "6.5Hemodialysis Charts": "No",
+                    "6.6Family Counselling Record": "No",
+                    "6.7Discharge Counselling Record": "No"
+                },
+                "Patient Rights & Responsibilities": "Not filled",
+                "Bag No": "3"
+            }
+        }
+    },
+    {
+        "image_name": "es Section",
+        "data": {
+            "document_type": "nursing_notes",
+            "document_title": "Nurses Section",
+            "demographics": {},
+            "vitals": {},
+            "lab_results": {},
+            "medications": {},
+            "clinical": {},
+            "procedures": {},
+            "others": {
+                "7.1": "Nursing Initial Assessment for Emergency (EHR)",
+                "7.2": "Nursing Initial Assessment - Ward / CCU (EHR)",
+                "7.3": "Patient Transfer Form (EHR)",
+                "7.4": "Blood Transfusion (EHR)",
+                "7.5": "Restraint Monitor (EHR)",
+                "7.6": "Push tool (EHR)",
+                "7.7": "Shift change handoff SBAR (EHR)",
+                "7.8": "End of Life Care (EHR)",
+                "7.9": "Position changing (EHR)",
+                "7.10": "Patient and family education (EHR)",
+                "7.11": "Modified Albrete Score (EHR)",
+                "7.12": "DVT Wells Score (EHR)",
+                "7.13": "Morse Fall Risk Score (EHR)",
+                "7.14": "Re evaluation of Pain (EHR)",
+                "7.15": "Pressure Ulicer Risk Assessment (EHR)",
+                "7.16": "VIP Scoring (EHR)",
+                "7.17": "Nursing reassessment form (EHR)",
+                "7.18": "Urinary Catheter Bundle Care (EHR)",
+                "7.19": "Central line Bundle Care (EHR)",
+                "7.20": "VAP Bundie Care (EHR)",
+                "7.21": "Protocol for Radial band removal",
+                "7.22": "Neurological Observation chart",
+                "7.23": "Nurses Notes - Progress Notes (EHR)",
+                "7.24": "Nurses Notes - Nursing Care Plan (EHR)",
+                "8.1": "Request Letter-Choice of primary doctor",
+                "8.2": "Admission Orders",
+                "8.3": "Admission Record",
+                "8.4": "Patient Information Record",
+                "8.5": "General Consent for Admission",
+                "8.6": "Consent Certificate",
+                "8.7": "IP Billing Record",
+                "8.8": "Financial clearance form and ordering letters",
+                "Miscellaneous": {
+                    "9.1": "Billing claim related documents",
+                    "9.2": "Request Letters",
+                    "9.3": "Critical Care Charts",
+                    "9.4": "Out Patient Assessment",
+                    "9.5": "Others"
+                }
+            }
+        }
+    },
+    {
+        "image_name": "692625 1241",
+        "data": {
+            "document_type": "case_sheet",
+            "document_title": "On Examination",
+            "demographics": {},
+            "vitals": {
+                "BP": "98/60 mm Hg",
+                "PR": "112/min",
+                "RR": "29/min",
+                "SPO2": "95% on room air"
+            },
+            "lab_results": {},
+            "medications": {},
+            "clinical": {
+                "diagnosis": "Large VSD/ASD.S/p PA Banding",
+                "complaints": "Cardiomegaly with dlated RA/RV. Adhesion present over heart great arteries.PA band in situ. Large Sub",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgeries": [
+                    "Redo stenotomy and Redo ICR-PA Debanding Intra cardiac repair ofVSD/ASD (19/11/2025)"
+                ],
+                "findings": [
+                    "Redo stenotomy done.Adhesion released,CPB establshed, PA band dissected.Cooled to 28 C.LV vented.",
+                    "Aorta cross claped, root plegia gven.RA opened,VSD repaired wh pericardial patch to route LV to aorta.",
+                    "RVOT muscle bundie incised. PA band dssected, removed.PA opened, repairod by making a soparate",
+                    "posterior wall and augmented anteriofty at pericardial patch.TV testod, found competent. ASO repaired with",
+                    "a pericardial patch leaving a central PFO.RA closure done. Aortic cross clamp released, heart reverted to",
+                    "NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP.Decannulation done.",
+                    "Hemostasis checked.Chest closure done."
+                ],
+                "re-exploration": "Re-exploration done from 8 PM to 9 PM"
+            },
+            "others": {
+                "course_in_the_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD ASD closure planned for Redo stenotomy VSD ASD closure and PA Debanding"
+            }
+        }
+    },
+    {
+        "image_name": "support",
+        "data": {
+            "error": "Invalid JSON",
+            "raw": "{\n  \"document_type\": \"death_summary\",\n  \"document_title\": \"Death Summary\",\n  \"demographics\": {},\n  \"clinical\": {\n    \"diagnosis\": \"ARDS\",\n    \"complaints\": \"Sepsis with shock\",\n    \"cause_of_death\": \"S/p VSD, ASD, S/p PA Debanding\"\n  },\n  \"procedures\": {\n    \"surgeries\": \"Exploratory laparotomy with resection of gangrenous bowel and eostomy\"\n  },\n  \"lab_results\": {\n    \"arterial_blood_gases\": {\n      \"PH\": 7.30,\n      \"PCC2\": 45 mmrtg,\n      \"PO2\": 64 mHg,\n      \"CCNA\": 135 mmolt,\n      \"CK+\": 3.8 mmol/L,\n      \"CCL\": \"Toow\",\n      \"CCA\": 1.18 mmolL,\n      \"CLAC\": 0.8 mmol/L,\n      \"COLU\": 3.9 mmolt,\n      \"CTHB\": 3.9-6.1mmolt,\n      \"S02\": 90%,\n      \"HCTC\": 4%,\n      \"FOZHBE\": \"%\",\n      \"FCOHS\": \"%\",\n      \"CA(7.4)\": 1.13,\n      \"FMETHB\": \"%\",\n      \"FHSE\": \"%\",\n      \"CTBIL\": \"%\",\n      \"CHCO3(PST)C\": 21.3 mmol/L,\n      \"OHCOMPC\": 22.1 mmolt,\n      \"CTC02R)C\": \"nd\"\n    }\n  },\n  \"others\": {\n    \"vitals\": {\n      \"BP\": \"nd\",\n      \"pulse\": \"nd\",\n      \"temp\": \"nd\",\n      \"spo2\": \"nd\"\n    },\n    \"medications\": {\n      \"list_with_dose\": \"Adrenaline and bag and tube ventilation followed by maximal ventilatory and inotropic support\"\n    }\n  }\n}"
+        }
+    },
+    {
+        "image_name": "593885 241 P",
+        "data": {
+            "error": "Invalid JSON",
+            "raw": "{\n  \"document_type\": \"lab_report\",\n  \"document_title\": \"ARTERIAL BLOOD GASES (ABG)\",\n  \"demographics\": {},\n  \"vitals\": {\n    \"PH\": 7.47,\n    \"PCO2\": 25 mmHg,\n    \"PO2\": 227 mmHg,\n    \"CNA+\": 137 mmol/L,\n    \"CK\": 3.7 mmol/L,\n    \"CCL\": 96 mmol/L,\n    \"CCA+\": 0.73 mmol/L,\n    \"CLAC\": 1.7 mmol/L,\n    \"CGLU\": 4.8 mmol/L,\n    \"CTHB\": 0.0 g/dL,\n    \"S02\": 100 %,\n    \"HCTC\": 33 %,\n    \"FO2HBE\": 0 %,\n    \"FCOHB\": 0.75,\n    \"CA+(7.4)\": 0.75,\n    \"FMETHB\": 0 %,\n    \"FHHBE\": 0 %,\n    \"CTBIL\": 0,\n    \"CHCO3(P;ST)C\": 23.6 mmol/L,\n    \"CHCO3-(P)C\": 21.1 mmol/L,\n    \"CTCO2(B)C\": null,\n    \"CTCO2(P)C\": null,\n    \"CTO2E\": 0 %,\n    \"CHC\": null,\n    \"CH+(T)C\": null,\n    \"THBC\": 15.2 g/dL,\n    \"BE(B)\": -4.4 mmol/L,\n    \"CBASE(B.OX)C\": null,\n    \"CBASE(ECF,OX)C\": -4.3\n  },\n  \"lab_results\": {\n    \"PH\": 7.45,\n    \"PCO2\": 25 mmHg,\n    \"PO2\": 227 mmHg,\n    \"CNA+\": 137 mmol/L,\n    \"CK\": 3.7 mmol/L,\n    \"CCL\": 96 mmol/L,\n    \"CCA+\": 0.73 mmol/L,\n    \"CLAC\": 1.7 mmol/L,\n    \"CGLU\": 4.8 mmol/L,\n    \"CTHB\": 0.0 g/dL,\n    \"S02\": 100 %,\n    \"HCTC\": 33 %,\n    \"FO2HBE\": 0 %,\n    \"FCOHB\": 0.75,\n    \"CA+(7.4)\": 0.75,\n    \"FMETHB\": 0 %,\n    \"FHHBE\": 0 %,\n    \"CTBIL\": 0,\n    \"CHCO3(P;ST)C\": 23.6 mmol/L,\n    \"CHCO3-(P)C\": 21.1 mmol/L,\n    \"CTCO2(B)C\": null,\n    \"CTCO2(P)C\": null,\n    \"CTO2E\": 0 %,\n    \"CHC\": null,\n    \"CH+(T)C\": null,\n    \"THBC\": 15.2 g/dL,\n    \"BE(B)\": -4.4 mmol/L,\n    \"CBASE(B.OX)C\": null,\n    \"CBASE(ECF,OX)C\": -4.3\n  },\n  \"clinical\": {},\n  \"procedures\": {},\n  \"others\": {}\n}"
+        }
+    },
+    {
+        "image_name": "DEATH SUMMARY",
+        "data": {
+            "document_type": "death_summary",
+            "document_title": "DEATH SUMMARY",
+            "demographics": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "age": "2Y(s) 4M(s) 21D(s)",
+                "gender": "Female",
+                "uhid": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "doctor": "DR.ANIL KUMAR.D",
+                "hospital": "Krishna Institute Of Medical Sciences Limited"
+            },
+            "clinical": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA Twin 2 preterm 34+2 week Emergency LSCS (Abnormal dopplers/SGA/UGR), Birth Weight 1210 gram. H/o NICU admission in view of problem LBW care for 1 month. Later had increased BP with 4-5 episodes of seizures."
+            },
+            "procedures": {
+                "surgery": "Redo stenotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025."
+            }
+        }
+    }
+]

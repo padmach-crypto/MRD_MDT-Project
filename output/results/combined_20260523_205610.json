@@ -1,0 +1,90 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "CARDIOTHORACIC SURGERY",
+                "ip_number": "IPSE2526030060",
+                "ward_room": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "doa": "15/11/2025 16:28"
+            },
+            "completed_by": "Samhitha",
+            "task_completed_time": "03-12-2025 08:00"
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR D",
+                "department": "CARDIOTHORACIC SURGERY",
+                "ip_number": "IPSE2526030060",
+                "ward_room": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "doa": "15/11/2025 16:28"
+            },
+            "handing_of_valuables": "None",
+            "assessment": {
+                "orientation_to_patient": "Room, A/C, TV, Nurse call bell, F&B Service",
+                "speech": "Normal",
+                "impairment_disability": "None",
+                "ability_to_eat": "Independent",
+                "ability_to_bath": "Independent",
+                "allergies_adverse_reactions": "None",
+                "medication_reconciliation": "NA",
+                "source_of_previous_medication": "NA",
+                "sleeping_pattern": "Normal",
+                "respiration_breathing_pattern": "Normal",
+                "gastrointestinal_condition": "Normal",
+                "bowel": "Regular",
+                "bladder": "Normal",
+                "skin": "Warm",
+                "pressure_sore": "None"
+            }
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": []
+}

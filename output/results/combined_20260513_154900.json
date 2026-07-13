@@ -1,0 +1,83 @@
+{
+    "legacy_prescriptions": [
+        {
+            "error": "timeout",
+            "date": "19/11/2025"
+        },
+        {
+            "error": "timeout",
+            "date": "19/11/2025"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "19-11-2025"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "04/12/2025"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "19-11-2025"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "19-11-2025"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "20-11-2025"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "21-11-2025"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "21-11-2025"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "date": "22-11-2025"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "dosage": "50mcg"
+        },
+        {
+            "error": "ollama_failed"
+        },
+        {
+            "error": "ollama_failed",
+            "dosage": "100mcg"
+        },
+        {
+            "error": "ollama_failed",
+            "dosage": "50mcg"
+        }
+    ]
+}

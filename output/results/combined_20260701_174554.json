@@ -1,0 +1,284 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025",
+                "operation_diagnosis": "Large VSD/ASD, S/p PA Banding",
+                "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+                "procedure_notes": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch. TV tested, found competent. ASD repaired with a pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025 A 2 years old baby girl was admitted with abdominal distension and not passing stools. USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine; X-ray erect abdomen was done s/o pneumoperitoneum. Paediatric surgeon opinion was taken and baby was taken for exploratory laparotomy with resection of gangrenous bowel and ileostomy was done. In view of clinical deterioration repeat blood culture, serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support. Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline) and bag and tube ventilation followed by maximal ventilatory and inotropic support.",
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "raw_note": [
+                        "BP - 10.9 7480 < 20,000",
+                        "51/43",
+                        "BGS - GNB?",
+                        "OW OY COLISTIN D8",
+                        "by TIGECICURE D8",
+                        "by METRO D2",
+                        "by AMPHORB D6",
+                        "Hypokal",
+                        "K+ 4.3 -> 2.4",
+                        "2/12 3/12",
+                        "On inf 1/2 NS+ 12.5D",
+                        "100ml",
+                        "+10ml KCl",
+                        "20 7ml",
+                        "-> Received K+ correction",
+                        "On Lasix infusion -> @ 0.13 mg/kg/day",
+                        "Hypoglycaic",
+                        "6AM - GRBS -> 2.66",
+                        "12:1-D -> 2.07ml",
+                        "10AM - GRBS -> 1.03",
+                        "GIT - NBM",
+                        "P Dr. Rawly"
+                    ],
+                    "sign": "Dr. Rawly"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [
+        {
+            "date": "19/11/25",
+            "ip_no": "0526030060",
+            "transfusions": [
+                {
+                    "blood_product": "PRBC",
+                    "quantity_volume": "314",
+                    "bag_number": "13155",
+                    "expiry_date": "21/12/25",
+                    "start_time": "10:30 AM",
+                    "stop_time": "12 PM",
+                    "transfusion_reaction": "Min"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "220ml",
+                    "bag_number": "12904",
+                    "expiry_date": "9/12/26",
+                    "start_time": "2 PM",
+                    "stop_time": "2:30 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60ml",
+                    "bag_number": "13249",
+                    "expiry_date": "23/12/25",
+                    "start_time": "3:45 PM",
+                    "stop_time": "4 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "FFP",
+                    "quantity_volume": "194ml",
+                    "bag_number": "13248",
+                    "expiry_date": "13/12/26",
+                    "start_time": "4 PM",
+                    "stop_time": "4:30 PM",
+                    "transfusion_reaction": "NO"
+                },
+                {
+                    "blood_product": "RDP",
+                    "quantity_volume": "60ml",
+                    "bag_number": "15243",
+                    "expiry_date": "23/12/25",
+                    "start_time": "5:45 PM",
+                    "stop_time": "5:20 PM",
+                    "transfusion_reaction": "NO"
+                }
+            ]
+        }
+    ],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl. TAMPULA IKSHANA",
+                "ip_no": "IP62526030060"
+            },
+            "stat_orders": [
+                {
+                    "drug_name": "INS - VITAMIN",
+                    "dose": "1.92mg",
+                    "route": "S/C"
+                },
+                {
+                    "drug_name": "Neb. 31/NS",
+                    "dose": "3L",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "Neb. Lomide",
+                    "dose": "3.63g",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "Neb 31/NS",
+                    "dose": "2ml",
+                    "route": "P/W"
+                },
+                {
+                    "drug_name": "31/NS",
+                    "dose": "2ml",
+                    "route": "P/N"
+                },
+                {
+                    "drug_name": "30m31/NS Neb",
+                    "dose": "3ml",
+                    "route": "P/N"
+                },
+                {
+                    "drug_name": "31/NS Neb",
+                    "dose": "3ml",
+                    "route": "P/N"
+                },
+                {
+                    "date_time": "18/11 010",
+                    "drug_name": "NEB. 3-1. IVS",
+                    "dose": "3ml",
+                    "route": "nb",
+                    "doctor_signature": "Dr. Iah"
+                },
+                {
+                    "date_time": "18/11 010",
+                    "drug_name": "NEB. LEVOLIN",
+                    "dose": "0.64",
+                    "route": "nb",
+                    "doctor_signature": "Dr. Iah"
+                },
+                {
+                    "date_time": "14/11 00",
+                    "drug_name": "ZINCOUT DROPS",
+                    "dose": "1ml",
+                    "route": "po",
+                    "doctor_signature": "Dr. Iah"
+                }
+            ]
+        }
+    ],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE25260300000",
+                "age": "2 Y/o/Female",
+                "sex": "Female",
+                "ward": "12"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "12TC",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "12TC",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "7th OT",
+                    "to_ward": "PICU",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. Sudhindu VCPT"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "01/12/25",
+                    "consultant_name": "Dr. S Avinash Reddy / Dr. Manoj"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

@@ -1,0 +1,55 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "29122025 15:31:16",
+            "hospital": "KIMS HOSPITAL SEC-BAD",
+            "patient_details": {
+                "patient_name": "MRS. LAKSHMI SOMASANI",
+                "ip_no": "IP2526005725",
+                "umr_no": "05 VENKATESA",
+                "doctor_name": "DR. P.M. KULAKARNI"
+            },
+            "measurements": {
+                "rate": "81 bpm",
+                "pr": "130 ms",
+                "qrsd": "84 ms",
+                "qt": "380 / 441 ms",
+                "qtc": "726 / 440 ms"
+            },
+            "axis": {
+                "p": "53 / 42",
+                "qrs": "34 degrees"
+            },
+            "lead_placement": "12 Lead; Standard Placement",
+            "diagnosis": "Sinus rhythm with marked sinus arrhythmia",
+            "interpretation_notes": [
+                "Otherwise normal ECG"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25 mm/sec",
+                "limb_mm_per_mv": "10 mm/mV",
+                "chest_mm_per_mv": "10.0 mm/mV",
+                "filter_hz": "0.04-20 Hz"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

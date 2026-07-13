@@ -1,0 +1,269 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to be in stable condition with no signs of respiratory distress or cyanosis. The patient was found to have a large VSD and ASD with no signs of congestive heart failure. The patient was found to have a large VSD and ASD with no signs of congestive heart failure.",
+                "procedure_notes": "The patient was taken to the operating room for a redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Kshana",
+                "umr_no": "IPK/IPSE2526030080",
+                "ip_no": "MRSE2526055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "30-11-2025 00:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles to increase chest excursions. *Adventitious breath sounds such as wheezes and crackles are an indication of respiratory difficulties. Quick assessment allows for early detection of deterioration or improvement.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "27/11/2025 7:00AM to 28/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "27-11-2025 09:44",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025 12:59",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing. Encourage increased oral intake. Administer antibiotics.",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Kishana",
+                "umr_no": "IPSE2528030300",
+                "ip_no": "MRSE2626035129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "27-11-2025 20:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure. *Assess for correct endotracheal(ET) tube placement through: Observation of a symmetrical rise of both chest sides.Auscultation of bilateral breath sounds.X - ray confirmation.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles. Reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICUBED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "29/11/2025 7:00AM to 30/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "29-11-2025 09:51",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) Related to surgery",
+                    "intervention": "Observe for changes in the level of consciousness. Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. Auscultate the lung for normal or adventitious breath sounds. Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "29-11-2025 15:00",
+                    "assessment": "Risk for infections related to prolonged stay in icu",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "provided position every 2nd hourly followed aseptic techniques To prevent infection.",
+                    "evaluation": "now child better then before"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "29-11-2025 20:00",
+                    "assessment": "Alteration in nutrition less than body requirement related to SURGERY",
+                    "intervention": "Assess the Patient nutritional status Provide small and frequent diet/RT Feeds as per the schedule times Follow the dietician advice",
+                    "rationale": "To maintain adequate nutritional status",
+                    "evaluation": "Adequate nutritional status attained"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24HR Summary (26/11/2025 7:00AM to 27/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 12:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation) related to increased peep",
+                    "intervention": "*Observed for changes in the level of consciousness.\n*Assessed the client's respiratory rate, depth, and pattern, including the use of accessory muscles.\n*Auscultated the lung for normal or adventitious breath sounds.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 13:06",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient\nProvide fowlers position\nFollow the dietician advice Maintain I/O Chart",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 18:29",
+                    "assessment": "Pain related to dsurgery pain 3/12 scored n",
+                    "intervention": "Assesse the pain score as per the pain assessment scale\nProvide comfortable position\nAdminister analgesic as per the advice\nEducate deep breathing exercise",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain 2/10.score"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025 20:00",
+                    "assessment": "Risk for infection related to INVASIVE LINES LIKE CENTRAL LINE ARTERIAL LINE PERIPHERAL LINE",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing\nEncourage increased oral intake\nAdminister antibiotics",
+                    "rationale": "To prevent SSI Helps in wound healing To orentent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "IPSE2528630060",
+                "ip_no": "MRSE2526055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "25-11-2025 00:02",
+                    "assessment": "Pain related to surgical site pain 3/12 scored",
+                    "intervention": "Assess the pain score as per the pain assessment scale Provide comfortable position Administer analgesic as per the advice Educate deep breathing exercise",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain"
+                },
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "25-11-2025 06:27",
+                    "assessment": "Fluid volume deficit related sease condition",
+                    "intervention": "Assess the condition of the patient. Administer antiemetic drug as advised by the consultant. Administer IV Fluids as advised Provide comfortable position. Encourage patient to take more fluids.",
+                    "rationale": "To maintain fluid balance",
+                    "evaluation": "Patient had attained fluid balance"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "IPSE2528030080",
+                "ip_no": "MRSE2626055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "21-11-2025 00:06",
+                    "assessment": "Pain related to surgery pain 4/12 score",
+                    "intervention": "Provide comfortable position Administer analgesic as per the advice Educate deep breathing exercise",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain 3/12 scored in"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

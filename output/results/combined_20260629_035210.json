@@ -1,0 +1,3292 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "death_summary": {
+                "death_declared_on": "04th December 2025",
+                "death_declared_time": "07:24 AM"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025 A 2 years old baby girl was admitted on 26th November 2025 with abdominal distension and not passing stools. On 26th November 2025, reinserted central line under all aseptic conditions. Later baby was shifted to PICU. Baby was continued on mechanical ventilatory support. Baby had abdominal distension not passing stools screening USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine; X-ray erect abdomen was done s/o pneumoperitoneum, paediatric surgeon opinion was taken and baby was taken for exploratory laparotomy with resection of gangrenous bowel and ileostomy was done. In view of clinical deterioration repeat blood culture, serial ABG were sent. Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity. Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support. Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline) and bag and tube ventilation followed by maximal ventilatory and inotropic support. Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 07:24 AM on 4th December 2025."
+        }
+    ],
+    "prescriptions": [
+        {
+            "prescription_number": "1966",
+            "date": "30/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "300mcg",
+            "issued_dosage": "300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "10ml",
+            "route": "(1 AMPULE)"
+        },
+        {
+            "prescription_number": "1964",
+            "date": "26/11/25",
+            "department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "prescribed_dosage": "500mcg",
+            "issued_dosage": "500mcg",
+            "frequency": "1",
+            "route": "AMPULE"
+        }
+    ],
+    "doctor_notes": [
+        {
+            "doctor_notes": [
+                {
+                    "date_time": "18/11/25 10pm",
+                    "raw_note": "cllb Mr. Anil Kumar Jnr & Team\nDL Flu clo PA Banding\nfor large PMVSD, closure & PA closure by\nAC mod,\nAfebrile,\nR-B-AE(+) mild CHF\nC02-CH2(+)\npla - R-Left\nPP-WF, O2T (free slow\n- Wt PD\n- Plan and for surgical wound)"
+                },
+                {
+                    "date_time": "14/12/25 9:45pm",
+                    "dept": "Dept.",
+                    "raw_note": "vals25 closlo m. Amil sir & team\nD - Fluconazole PA bending\npm c VSD for closure & PA absolving.\nAc - mid.\nStemic\nCD - S2 E\nmum\nR.P. BAE E\npla - soft\nPPWY CNT (3200)\n\nAeu\nPlanned for\nmusi cul concerM",
+                    "sign": "Aeu"
+                },
+                {
+                    "date_time": "10/11/25 10:30am",
+                    "dept": "Dept.",
+                    "raw_note": [
+                        "SLB Dr. Anilcumarr & Team",
+                        "SLP PA banding",
+                        "For large PM VSD closure",
+                        "Re PDA/PA",
+                        "Ac Med",
+                        "Afebrile",
+                        "Vitals Stable",
+                        "RJ- SAE-",
+                        "CUI-SW-",
+                        "PLA-WIT",
+                        "PDA-WF, uncorrected",
+                        "Skel",
+                        "- Surgery plan",
+                        "For VSD closure",
+                        "Re PA obstruction"
+                    ],
+                    "sign": "Ael"
+                },
+                {
+                    "date_time": "16/12 8pm",
+                    "raw_note": [
+                        "clB no. Amil & R Turner & Tcun",
+                        "O- Plate q*SPA Banting",
+                        "Large pm V SD",
+                        "Large Post-AD",
+                        "Ac-mod",
+                        "Abdomic stable",
+                        "PLA - soft",
+                        "PD-WF / CRT (32)",
+                        "PS-BA-E +",
+                        "W-SW +",
+                        "plan for surgical repair"
+                    ]
+                },
+                {
+                    "raw_note": "Date,\ngmy2052000\nCASEHANOOVERTAKENEROMRNSHIMA\nSASEMENTRICULAR SERTALDERECT PULMONARYARTERY SANDING\nSURGERYNENTRICULARSEPTAL DEFECTCLOSURE-PULMONARYARTERYRESANDING\nASSESSTHEGENERAL CONQTONOFTHE BABY\nBAEYWAS.SEMICOUNICOUS\nBYWAS VENTILATORSUPPORT\nVOVVODE\n250\nT65\nRATE\nPAX\nACCESS\nCENTRALLINE\nARTERIALLINE\nRERPHERAUINE\nETTUBESUNCUFFEOKEPTIN ORALLY\nNOTROPESSUPPORT\nINJADRENAUNE2MHRONFLOW\nMDOBUTAMINEMHRONFLOW\nCACMRFLOW\nNTANHRONFLOW\nNORADRENALINEMLHONFLOW\nN HEPARNOGMHRONFLOW\nRIASMLHRONFLOW\nMONTEREOTHEVITALSAND RECOREDPOST OPAERTIVECAROIAG THEROLOCHART\nPERIRHERAL LINEELOSHED\nEDSOMENDHOURLY\n60252200\nMONTEREDTHEVITALSANDRECORED.POSTOPAERTIVECARDIACTHEROICCHART\nADIMISTRATIONTHEMEDIGATION'ASPER OOCTORORDER\nTABASPIROLATONEG2SMGIGIVEN\nEROPENMZQMIVEN\nWPIGIEN\nAGG.SENTOANLAB.\nREPORTCOLLOTEO\nProgrestDcmtd ynaan272025.00.00\n12AM\nMONITEREDTHEOITALS ANDRECOREOPOST OPAERTIVE GARDIACTHEROIC.CHART\nADIMISTRATIONTHEMEDICATIONASPERDOGTORORDER\nPARACETOMALIVGIVEN\nORESCRECKED\nRTFEEDSOMLGINEN"
+                },
+                {
+                    "raw_note": "Oate\nam\nMONITEREDTHEVITALSAND'RECOREDPOSTOPERTIVECARDACT\nTHEROICCHART\nFTOS SUCTIONDONE\nRPOSITIONCHECKEO\nEEOSOGIVEN\nPOSIION.CHANGED.RICHTLATERALPOSTION\nAM\nMONTEREOTHEVITALSANDRECOREO POSTOPAERTIVE CARDIACTHEROICCHARE\nPOSTONCHANGEDLEFTLATERALPSOTION\nBACKMASSAGEWASGIVEN\nRTPOSTONCHECKEO\nRTFEEDSOMIVEN\n(CBC.SENTONLAB)\nUREACREATINESENT ONAB"
+                },
+                {
+                    "raw_note": "Date\nnn1202520:0\nCASEHANDOVERTAKENFRONRNVAYA\nCASEVENTRICULAR SEPTALDEEECT-PULMONARYARTERXBANDING\nSURGERYVENTICUCAR SEPTALDERECPULMONARXARTERYREBANDING\nASSESSTHEGENERAUCONDTONOFTHEBABY\nBASYWAS SEMICOUNICOUS\nBABYWASENTIATOR SUPPORT\nVCMODEF0250\nSSAL,\nAGCESS\nCENTRALLINE\nARTERIALUNE\nPERIPHERALLINE\nFOLEYSCATHER\nETTUOESUNCUFFED\nINOTROPESSUPPORT\nNJORENALNE2MLHRONFLON\nCAECIUMMHRONFLOW\nDOBUTAMINELHRONFLOW\nNUNORADRENALINEMRRONELON\nHEARNMLRONLOW\nENTANAMLHRONLOW\nRUSEMDEQMHRQNFLOW\nMHRONFLOW\nMONITEREDTHEVITALSANDRECORED.POSTOPAERTIVECAROIACTHEROICCHART\nCHILOHANGFULLBODYSnEFNESS\nO.P\nMONITEREOTHEVTALSANDRECORED POST OPAERTIVSCARDIAG THEROIC CHART\nAOIMISTRATIONTHEMEDICATIONAS.PERDOCTORORDER\nRTPOTIONCHECKEO\nRTFEEDSMLGEN\nABSPIROLAGTONEGSMGINRTGIVEN\nMEROPENUM2OOMGGIVEN\nOOGGVEN\nTIGECYGLINE'SMGIVGIVEN\nPOSTIONCHANGEDRIGHTLATERAL POSITION\nMGSOS DREESINGDONELEGSANOHAND"
+                },
+                {
+                    "raw_note": "Dafe\nProgrsNoDyA2820250000\nMONITEREDTHEVITALSANDRECOREOPOSTOPAERTVE CARDACTHEROICCHARI\nCHIDHAVING FULLSODYSTIFENESS\nSWELLING.OVERLIMSS\nMXERCISEDOING\nMEGNESIUMSALT+GLYCERINE ORESSINGAEPUEDASADVISEDBYDOGTOR\nLUISHDISCOLORATIONOVERLMES\nMOTIONNOTEASSES\nRTPOSITIONCHECKED\nFEEDSGIVEN\nAOMINSTEREOTHEMEDICATIONASPER THEORUGCHART\nN.PARACETAOLSMG.\ngtentyjn26-202\nMONITEREDTRBVITALSANDRECOREOPOSTOPERATIVECARDIACTHEROICCHART\nADMISTRATION THEMEOICATIONASRERDOCTORORDER,\nM.COLISTIANIVGIVEN\nNPARACETOMALVIGINVEN\nGROS.CHECKED\nPOSITION.CHANGED\nRTROSITIONCHEGKEO\nRTEEDS2MGIVEN\nMASSAGEDONS\nMEXECISES.DONE\nProgan120250200\nMONITEREDTHEVITALSANDRECOREDPOSTOPERTIVECAROIACTHEROIGCHART\nTOSSUCTIONDONE\nRPOSITIONCHECKED\nRTFEEDS/MLGIVEN\nMXECISESDONE\nGSOAPPIEDTHEHANDANDLEG\nProgNDocumenyanja n2050\nAAM\nMONITEREOTHEITALSAND RECORED\nCBCSENTONLA\nAGSENTONTAE\nPOSONCHANGEQ\nLMSEXCRISESIOONE"
+                },
+                {
+                    "raw_note": "Daito\nPrgrmyan020\nPM\nCASEHANDOVERTAKENFROMENRNAARTH\nGXSEVENUGULARSEPTALDEFECTCULMONARYARTERY BANDING\nSURGERYVENTCULAR SEPTALDEFECT CLOSURE PULMONARYARTERY RULMONARY REBANDING,\nA$SESSTHEGENERALGONDITIONOFTHEABY\nEABYWASSEMICOUNICOUS!\nBASYWASVENTILATOR SUPPORT\nVOWMODE\n0258\nRATEZ\nPEEPS\nAX\nLOCESS\nCENTRALLIND\nARTERIALLNE\nEQLEYSCATHER\nEFTUBESUNICUFRED\nNOTROPES SUPPORT\nNADRENALINEMLHRONFLOW\nNCAEUMMLHRONFLOW\nDOUTAMINEMLHRON.FLOW\nNJNORADRENALINEAMLHRONFLOW\nHEPARINLRRONLOW\nAAHRONFLOW\nERUSEDEMLHRONFLOW\nAMNMRONLOW\nEMLRONFLOW\nMONTEREDTHETALSANO RECOREOPOSTOPAERTIVECRADIACTHEROIC CHART\nCHILDFUL.BODYSTIFENESS\nSWELLING OVERLINBS\nBLUISHDISCOLOURATIONOVERLIMES\nr2200\nMONTEREDTHE:VITALSANO RECOREOPOSTOPAERTIVECARQIACTHEROICCHART\nPOSITIONCHANGED\nREPOSITIONCHECKED\nBTEEDSMGVEN\nABASPROLACTONEINRTGIVEN\nMAGENESIUMSALU GLYCERINEORESSING PONE\nLEXERCISEDONE\nADMISTRATIONTHEMEOICATIONASPERDUCTORORDER\nNUTEGYCLNEGVGEN\nEROPENUVGIVEN"
+                },
+                {
+                    "raw_note": "Dato\nProscmnynj29-120250000\n::\nMONITEREOTHEVITALSANDRECOREO POST OPAERTIVECARD!ACTHEROIC CHART\nRTROSTION.CHAECKED,\nREEDSMGIVEN\nLMBEXERCISEDONE\nADNISTRATIONTHEMEDICATIONASPER DOCTOR ORDER\nTABMETOLACAZONERTGIVEN\nINACOLISTIANIV.GIVEN\nNOPARACTOMALVGIVEN\nGRASLOWNFORM DRTEJASIR\nKOOEXROSESZOML BOWELSGIVEN.\nPogNmeann29120250200\n2AM\nMONITEREOTREVITALSANDRECOREOFOSTOPARTIVECRADIACTHEROICCHART\nEFOSSUCTIONDONE\nARG.SENTONALE\nREPORT.COULCTED\nGROSCHECKEO\nyan2026 0400\nAAM\nMONITERED THEVITACSANORECOREDPOSTOPAERTIVE CAROIACTHEROICCHART\nPOSITIONCHANGEO\nRTPOSITIONCHECKED\nRFEEDSMLGIVEN\nCBCSENTONLAS\nEXECISES.DONE\nMAGNGSIOMSALT-GLYCERINEDRESSING\nFULL.BODYSTIFFNESS\nGRBSCKECKEO"
+                },
+                {
+                    "raw_note": "12\nDate\nyn026\nHANDOVERNOTES\nCASEHAND.OVERTAKENFROMENRNVANAUA\nCASEYENTICULAR SEATALOEFECTFULMONARXARTERY BANDING\nSURGERYVENTICULAR SEPTAL DEFECTCLOSURE PULWONARYARTERXPUEMONARY REOANDING DONE\nASSESSEOTHECENERAL CONDIUIONOKTHEBASY\nTODAYOTHPOD\nBABYWAS SEMICOUNICOUS\nPABYWASVENTICATORSUPPORT\nF0259\nRATE2\nAX\nCCESSEO\nCENTRANERTUGULAR\nARTERIAL NELTFEMORAL\nFOLEYSCATHER\nETTUBESUNICUFFEOORALL INSITU\nEEDYMORKERT ORALLY\nNOTROPES.SUPPORT\nADRENALINEMLHR ONFLOW\nCALCUKMLRONELOW\nNDOUTAMNEMHRONFLOW\nNNORADRENALINEO.SMLHRONFLOW\nNUHEPARINOMLHROVELOW\nNFENTANYAML-HRONFLOW\nRSEMDEAHRONFLOW\nNOUNSMRONFLOW\nOMLRONFOW\nMONITEREDTHEVITALSANDRECOREDPOSTOPAERTIVECRADIACTHEROICCHART\nSWELUNGOVERIS\nBEUISKDISCOLOURATIONOVER LIMBSANDHAND\nTABALOACTONEGIVENJNRT625MG\ngrmn202\nOAM\nMONTOREDTHEVITALSRECORDEDONPOSTORERATIVE CAROIOTHORACICCHAR)\nGRESCHECKED\n1 :\nALUESLOW\nNCREASEDDEXTROSE2MUHR\nROSTONGHECKED\nMILKGIVENTHROUGHRTMLWITH PROTENPOWDER\n.-..\nN.COLISTING2SIO\n......\nNTIGECYCLINE GVENOMG\nABSENTTOA\nRERORTSCOLLECTEDNAGARAZANSRADVISEO ONE MORERCL CORRECTION GIVENTSMIOVERONE HOUR"
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [
+        {
+            "progress_notes": [
+                {
+                    "notes": [
+                        "WAITNG FOR SURGERY",
+                        "NO FEVEASPIKES",
+                        "CHILDISSLEEPINGWELC."
+                    ]
+                }
+            ]
+        },
+        {
+            "progress_notes": [
+                {
+                    "notes": [
+                        "Date",
+                        "ProgNDcm1dn2025040",
+                        "MONITOREDVITALSANDRECORDEOJNPOSTOPERATIVECARDIOTHORACICCHART",
+                        "MEASURED.DRAINS",
+                        "MEASUREOURNE QUTPUT",
+                        "CHESTCHYSIOGIVEN",
+                        ".\".."
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2528055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "03/12/2025 7:00AM to 04/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 08:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 12:00",
+                    "assessment": "Risk for fall related to NOT KEEPING SIDE RAILS",
+                    "intervention": "Assess the patient physical and mental status and modified fall risk assessment. Educate the patient and family for prevention of fall/injury Orient the patient on room facility and nurse call bell",
+                    "rationale": "To prevent fall",
+                    "evaluation": "Patient is prevented from fall"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526030050",
+                "ip_no": "IP#IPSE2526030050"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "03-12-2025 22:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure. *Assess the ventilator settings and alarm system every hour. *Maintain client in a High-Fowler's position as tolerated. Frequently check the position.",
+                    "rationale": "*Increasing Paco2 and decreasing PaO2 indicates respiratory failure. If the client's condition begins to fail, the respiratory rate and depth decreases and Paco2 begin to rise. *Assessment ensures that settings are accurate and alarms are functional. *Correct ET tube placement is important for effective mechanical ventilation. *Assessment ensures that settings are accurate and alarms are functional.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "04-12-2025 00:17",
+                    "assessment": "Risk for infections relate to invasive lines and colostomy site",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "02/12/2025 7:00AM to 03/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "02-12-2025 08:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to desaturation",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles to increase chest excursions. *Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "02-12-2025 12:00",
+                    "assessment": "Risk for altered skin integrity related to prolonged bed stay",
+                    "intervention": "Assess the patient with braden scale and categorise the risk Follow the preventive bundle Change position 2nd hrfy and back care",
+                    "evaluation": "Normal skin integrity is maintained"
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "02-12-2025 22:14",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "03-12-2025 06:00",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing. Encourage increased oral intake Administer antibiotics",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "01/12/2025 7:00AM to 02/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "01-12-2025 08:00",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "01-12-2025 12:00",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient Provide fowlers position Follow the dietician advice Maintain I/O Chart",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                },
+                {
+                    "documented_by": "Jayalakshmi",
+                    "documented_on": "01-12-2025 21:04",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation) related to surgery",
+                    "intervention": "*Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Observe for changes in the level of consciousness. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Jayalakshmi",
+                    "documented_on": "02-12-2025 03:23",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing Encourage increased oral intake Administer antibiotics",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "30/11/2025 7:00AM to 01/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "30-11-2025 09:00",
+                    "assessment": "Risk for infections related to SURGERY AND INVASIVE LINES",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "30-11-2025 20:17",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "01-12-2025 01:24",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient. Provide fowlers position. Follow the dietician advice. Maintain I/O Chart.",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICUBED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "29/11/2025 7:00AM to 30/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "29-11-2025 09:51",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) Related to surgery",
+                    "intervention": "Observe for changes in the level of consciousness. Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. Auscultate the lung for normal or adventitious breath sounds. Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "29-11-2025 15:00",
+                    "assessment": "Risk for infections related to prolonged stay in icu",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "provided position every 2nd hourly followed aseptic techniques To prevent infection.",
+                    "evaluation": "now child better then before"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "29-11-2025 20:00",
+                    "assessment": "Alteration in nutrition less than body requirement related to SURGERY",
+                    "intervention": "Assess the Patient nutritional status Provide small and frequent diet/RT Feeds as per the schedule times Follow the dietician advice",
+                    "rationale": "To maintain adequate nutritional status",
+                    "evaluation": "Adequate nutritional status attained"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Kshana",
+                "umr_no": "IPK/IPSE2526030080",
+                "ip_no": "MRSE2526055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "30-11-2025 00:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles to increase chest excursions. *Adventitious breath sounds such as wheezes and crackles are an indication of respiratory difficulties. Quick assessment allows for early detection of deterioration or improvement.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "27/11/2025 7:00AM to 28/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "27-11-2025 09:44",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025 12:59",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing. Encourage increased oral intake. Administer antibiotics.",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Kishana",
+                "umr_no": "IPSE2528030300",
+                "ip_no": "MRSE2626035129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "27-11-2025 20:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure. *Assess for correct endotracheal(ET) tube placement through: Observation of a symmetrical rise of both chest sides.Auscultation of bilateral breath sounds.X - ray confirmation.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles. Reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24HR Summary (26/11/2025 7:00AM to 27/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 12:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) related to increased peep",
+                    "intervention": "*Observed for changes in the level of consciousness.\n*Assessed the client's respiratory rate, depth, and pattern, including the use of accessory muscles.\n*Auscultated the lung for normal or adventitious breath sounds.",
+                    "rationale": "Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 13:06",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient\nProvide fowlers position\nFollow the dietician advice Maintain I/O Chart",
+                    "evaluation": "Patient is free from risk of aspiration"
+                },
+                {
+                    "documented_by": "Shima",
+                    "documented_on": "26-11-2025 18:29",
+                    "assessment": "Pain related to dsurgery pain 3/12 scored n",
+                    "intervention": "Assesse the pain score as per the pain assessment scale\nProvide comfortable position\nAdminister analgesic as per the advice\nEducate deep breathing exercise",
+                    "evaluation": "Patient got relieved from pain 2/10.score"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025 20:00",
+                    "assessment": "Risk for infection related to INVASIVE LINES LIKE CENTRAL LINE ARTERIAL LINE PERIPHERAL LINE",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing\nEncourage increased oral intake\nAdminister antibiotics",
+                    "rationale": "To prevent SSI Helps in wound healing To orentent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/IPCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "25/11/2025 7:00AM to 26/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Vijayalakshmi",
+                    "documented_on": "25-11-2025 09:30",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Observe for changes in the level of consciousness. * Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Vijayalakshmi",
+                    "documented_on": "25-11-2025 16:31",
+                    "assessment": "Risk for aspiration related to Ryles tube feed",
+                    "intervention": "Assess the position of Ryles tube and patient. Provide fowlers position Follow the dietician advice Maintain I/O Chart",
+                    "rationale": "To prevent risk of aspiration",
+                    "evaluation": "Patient is free from risk of aspiration"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "25-11-2025 20:00",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "26-11-2025 00:00",
+                    "assessment": "Alteration in nutrition less than body requirement related to SURGERY",
+                    "intervention": "Assess the Patient nutritional status Provide small and frequent diet/RT Feeds as per the schedule times Follow the dietician advice",
+                    "rationale": "To maintain adequate nutritional status",
+                    "evaluation": "Adequate nutritional status attained"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WINGPCTICUIBED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (24/11/2025 7:00AM to 25/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "24-11-2025 07:23",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "24-11-2025 08:00",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration. Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "24-11-2025 12:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated.",
+                    "rationale": "*Changes in the respiratory rate and rhythm are early signs of possible respiratory distress. As moving air in and out of the lungs becomes more difficult, the breathing pattern changes to include the use of accessory muscles to increase chest excursions. *Adventitious breath sounds such as wheezes and crackles are an indication of respiratory difficulties. Quick assessment allows for early detection of deterioration or improvement.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "IPSE2528630060",
+                "ip_no": "MRSE2526055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "25-11-2025 00:02",
+                    "assessment": "Pain related to surgical site pain 3/12 scored",
+                    "intervention": "Assess the pain score as per the pain assessment scale Provide comfortable position Administer analgesic as per the advice Educate deep breathing exercise",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain"
+                },
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "25-11-2025 06:27",
+                    "assessment": "Fluid volume deficit related sease condition",
+                    "intervention": "Assess the condition of the patient. Administer antiemetic drug as advised by the consultant. Administer IV Fluids as advised Provide comfortable position. Encourage patient to take more fluids.",
+                    "rationale": "To maintain fluid balance",
+                    "evaluation": "Patient had attained fluid balance"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (23/11/2025 7:00AM to 24/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Denesh Moorthi",
+                    "documented_on": "23-11-2025 11:04",
+                    "assessment": "Risk for infections related to DRAIN SITE",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain the patient for procedures with aseptic technique. Administer medications as advised by the consultant. aim hydration",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Indhuga",
+                    "documented_on": "24-11-2025 00:00",
+                    "assessment": "Pain related to surgery",
+                    "intervention": "Assess the pain score as per the pain assessment scale. Administer analgesic as per the advice. Provide comfortable position",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WINGPCTICUBED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (22/11/2025 7:00AM to 23/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025 07:31",
+                    "assessment": "Pain related to SURGERY",
+                    "intervention": "Assess the pain score as per the pain assessment scale Administer analgesic as per the advice Provide comfortable position",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025 08:00",
+                    "assessment": "Risk for infections related to INVASIVE LINES LIKE CENTRAL LINE ARTERIAL LINE ICD DRAINS",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Provide protein rich diet. Administer medications as advised by the consultant",
+                    "rationale": "To prevent infection",
+                    "evaluation": "Protected patient from getting infection"
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "22-11-2025 12:00",
+                    "assessment": "Alteration in nutrition less than body requirement related to SURGERY",
+                    "intervention": "Assess the Patient nutritional status Provide small and frequent dieuRT Feeds as per the schedule times Follow the dietician advice",
+                    "rationale": "To maintain adequate nutritional status",
+                    "evaluation": "Adequate nutritional status attained"
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "23-11-2025 00:01",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant",
+                    "rationale": "To prevent infection",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "21/11/2025 7:00AM to 22/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "21-11-2025 09:31",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "21-11-2025 12:17",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing Encourage increased oral intake Administer antibiotics",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                },
+                {
+                    "documented_by": "Indhuja",
+                    "documented_on": "22-11-2025 06:45",
+                    "assessment": "Risk for infections related to SURGERY",
+                    "intervention": "Assess the skin condition of the patient. Handle the patient for procedures with aseptic technique.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (18/11/2025 7:00AM to 19/11/2025 7:00AM) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025 07:49",
+                    "assessment": "Risk for infections related to disease condition",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "umr_no": "MRSE2526055129",
+                "department": "B3 7TH PAEDIATRIC CTICU WING",
+                "ip_no": "IPSE2526030060"
+            }
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 13:13",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.47",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "29",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "low"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "low"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "unit": "mmol/L",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "low"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABG)",
+                    "date_time": "19-11-2025 14:18",
+                    "parameters": [
+                        {
+                            "name": "PH",
+                            "result": "7.48",
+                            "normal_range": "7.350 - 7.450",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "25",
+                            "unit": "mmHg",
+                            "normal_range": "32.0 - 45.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "227",
+                            "unit": "mmHg",
+                            "normal_range": "75.0 - 100.0 mmHg",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CNA+",
+                            "result": "137",
+                            "unit": "mmol/L",
+                            "normal_range": "134.0 - 146.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CK+",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.5 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCL",
+                            "result": "96",
+                            "unit": "mmol/L",
+                            "normal_range": "96 - 108 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CCA++",
+                            "result": "0.73",
+                            "unit": "mmol/L",
+                            "normal_range": "1.15 - 1.32 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CLAC",
+                            "result": "1.7",
+                            "unit": "mmol/L",
+                            "normal_range": "0.5 - 1.6 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CGLU",
+                            "result": "4.8",
+                            "unit": "mmol/L",
+                            "normal_range": "3.9 - 6.1 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SO2",
+                            "result": "100",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCTC",
+                            "result": "33",
+                            "unit": "%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FO2HBE",
+                            "result": "%",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "FCOHb",
+                            "result": "0.75",
+                            "unit": "mmol/L",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P.ST)C",
+                            "result": "23.6",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CHCO3(P)C",
+                            "result": "21.1",
+                            "unit": "mmol/L",
+                            "normal_range": "22.0 - 28.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CTCO2(B)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTCO2(P)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CTO2E",
+                            "result": "Vol%",
+                            "unit": "Vol%",
+                            "normal_range": "-",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CH+C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CH+(T)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "THBC",
+                            "result": "10.2",
+                            "unit": "g/dL",
+                            "normal_range": "13.5 - 18.0 g/dL",
+                            "status": "low"
+                        },
+                        {
+                            "name": "BE(B)",
+                            "result": "-1.8",
+                            "unit": "mmol/L",
+                            "normal_range": "-2.0 - 3.0 mmol/L",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "CBASE(B.OX)C",
+                            "result": "null",
+                            "unit": "-",
+                            "normal_range": "-"
+                        },
+                        {
+                            "name": "CBASE(ECF.OX)C",
+                            "result": "-2.6",
+                            "unit": "-",
+                            "normal_range": "-",
+                            "status": "low"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula Iksia",
+                "umr_no": "IP2526030060",
+                "ip_no": "IP2526030060"
+            },
+            "grbs_readings": [
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "00:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10%EXTROSE GIVEN",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Samhitha",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "02:30",
+                    "grbs_value": "51",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Nagarajan.R",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10%EXTROSE GIVEN IV",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Samhitha",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "06:00",
+                    "grbs_value": "84",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Nagarajan.R",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Samhitha",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "09:16",
+                    "grbs_value": "208",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "09:16",
+                    "grbs_value": "208",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "10:00",
+                    "grbs_value": "39",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10 D dextro given",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "11:00",
+                    "grbs_value": "105",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "11:00",
+                    "grbs_value": "105",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "12:00",
+                    "grbs_value": "30",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10 D DEXTROUS GIVEN",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "14:00",
+                    "grbs_value": "80",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "14:00",
+                    "grbs_value": "80",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "16:00",
+                    "grbs_value": "91",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "negative",
+                    "ketones": "NA",
+                    "remarks": "25%D 12ML GIVEN BOLUS",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "16:00",
+                    "grbs_value": "91",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "negative",
+                    "remarks": "25%D 12ML GIVEN BOLUS",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "17:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "17:00",
+                    "grbs_value": "65",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "19:00",
+                    "grbs_value": "83",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "RESTARTED 25%D INFUSION",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "19:00",
+                    "grbs_value": "83",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "RESTARTED 25%D INFUSION",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "19:27",
+                    "grbs_value": "52",
+                    "diet": "NG Feed",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10 PERCENT DEXTROSE BOLUS",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Aarthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "19:58",
+                    "grbs_value": "151",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Aarthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "20:01",
+                    "grbs_value": "54",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "20:01",
+                    "grbs_value": "54",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "14",
+                    "date": "21-11-2025",
+                    "time": "23:51",
+                    "grbs_value": "90",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Dextrose given",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "21-11-2025",
+                    "time": "23:51",
+                    "grbs_value": "90",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Dextrose given",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "SARASWATHI",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "22-11-2025",
+                    "time": "07:41",
+                    "grbs_value": "132",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "07:41",
+                    "grbs_value": "11",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "08:04",
+                    "grbs_value": "456",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "25 D STOPED",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "08:04",
+                    "grbs_value": "139",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "09:18",
+                    "grbs_value": "039",
+                    "diet": "",
+                    "meal_status": "",
+                    "informed_to": "",
+                    "urine_sugar": "",
+                    "ketones": "",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "Nutritional Reassessment Form",
+                    "administered_by": "No data",
+                    "submitted_by": "Tanaya",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "13:30",
+                    "grbs_value": "10",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Denesh Moorthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "16:00",
+                    "grbs_value": "98",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "16:00",
+                    "grbs_value": "91",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILLL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Denesh Moorthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "12",
+                    "date": "23-11-2025",
+                    "time": "19:00",
+                    "grbs_value": "289",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "07:27",
+                    "grbs_value": "64",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "07:27",
+                    "grbs_value": "114",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "07:28",
+                    "grbs_value": "70",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "07:29",
+                    "grbs_value": "75",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "IVF DNS CHANGED",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "13:30",
+                    "grbs_value": "10",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Denesh Moorthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "16:47",
+                    "grbs_value": "307",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILLL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Denesh Moorthi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "11",
+                    "date": "24-11-2025",
+                    "time": "22:19",
+                    "grbs_value": "114",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Indhija",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "10:00",
+                    "grbs_value": "320",
+                    "diet": "Liquid Fasting Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "KEPTED 12 NS",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "10:00",
+                    "grbs_value": "103",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "13:00",
+                    "grbs_value": "263",
+                    "diet": "Liquid Fasting Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "15:00",
+                    "grbs_value": "96",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "16:00",
+                    "grbs_value": "205",
+                    "diet": "Liquid Fasting Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "10",
+                    "date": "25-11-2025",
+                    "time": "18:00",
+                    "grbs_value": "135",
+                    "diet": "NBM Random Diet",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:00",
+                    "grbs_value": "118",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:04",
+                    "grbs_value": "110",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:08",
+                    "grbs_value": "23",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:10",
+                    "grbs_value": "241",
+                    "diet": "Liquid Random Diet",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:17",
+                    "grbs_value": "270",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:22",
+                    "grbs_value": "272",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:23",
+                    "grbs_value": "273",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:26",
+                    "grbs_value": "276",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:28",
+                    "grbs_value": "277",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:30",
+                    "grbs_value": "280",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:32",
+                    "grbs_value": "282",
+                    "diet": "Clear",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NILL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vansaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "29-11-2025",
+                    "time": "07:34",
+                    "grbs_value": "2",
+                    "diet": "",
+                    "meal_status": "",
+                    "informed_to": "",
+                    "urine_sugar": "",
+                    "ketones": "",
+                    "remarks": "",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "",
+                    "submitted_by": "",
+                    "source": ""
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "02:00",
+                    "grbs_value": "123",
+                    "diet": "Clear Liquid Diet",
+                    "meal_status": "Clear",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "05:00",
+                    "grbs_value": "186",
+                    "diet": "Clear Liquid Diet",
+                    "meal_status": "Clear",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "11:00",
+                    "grbs_value": "199",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "12:57",
+                    "grbs_value": "186",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vijaya",
+                    "source": "Nutritional Reassessment Form"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "00:00",
+                    "grbs_value": "117",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "01:30",
+                    "grbs_value": "167",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "04:00",
+                    "grbs_value": "200",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "07:00",
+                    "grbs_value": "208",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "13:04",
+                    "grbs_value": "80",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "16:00",
+                    "grbs_value": "180",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "22:00",
+                    "grbs_value": "28",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10%D BOLUS GIVEN 15 ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "00:00",
+                    "grbs_value": "103",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "nil",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Samhitha",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "02:00",
+                    "grbs_value": "192",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "06:00",
+                    "grbs_value": "266",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "25%d 1ml/hr going on flow",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "13:00",
+                    "grbs_value": "71",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Shima",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "16:30",
+                    "grbs_value": "143",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "Shima",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "22:00",
+                    "grbs_value": "179",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "03:00",
+                    "grbs_value": "66",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Increased 25%",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "09:00",
+                    "grbs_value": "45",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "16:45",
+                    "grbs_value": "54",
+                    "diet": "NBM",
+                    "meal_status": "Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "21:00",
+                    "grbs_value": "140",
+                    "diet": "NBM",
+                    "meal_status": "Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "negative",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "medication_advice": "",
+                    "instruction": "",
+                    "administered_by": "No data",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                }
+            ],
+            "total_readings": 78
+        }
+    ],
+    "preanesthetic_evaluations": [
+        {
+            "patient_details": {
+                "patient_name": "Tampula Ikhana",
+                "age_gender": "2y/F",
+                "diagnosis": "PA Banding for Large PMVSD & Large PDA ASD"
+            },
+            "asa_grade": "IV",
+            "general_information": {
+                "build": "1 Pool",
+                "weight": "64 kgs",
+                "smoking": "No",
+                "alcohol": "No"
+            },
+            "comorbidities": {
+                "dyspnoea": "Hypothyroid",
+                "hypothyroid": "Yes"
+            },
+            "previous_anaes_experience": "PA Banding (2023)",
+            "cvs": {
+                "pr": "120",
+                "pp": "Wolff",
+                "heart_sounds": "S1 S2",
+                "cyanosis": "Yes",
+                "clubbing": "No"
+            },
+            "respiration": {
+                "cough_uri": "No",
+                "expectoration": "No",
+                "trachea": "NAD",
+                "lungs": "NAD"
+            },
+            "cns": {
+                "level_of_consciousness": "Clear",
+                "seizures": "NAD"
+            },
+            "musculo_skeletal": {
+                "neck_movements": "NAD",
+                "teeth": "NAD"
+            },
+            "investigations": {
+                "blood_group": "AB",
+                "rh_type": "+ve",
+                "hb": "17.1",
+                "tlc": "12,240",
+                "pcv": "52",
+                "platelets": "2.31",
+                "pt": "14.0",
+                "inr": "1.15",
+                "bs": "-85",
+                "bu": "-47",
+                "s_creatinine": "0.23",
+                "s_electrolytes": "141/5.1/106",
+                "tsh": "6.39",
+                "ft4": "9.84",
+                "crp": "0.1",
+                "serology": "NR"
+            },
+            "special_investigations": {
+                "ekg": "NSR 112, RVH",
+                "cxr": "Bilateral lung fields clear, Pancy WBC 15",
+                "echo": "Tight PA Band",
+                "cath_angio": "Large PM Malaligned VSD, Post ASD & Bidirectional Shunt"
+            },
+            "advice": [
+                "Case accepted, ASA IV",
+                "NBM 8hrs priority",
+                "Shift to OT on call",
+                "Arrange adequate blood products",
+                "Informed Consent"
+            ],
+            "remarks_problems": "Delayed Metabolism",
+            "anaesthetist_name": "Krishna Institute",
+            "date": "15/03/23"
+        }
+    ],
+    "cardio_pulmonary_rehab": [
+        {
+            "patient_details": {
+                "patient_name": "Babyytrh T. Prshang",
+                "age": "2u",
+                "sex": "fem",
+                "umr_no": "25260 53129",
+                "ip_no": "25260 30060",
+                "diagnosis": "CHD: VSP+Rebanding of PA"
+            },
+            "sessions": [
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "2nd POD",
+                    "lines_in": "9 am",
+                    "pre_vitals": {
+                        "bp": "93/59",
+                        "hr": "150 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "110/64",
+                        "hr": "184 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibration given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "2nd POD",
+                    "lines_in": "3 pm",
+                    "pre_vitals": {
+                        "bp": "13/63",
+                        "hr": "145 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "100/64",
+                        "hr": "174 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "4th POD",
+                    "lines_in": "8:30 am",
+                    "pre_vitals": {
+                        "bp": "16/52",
+                        "hr": "140 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "118/62",
+                        "hr": "138 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "4th POD",
+                    "lines_in": "3 pm",
+                    "pre_vitals": {
+                        "bp": "15/4",
+                        "hr": "138 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "80/55",
+                        "hr": "164 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory in ble side lying position",
+                        "Suction done",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                }
+            ]
+        }
+    ],
+    "family_counselling": [
+        {
+            "counselling_entries": [
+                {
+                    "date": "18/11/25",
+                    "time": "@6pm",
+                    "information_provided": "3/1 NS web: Zincovit drops",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "19/11/25",
+                    "information_provided": "Parents came to ICU visited the mother baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "20/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "21/11/25",
+                    "information_provided": "Parents visited the child",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "22/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "23/11/25",
+                    "information_provided": "Parents visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "24/11/25",
+                    "information_provided": "Parents visited the baby in ICU",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl, TAMPULA IKSHANA",
+                "ward": "Pow",
+                "ip_no": "IPS26260060"
+            },
+            "counselling_entries": [
+                {
+                    "date": "27/11",
+                    "time": "11AM",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "28/11",
+                    "time": "4PM",
+                    "information_provided": "Mother's father visited the child",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "29/11",
+                    "time": "11AM",
+                    "information_provided": "Mother came and visited the child in ICU",
+                    "to_whom": "Mother Anil",
+                    "patient_attendant_name": "Anil",
+                    "counselor_name": "Vijay"
+                },
+                {
+                    "date": "30/11",
+                    "time": "11:30 AM",
+                    "information_provided": "Father came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Indu"
+                },
+                {
+                    "date": "1/12/20",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Indu"
+                },
+                {
+                    "date": "2/12/20",
+                    "information_provided": "Parents came and visited the child in ICU",
+                    "to_whom": "Father Rajab",
+                    "patient_attendant_name": "Rajab",
+                    "counselor_name": "Indu"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "02-DEC-25 12:29:04 PM",
+            "measurements": {
+                "rate": "143",
+                "pr": "123",
+                "qrsd": "124",
+                "qt": "329",
+                "qtc": "508"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "144",
+                "t": "-34"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "No further analysis is attempted as the patient is assumed to be 50 years old for the purpose of ECG interpretation",
+                "Missing lead(s): V1, V2, V3, V4, V5, V6",
+                "Not enough leads could be measured"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "2.5",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "date_time": "24-11-2025 09:00"
+        }
+    ],
+    "surgical_safety_checklists": [
+        {
+            "date": "19/10/23",
+            "sign_in": {
+                "time": "09:00",
+                "patient_confirmed_identity": "Yes",
+                "patient_confirmed_site": "Yes",
+                "patient_confirmed_procedure": "Yes",
+                "patient_confirmed_consent": "Yes",
+                "surgeon_confirmed_marking": "Yes",
+                "anaesthetist_confirmed_completeness": "Yes",
+                "anaesthetist_confirmed_pulse_oximeter": "Yes",
+                "anaesthetist_confirmed_following": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_aspiration_risk": "No",
+                "risk_of_blood_loss": "No",
+                "diathermy_pad_electrosurgical": "No",
+                "surgical_profile_virology": "No",
+                "warmers_present": "Yes",
+                "hair_removal_checked": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introductions_confirmed": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_patient": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_site": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_procedure": "Yes",
+                "surgeon_reviewed_critical_steps": "Yes",
+                "anaesthesia_team_reviewed_concerns": "Yes",
+                "nursing_team_confirmed_sterility": "Yes",
+                "antibiotic_prophylaxis_given": "No",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "12:00",
+                "procedure_name_recorded": "Yes",
+                "instrument_sponge_needle_counts_correct": "Yes",
+                "specimen_labelling_confirmed": "Yes",
+                "equipment_problems_addressed": "Yes",
+                "surgeon_anaes_nurse_reviewed_recovery_concerns": "Yes"
+            },
+            "surgeon_name": "Dr. A. A. A.",
+            "anaesthetist_name": "Dr. A. A. A.",
+            "coordinator_nurse_name": "S. K. A.",
+            "time_final": "12:00"
+        }
+    ],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "BABY GIRL RAMAPULA",
+                "ip_no": "IPSE2526030060",
+                "age": "2YR FEMALE",
+                "sex": "F",
+                "ward": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                    "to_ward": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                    "date": "15/11/25",
+                    "time": "19:30",
+                    "sign": "Wheel-Chair"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "15/11/25 19:30",
+                    "room_bed_no": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                    "consultant_name": "Dr. P.Anil"
+                }
+            ]
+        },
+        {
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "12TC",
+                    "to_ward": "ICU",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "ICU",
+                    "to_ward": "PCT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "PCT",
+                    "to_ward": "OT",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "15/11/25 7:30PM",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "G Manisree"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "19/11/25 8am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "G Manisree"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "19/11/25 6:30PM",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "G Manisree"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE25260300000",
+                "age": "2 Y/o/Female",
+                "sex": "Female",
+                "ward": "12"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "12TC",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "12TC",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "PICU",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. Sudhindu VCPT"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "01/12/25",
+                    "consultant_name": "Dr. S Avinash Reddy / Dr. Manoj"
+                }
+            ]
+        },
+        {
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "12TC",
+                    "to_ward": "ICU",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "PCTICU",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "ML",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. XYZ ABC"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "room_bed_no": "ICU Bed No.1",
+                    "consultant_name": "Dr. P / Dr. Q"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE2526030060",
+                "age": "2Y",
+                "sex": "FEMALE",
+                "ward": "PCTICU"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "B3 7th Paediatric CTICU",
+                    "to_ward": "PCTICU",
+                    "date": "15/11/25",
+                    "time": "16:28",
+                    "sign": "ANIL KUMAR. D"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "PCTICU",
+                    "to_ward": "PCTICU",
+                    "date": "20/11/25",
+                    "time": "08:00",
+                    "sign": "Vanaja"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "PCTICU",
+                    "to_ward": "PCTICU",
+                    "date": "20/11/25",
+                    "time": "12:00",
+                    "sign": "Vanaja"
+                },
+                {
+                    "sno": "4",
+                    "from_ward": "PCTICU",
+                    "to_ward": "PCTICU",
+                    "date": "20/11/25",
+                    "time": "20:05",
+                    "sign": "SARASWATHI"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "20/11/25 08:00",
+                    "room_bed_no": "PCTICU BED-3",
+                    "consultant_name": "ANIL KUMAR. D",
+                    "signature": "ANIL KUMAR. D"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "20/11/25 12:00",
+                    "room_bed_no": "PCTICU BED-3",
+                    "consultant_name": "Vanaja",
+                    "signature": "Vanaja"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "20/11/25 20:05",
+                    "room_bed_no": "PCTICU BED-3",
+                    "consultant_name": "SARASWATHI",
+                    "signature": "SARASWATHI"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE2528030080",
+                "sex": "Girl",
+                "ward": "PCTICU"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "PCTICU",
+                    "to_ward": "ICU",
+                    "date": "21/11/25",
+                    "time": "00:06",
+                    "sign": "SARASWATHI"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "21/11/25 00:06",
+                    "consultant_name": "SARASWATHI"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [
+        {
+            "vitals": {
+                "bp": "90/42",
+                "pulse": "92",
+                "respiratory_rate": "30",
+                "spo2": "97",
+                "temperature": "98.2"
+            },
+            "checklist": [
+                {
+                    "item_no": 1,
+                    "description": "Preoperative preparation documented",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 2,
+                    "description": "Vital Signs Recorded",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 3,
+                    "description": "AM Care / Sponge / Level of Consciousness",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 4,
+                    "description": "Urinary Output Amount / Time / On Catheter"
+                },
+                {
+                    "item_no": 5,
+                    "description": "Enema / Bowel wash / Laxatives",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 6,
+                    "description": "Pre-op medication given",
+                    "status": "No"
+                },
+                {
+                    "item_no": 7,
+                    "description": "Skin preparation",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 8,
+                    "description": "NBM",
+                    "time": "2am"
+                },
+                {
+                    "item_no": 9,
+                    "description": "Consent for surgery",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 10,
+                    "description": "Marking of site",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 11,
+                    "description": "Patient UHID/IP number & band numbers identification",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 12,
+                    "description": "Medication profile on chart",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 13,
+                    "description": "Allergies"
+                },
+                {
+                    "item_no": 14,
+                    "description": "Dentures/Partial Plates on chart",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 15,
+                    "description": "Hearing aids",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 16,
+                    "description": "False eye (L/R)",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 17,
+                    "description": "Prosthesis removed",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 18,
+                    "description": "Jewellery/other metal removed",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 19,
+                    "description": "High risk Consent",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 20,
+                    "description": "Blood requirement",
+                    "status": "Yes",
+                    "details": "3PCU 2 confirm by 2FFP S Balakrishna"
+                },
+                {
+                    "item_no": 21,
+                    "description": "X Rays, CT Scan & MRI film sent",
+                    "status": "Yes"
+                },
+                {
+                    "item_no": 22,
+                    "description": "Total no. of films sent to OT",
+                    "details": "0 CT 0 MRI 1 X RAY"
+                },
+                {
+                    "item_no": 23,
+                    "description": "PAC Done",
+                    "status": "Yes"
+                }
+            ],
+            "done_by": "Maniske",
+            "done_by_date_time": "19/11/25",
+            "handed_over": "Sowmya",
+            "handed_over_date_time": "19/11/25"
+        }
+    ],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "2560-360",
+                "umr_no": "2560000060",
+                "age_gender": "2y Female",
+                "ward": "4th",
+                "doctor_name": "Aniket"
+            },
+            "laboratory_services": [
+                {
+                    "investigation_name": "Neb 3/0 NS",
+                    "advised_date_time": "15/11/25 12pm"
+                },
+                {
+                    "investigation_name": "Neb 3/1 NS",
+                    "advised_date_time": "16/11/25 08:30pm"
+                },
+                {
+                    "investigation_name": "Neb 3/1 NS neb",
+                    "advised_date_time": "16/11/25 10pm"
+                },
+                {
+                    "investigation_name": "Neb 3/1 NS neb",
+                    "advised_date_time": "17/11/25 6am"
+                },
+                {
+                    "investigation_name": "Neb 3x NS",
+                    "advised_date_time": "17/11/25 2pm"
+                },
+                {
+                    "investigation_name": "Syp. Zincovit Levolin neb 3/1 NS neb",
+                    "advised_date_time": "18/11/25 10am"
+                },
+                {
+                    "investigation_name": "Levolin neb 3/1 NS neb",
+                    "advised_date_time": "18/11/25 6am"
+                },
+                {
+                    "investigation_name": "Neb 3/1 NS neb",
+                    "advised_date_time": "18/11/25 12pm"
+                },
+                {
+                    "investigation_name": "Levolin neb",
+                    "advised_date_time": "18/11/25 6am"
+                },
+                {
+                    "investigation_name": "Neb 3/1 NS neb",
+                    "advised_date_time": "18/11/25 1pm"
+                },
+                {
+                    "investigation_name": "Levolin neb",
+                    "advised_date_time": "18/11/25 2pm"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mrs Lakshmi Somasani",
+                "age_gender": "65Y(s) 10M(s) 12D(s)/Female",
+                "ip_no": "IPSE2526035726",
+                "umr_no": "MRSE2425025434",
+                "doctor_name": "DR. PRAVEEN KUMAR KULKARNI",
+                "primary_consultant": "DR. PRAVEEN KUMAR KULKARNI",
+                "specialization": "INTERNAL MEDICINE/GENERAL MEDICINE",
+                "ward_room_bed": "TWIN SHARING/9075/9075-A",
+                "address": "H.NO-2-4/1 RAJAPET(V)& (M)",
+                "mobile_no": "9290731624",
+                "admission_date": "29-12-2025 15:38",
+                "death_date_time": "31-12-2025 05:08"
+            },
+            "consultants": [
+                {
+                    "name": "DR. PRAVEEN KUMAR KULKARNI",
+                    "specialization": "MBBS, DNB(Internal Medicine, CCEBDM)",
+                    "role": "Senior Consultant Internal Medicine Specialist"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Sepsis with Septic shock\nAcute kidney injury with severe metabolic acidosis\nAcute liver failure\nThrombocytopenia\nMetastatic Carcinoma of cervix S/P Chemotherapy and radiotherapy\nHypoechoic lesions liver - likely metastasis"
+            },
+            "clinical_information": {
+                "chief_complaints": "C/o SOB since 1 week\nAbdominal pain\nYellowish discoloration of eyes since 3 days",
+                "present_history": "Patient was apparently asymptomatic since 1 week back then developed shortness of breath initially grade 2-3 progressed to grade 4 since today morning."
+            },
+            "course_in_hospital": "2265:25 MSER Assocaledwthsevereabdominalpain'snce3days Progresseasscaldth darkcoore.nocdye$hdscolouratonofysncdays No.ho fever.coughchespain PASTHISTORY HTNS KNOWNCASE OF-GACERVIXWITHMETASTASISS/P CHEMOTHERAPYANDRADIOTHERAPY ON.EXAMINATION BPq0/60mmg Temp97. RR20/min P290%ATRA CV$iS2 RSBAE PASO ONNASNO COURSEIN THE HOSPITAL inmncmdmgn tonSontn.antop.mepenemzofeNAsanother uppovehanagament.nvestgaonsdoneshowed20schoNRwA.good LncionF 60% ycnmalespiayyaons abomendnshow iphypoechohepaticslons PatenwskeptonNodnusnwsepshock.CRpsmg biibn69AP206 AST759sorum creatinne32mgdra76odm125poassim64honde906AB suggeslvefsevremtaboacidosisCU30to50RBc mpNR1.69Hbf28.g%wBC.17080 cescummplatls7ooooTabHepal.mxnefrosaveandnodosiswreadddto.tho.eatmen harPaencondionanvypoorpognoshavebencryxplainedothe.pantatenders Patientatendersthen.opteorNNpNEstausbywhichnoscalalonotreatmentobedone ndopledorcomtocareheconsequencesof DNi/NRDNEwere cledy expalnedtohe patient tenders-no.CRin.caseofsuddencardiacaetnonlubatonnovonlatoysupportnodralysis Even.aRexglainngheconsequences.patient attendere.coninuedDNl/DNRDNEstusOn30/225 tpaent dvlapdsdenbraycardiahypolensionoyenon inoropicsupporNCpRand resusctalive.measyresdone nview.or.N/NR/pNEstatus.Paontwasthendedateddead wthFlt ne.onCGat5.08AMon31112/25 CAUSE.OFDEATH CardioPulnonaryanes Sepsis whSeplicshock Acutekdneynjuywth saver.mtabolaadosis Hyper.eiiubinemia ose.kmhoss.cooaoniscnarsummerybatont.nfomscharge-miact= ci."
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

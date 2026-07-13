@@ -1,0 +1,751 @@
+{
+    "patient_details": {
+        "patient_name": "Baby Girl Tampula Ikshana",
+        "ip_no": "4sn nd shnC wT hqg 0d",
+        "umr_no": "MRSE25260055129",
+        "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+        "doctor_name": "DR. ANIL KUMAR. D",
+        "ward_room_bed": "PCTICU/PCTICU/BED-3",
+        "address": "25-8-620, SHANTHI NAGAR",
+        "admission_date": "15-11-2025 16:28",
+        "death_date_time": "07:24 AM on 4th December 2025",
+        "mobile_no": "Not mentioned",
+        "specialization": "PAEDIATRIC CARDIOTHORACIC SURGERY"
+    },
+    "vitals": [
+        {
+            "weight": "6.4 kg",
+            "pr": "112/min",
+            "rr": "29/min",
+            "bp": "98/60 mm Hg",
+            "spo2": "95% on room air",
+            "cvss": "S1S2+",
+            "rs": "B/L AE+, clear",
+            "p/a": "Soft. BS+. No organomegaly",
+            "cns": "NAD"
+        },
+        {
+            "parameter": "PH",
+            "result": "7.44",
+            "normal_range": "7.350 - 7.450"
+        },
+        {
+            "parameter": "PCO2",
+            "result": "35 mmHg",
+            "normal_range": "32.0 - 45.0 mmHg"
+        },
+        {
+            "parameter": "PO2",
+            "result": "199 mmHg",
+            "normal_range": "75.0 - 100.0 mmHg"
+        },
+        {
+            "parameter": "CNA+",
+            "result": "147 mmol/L",
+            "normal_range": "134.0 - 146.0 mmol/L"
+        },
+        {
+            "parameter": "CK+",
+            "result": "3.3 mmol/L",
+            "normal_range": "3.5 - 5.5 mmol/L"
+        },
+        {
+            "parameter": "CCL",
+            "result": "mmol/L",
+            "normal_range": "96 - 108 mmol/L"
+        },
+        {
+            "parameter": "CCA++",
+            "result": "0.86 mmol/L",
+            "normal_range": "1.15 - 1.32 mmol/L"
+        },
+        {
+            "parameter": "CLAC",
+            "result": "3.3 mmol/L",
+            "normal_range": "0.5 - 1.6 mmol/L"
+        },
+        {
+            "parameter": "CGLU",
+            "result": "5.8 mmol/L",
+            "normal_range": "3.9 - 6.1 mmol/L"
+        },
+        {
+            "parameter": "CTHB",
+            "result": "g/dL",
+            "normal_range": "- - g/dL"
+        },
+        {
+            "parameter": "SO2",
+            "result": "100%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "HCTC",
+            "result": "42%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "FO2HBE",
+            "result": "%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "FCOHB",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CA++(7.4)",
+            "result": "0.87",
+            "normal_range": "null"
+        },
+        {
+            "date_time": "1-12-2025 17:41 PM",
+            "type": "Parameter",
+            "parameters": {
+                "FHHBE": "%",
+                "CTBIL": "null",
+                "CHCO3(P,ST)C": "25.0 mmol/L",
+                "CHCO3-(P)C": "23.8 mmol/L",
+                "CTCO2(B)C": "null",
+                "CTCO2(P)C": "null",
+                "CTO2E": "Vol%",
+                "CH+C": "null",
+                "CH+(T)C": "null",
+                "THBC": "13.0 g/dL",
+                "BE(B)": "0.0 mmol/L",
+                "CBASE(B.OX)C": "null",
+                "CBASE(ECF,OX)C": "-0.4"
+            }
+        },
+        {
+            "pulse_rate": "112/min",
+            "heart_rate": "112/min",
+            "blood_pressure": "95/60 mmHg",
+            "respiratory_rate": "24/min",
+            "temperature": "98.6 F",
+            "spo2": "95 %"
+        }
+    ],
+    "investigations": [
+        {
+            "date_time": "19-11-2025 09:57",
+            "type": "ARTERIAL BLOOD GASES (ABG)",
+            "results": {
+                "PH": "7.30",
+                "PCO2": "45 mmHg",
+                "PO2": "64 mmHg",
+                "CNA+": "135 mmol/L",
+                "CK+": "3.8 mmol/L",
+                "CCL": "mmol/L",
+                "CCA++": "1.18 mmol/L",
+                "CLAC": "0.8 mmol/L",
+                "CGLU": "3.9 mmol/L",
+                "CTHB": "g/dL",
+                "SO2": "90 %",
+                "HCTC": "49 %",
+                "FO2HBE": "%",
+                "FCOHB": "%",
+                "CA++(7.4)": "1.13",
+                "FMETHB": "%",
+                "FHHBE": "%",
+                "CTBIL": "null",
+                "CHCO3(P.ST)C": "21.3 mmol/L",
+                "CHCO3(P)C": "22.1 mmol/L",
+                "CTCO2(B)C": "null"
+            }
+        },
+        {
+            "date_time": "19-11-2025 13:13",
+            "type": "ARTERIAL BLOOD GASES (ABG)",
+            "parameters": [
+                {
+                    "name": "PH",
+                    "result": "7.47",
+                    "normal_range": null
+                },
+                {
+                    "name": "PCO2",
+                    "result": "29 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "PO2",
+                    "result": "227 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "CNA+",
+                    "result": "137 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CK+",
+                    "result": "3.7 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCL",
+                    "result": "mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCA++",
+                    "result": "0.73 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CLAC",
+                    "result": "1.7 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CGLU",
+                    "result": "4.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTHB",
+                    "result": "g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "SO2",
+                    "result": "100%",
+                    "normal_range": null
+                },
+                {
+                    "name": "HCTC",
+                    "result": "33%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FO2HBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FCOHB",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CA++(7.4)",
+                    "result": "0.75",
+                    "normal_range": null
+                },
+                {
+                    "name": "FMETHB",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FHHBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTBIL",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3(P.ST)C",
+                    "result": "23.6 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3(P)C",
+                    "result": "21.1 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(B)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(P)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTO2E",
+                    "result": "Vol%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+(T)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "THBC",
+                    "result": "10.2 g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "BE(B)",
+                    "result": "-1.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CBASE(B.OX)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CBASE(ECF.OX)C",
+                    "result": "-2.6",
+                    "normal_range": null
+                }
+            ]
+        },
+        {
+            "date_time": "19-11-2025 14:18",
+            "type": "ARTERIAL BLOOD GASES (ABG)",
+            "parameters": [
+                {
+                    "name": "PH",
+                    "result": "7.48",
+                    "normal_range": null
+                },
+                {
+                    "name": "PCO2",
+                    "result": "25 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "PO2",
+                    "result": "260 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "CNA+",
+                    "result": "137 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CK+",
+                    "result": "3.7 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCL",
+                    "result": "mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCA++",
+                    "result": "0.73 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CLAC",
+                    "result": "1.7 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CGLU",
+                    "result": "4.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTHB",
+                    "result": "g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "SO2",
+                    "result": "100%",
+                    "normal_range": null
+                },
+                {
+                    "name": "HCTC",
+                    "result": "33%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FO2HBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FCOHB",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CA++(7.4)",
+                    "result": "0.75",
+                    "normal_range": null
+                },
+                {
+                    "name": "FMETHB",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FHHBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTBIL",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3(P.ST)C",
+                    "result": "23.6 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3(P)C",
+                    "result": "21.1 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(B)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(P)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTO2E",
+                    "result": "Vol%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+(T)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "THBC",
+                    "result": "10.2 g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "BE(B)",
+                    "result": "-1.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CBASE(B.OX)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CBASE(ECF.OX)C",
+                    "result": "-2.6",
+                    "normal_range": null
+                }
+            ]
+        },
+        {
+            "parameter": "CNA+",
+            "result": "140 mmol/L",
+            "normal_range": "134.0 - 146.0 mmol/L"
+        },
+        {
+            "parameter": "CK+",
+            "result": "3.7 mmol/L",
+            "normal_range": "3.5 - 5.5 mmol/L"
+        },
+        {
+            "parameter": "CCL",
+            "result": "mmol/L",
+            "normal_range": "96 - 108 mmol/L"
+        },
+        {
+            "parameter": "CCA++",
+            "result": "0.77 mmol/L",
+            "normal_range": "1.15 - 1.32 mmol/L"
+        },
+        {
+            "parameter": "CLAC",
+            "result": "2.2 mmol/L",
+            "normal_range": "0.5 - 1.6 mmol/L"
+        },
+        {
+            "parameter": "CGLU",
+            "result": "5.1 mmol/L",
+            "normal_range": "3.9 - 6.1 mmol/L"
+        },
+        {
+            "parameter": "CTHB",
+            "result": "g/dL",
+            "normal_range": "- - g/dL"
+        },
+        {
+            "parameter": "SO2",
+            "result": "100%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "HCTC",
+            "result": "33%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "FO2HBE",
+            "result": "%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "FCOHB",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CA++(7.4)",
+            "result": "0.80",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "FMETHB",
+            "result": "%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "FHHBE",
+            "result": "%",
+            "normal_range": "- - %"
+        },
+        {
+            "parameter": "CTBIL",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CHCO3(P.ST)C",
+            "result": "22.0 mmol/L",
+            "normal_range": "- - mmol/L"
+        },
+        {
+            "parameter": "CHCO3(P)C",
+            "result": "18.6 mmol/L",
+            "normal_range": "22.0 - 28.0 mmol/L"
+        },
+        {
+            "parameter": "CTCO2(B)C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CTCO2(P)C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CTO2E",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CH+C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CH+(T)C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "THBC",
+            "result": "10.2 g/dL",
+            "normal_range": "13.5 - 18.0 g/dL"
+        },
+        {
+            "parameter": "BE(B)",
+            "result": "-3.8 mmol/L",
+            "normal_range": "-2.0 - 3.0 mmol/L"
+        },
+        {
+            "parameter": "CBASE(B.OX)C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "CBASE(ECF.OX)C",
+            "result": "-4.9",
+            "normal_range": "null"
+        },
+        {
+            "date_time": "19-11-2025 16:39",
+            "type": "ARTERIAL BLOOD GASES (ABG)",
+            "parameters": [
+                {
+                    "name": "PH",
+                    "result": "7.33",
+                    "normal_range": null
+                },
+                {
+                    "name": "PCO2",
+                    "result": "49 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "PO2",
+                    "result": "120 mmHg",
+                    "normal_range": null
+                },
+                {
+                    "name": "CNA+",
+                    "result": "143 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CK+",
+                    "result": "2.6 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCL",
+                    "result": "mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CCA++",
+                    "result": "0.79 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CLAC",
+                    "result": "2.3 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CGLU",
+                    "result": "11.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTHB",
+                    "result": "g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "SO2",
+                    "result": "98%",
+                    "normal_range": null
+                },
+                {
+                    "name": "HCTC",
+                    "result": "36%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FO2HBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FCOHB",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CA++(7.4)",
+                    "result": "0.77",
+                    "normal_range": null
+                },
+                {
+                    "name": "FMETHB",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "FHHBE",
+                    "result": "%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTBIL",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3(P,ST)C",
+                    "result": "24.5 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CHCO3-(P)C",
+                    "result": "25.8 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(B)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTCO2(P)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CTO2E",
+                    "result": "Vol%",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "CH+(T)C",
+                    "result": "null",
+                    "normal_range": null
+                },
+                {
+                    "name": "THBC",
+                    "result": "11.2 g/dL",
+                    "normal_range": null
+                },
+                {
+                    "name": "BE(B)",
+                    "result": "-0.6 mmol/L",
+                    "normal_range": null
+                },
+                {
+                    "name": "CBASE(B.OX)C",
+                    "result": "null",
+                    "normal_range": null
+                }
+            ]
+        }
+    ],
+    "cause_of_death": {
+        "immediate_cause": "ARDS",
+        "antecedent_cause": "Sepsis with shock",
+        "underlying_cause": "S/p VSD, ASD, S/p PA Debanding"
+    },
+    "patient_name": "Pampula Irshange",
+    "ip_no": "6030060",
+    "umr_no": "KIMS/C.S/F-114",
+    "age_gender": "30y F",
+    "doctor_name": "Mr. Anil Kumar Jnr & Team",
+    "ward_room_bed": "Ward: I.P. No.:",
+    "address": "Ep~qmp td",
+    "admission_date": "18/1/25",
+    "death_date_time": "10 PM"
+}

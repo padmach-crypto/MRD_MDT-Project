@@ -1,0 +1,226 @@
+[
+    {
+        "image_name": "KIMSCSF73",
+        "data": {
+            "document_type": "death_summary",
+            "document_title": "MEDICAL CERTIFICATE OF CAUSE OF DEATH",
+            "demographics": {
+                "patient_name": "TAMPULA IKKHANA",
+                "age": "2 years",
+                "gender": "Male",
+                "ip_no": "18235",
+                "doctor": "Prathik",
+                "hospital": "Krishna Institute of Medical Sciences Ltd."
+            },
+            "clinical": {
+                "cause_of_death": "ARDS (a) SEPTIC SHOCK",
+                "immediate_cause": "ARDS (a) SEPTIC SHOCK",
+                "antecedent_cause": "REFRACTORY HYPORALEMIA (b) SEPTIC SHOCK (c) VENTRICULAR SEPTAL DEFECT (IF PA BANDING)",
+                "other_significant_conditions": "",
+                "manner_of_death": "Natural",
+                "how_injury_occurred": "",
+                "pregnancy_associated": "No",
+                "delivery": "No"
+            },
+            "others": {
+                "patient_rights_and_responsibilities_status": "Not filled",
+                "bag_no": "Not filled",
+                "submitted_date": "04/12/2025",
+                "audited_date": "04/12/2025",
+                "deficiency_closing_date": "04/12/2025"
+            }
+        }
+    },
+    {
+        "image_name": "beoanei lsibsM toetutitani snrei",
+        "data": {
+            "document_title": "MEDICAL CERTIFICATE OF CAUSE OF DEATH",
+            "demographics": {},
+            "clinical": {
+                "diagnosis": "AORTIC STENOSIS",
+                "complaints": "AORTIC STENOSIS",
+                "cause_of_death": "AORTIC STENOSIS"
+            },
+            "vitals": {},
+            "lab_results": {},
+            "medications": {},
+            "procedures": {},
+            "others": {
+                "Patient Rights and Responsibilities status": "Not filled",
+                "Bag No": "102010",
+                "Submitted Date": "2019-04-10",
+                "Audited Date": "2019-04-10",
+                "Deficiency Closing Date": "2019-04-10"
+            }
+        }
+    },
+    {
+        "image_name": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+        "data": {
+            "patient_name": "Baby Girl. TAMPULA IKSANA",
+            "age": "2 Ys",
+            "gender": "F",
+            "ip_no": "IPSE2526030060",
+            "doctor": "Dr.ANIL KUMAR.D",
+            "hospital": "KIMS",
+            "case_sheet": {
+                "Medical Certificate Section": {
+                    "1.1 Medico Legal Certificate": "No",
+                    "1.2 Medical Certificate of Cause of Death": "Yes"
+                },
+                "Doctor Section": {
+                    "2.1 ER Doctor Assessment": "No",
+                    "2.2 Inpatient Assessment Record": "Yes",
+                    "2.3 Doctor Progress Notes": "No",
+                    "2.4 Discharge Summary": "No"
+                },
+                "Assessment and Monitoring Section": {
+                    "3.1 Drug Prescription Records": "No",
+                    "3.2 Mews clinical record (EHR)": "No",
+                    "3.3 Input and output chart (EHR)": "No",
+                    "3.4 GRBS (EHR)": "No"
+                },
+                "Diagnostic Reports": {
+                    "4.1 ABG": "No",
+                    "4.2 ECG": "No",
+                    "4.3 Lab Reports (EHR)": "No",
+                    "4.4 Radiology Reports (EHR)": "No",
+                    "4.5 Others": "No"
+                },
+                "Safety And Quality Section": {
+                    "5.1 Consents": "No",
+                    "5.2 OT Booklet": "No",
+                    "5.3 Restricted Microbial Form": "No",
+                    "5.4 Clinical Path ways": "No",
+                    "5.5 Neonatal Record Form": "No",
+                    "5.6 ICU Family meeting Record": "No",
+                    "5.7 LAMA Consent Forms": "No",
+                    "5.8 Other speciality forms": "No"
+                },
+                "Multidisciplinary Records Section": {
+                    "6.1 Nutritional Screening": "No",
+                    "6.2 Diet Chart": "No",
+                    "6.3 Physiotheraphy Notes": "No",
+                    "6.4 Respiratory Therapist Notes": "No",
+                    "6.5 Hemodialysis Charts": "No",
+                    "6.6 Family Counselling Record": "No",
+                    "6.7 Discharge Counselling Record": "No"
+                },
+                "MRD Remarks": {
+                    "Bag No": "3",
+                    "Patient Rights & Responsibilities": "Not filled",
+                    "Submitted Date": "2022-01-01",
+                    "Audited Date": "2022-01-01",
+                    "Deficiency Closing Date": "2022-01-01"
+                }
+            }
+        }
+    },
+    {
+        "image_name": "Nurses Section",
+        "data": {
+            "Nurses Section": {
+                "7.1": "Yes",
+                "7.2": "Yes",
+                "7.3": "Yes",
+                "7.4": "Yes",
+                "7.5": "Yes",
+                "7.6": "Yes",
+                "7.7": "Yes",
+                "7.8": "Yes",
+                "7.9": "Yes",
+                "7.10": "Yes",
+                "7.11": "No",
+                "7.12": "No",
+                "7.13": "Yes",
+                "7.14": "Yes",
+                "7.15": "Yes",
+                "7.16": "Yes",
+                "7.17": "Yes",
+                "7.18": "Yes",
+                "7.19": "Yes",
+                "7.20": "Yes",
+                "7.21": "No",
+                "7.22": "No",
+                "7.23": "Yes",
+                "7.24": "Yes"
+            },
+            "Admission Section": {
+                "8.1": "No",
+                "8.2": "Yes",
+                "8.3": "Yes",
+                "8.4": "Yes",
+                "8.5": "No",
+                "8.6": "No",
+                "8.7": "No",
+                "8.8": "No"
+            },
+            "Miscellaneous": {
+                "9.1": "No",
+                "9.2": "No",
+                "9.3": "No",
+                "9.4": "No",
+                "9.5": "No"
+            }
+        }
+    },
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "document_type": "death_summary",
+            "document_title": "DEPARTMENT OF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY",
+            "demographics": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "age": "2Y(s) 4M(s) 21D(s)",
+                "gender": "Female",
+                "ip_no": "IPSE2526030060",
+                "doctor": "DR. ANIL KUMAR. D",
+                "hospital": "KIMS"
+            },
+            "clinical": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD"
+            },
+            "procedures": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025"
+            }
+        }
+    },
+    {
+        "image_name": "1220251241PM",
+        "data": {
+            "document_type": "case_sheet",
+            "document_title": "Extracted from the image",
+            "demographics": {},
+            "vitals": {
+                "BP": "98/60 mm Hg",
+                "pulse": null,
+                "temp": "",
+                "spo2": "95% on room air"
+            },
+            "lab_results": {},
+            "medications": {},
+            "clinical": {
+                "diagnosis": "Large VSD/ASD, S/p PA Banding",
+                "complaints": "",
+                "cause_of_death": ""
+            },
+            "procedures": {
+                "surgery": "Redo sternotomy and Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD 19/11/2025",
+                "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+                "procedure": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch. TV tested, found competent. ASD repaired with a pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done. Re-exploration done from 8 PM to 9 PM"
+            },
+            "others": {
+                "Patient Rights and Responsibilities status": "Not filled",
+                "Bag No": "Not filled",
+                "Submitted Date": "Not filled",
+                "Audited Date": "Not filled",
+                "Deficiency Closing Date": "Not filled"
+            }
+        }
+    }
+]

@@ -1,0 +1,318 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Anjaneyulu Mutyala",
+                "age_gender": "57Y(s) 5M(s) 7D(s)/Male",
+                "ip_no": "IPSE2526032000",
+                "umr_no": "UMR0001283702",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "MICU-II/L-5DCCW/L-5DCCW6",
+                "address": "TARNAKA",
+                "mobile_no": "9885091800",
+                "admission_date": "01-12-2025 07:09",
+                "death_date_time": "12-12-2025 10:57"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "IABP Assisted Primary PTCA stent to Proximal LCX 3.5 x 23mm ORSIRO DES (LOT: 04251832)"
+            },
+            "clinical_information": {
+                "chief_complaints": "C/o chest discomfort since morning, LRTI since 10 days.",
+                "present_history": "Patient is a known case of DM, HTN. Presented with complaints of chest discomfort this morning for which he was brought into emergency, diagnosed with CAD - ACS - Post wall MI, VT/VF → 8 cycles → ROSC of CPR. S/p Cardiac arrest, S/p Mechanical ventilation, severe lactic acidosis. Admitted here for evaluation and",
+                "past_history": "HTN DM",
+                "comorbidities": "DM, HTN",
+                "complications": "LRTI, Cardiac arrest, Mechanical ventilation, Lactic acidosis"
+            },
+            "cause_of_death": {
+                "immediate": "Cardiogenic shock, Severe lactic acidosis, Hypoxic Ischemic Encephalopathy",
+                "antecedent": "CAD-Posterior wall MI ventricular fibrillation",
+                "underlying": "Status post arrest revival hypoxic encephalopathy"
+            },
+            "death_summary": {
+                "death_declared_on": "12-12-2025",
+                "death_declared_time": "10:57",
+                "death_notes": "Family opted DNR, consent given for the same. hence declared death on 12/12/25 at 10:57 am."
+            },
+            "course_in_hospital": "Patient presented to ER at presentation patient was unresponsive CPR started according to ACLS protocol ECG s/o VT/VF 200 J DC was given ROSC achieved after 8 cycles of CPR Emergency intubation was done and kept on mechanical ventilator and loadind doses were given and started on Inotropes, IV Diuretics and shifted to ICCU .Emergency CAG was done on 01/12/2025 through right radial artery approach which was suggestive of Two vessel disease + Branch vessel disease , and IABP Assisted Primary PTCA stent to Proximal LCX 3.5 x 23 mm ORSIRO DES (LOT: 04251832) with good result, no complications, TIMI III flow achieved . Post operative was uneventful. Iv/o uncontrolled sugars started on HAI infusion.Nephrology opinion(Dr.Sushmitha) taken and advised to start Inj.Meropenem. Iv/o fever spikes Infectious diseases opinion (Dr.Pratik) taken and advised to send blood cultures and ET secretions which was negative.Iv/o uncontrolled sugars Endocrinology opinion (Dr.Kiran) taken and advice followed. Iv/o poor GCS Neurology opinion (Dr.Subash kaul) taken and advised for Bedside EEG and MrI Brain. EEG was done s/o Grade 3 Encephalopathy and Neurology review taken and advised for MRI DWI. IABP was removed on 3/12/2025. On 3/12/2025 Patient was shifted to MRI under sedation after shifting at 8:40 pm pt had bradycardia fib desaturation and managed with IV diuretics procedure was abandoned Iv/o heavy stature.MRI Brain was done on 4/12/2025 s/o hypoxic ischemic insult. Iv/o tracheostomy plan Surgical oncology opinion (Nagendra. p) taken and planned for Tracheostomy under GA which was done on 5/12/2025.Patient was shifted to MICU 2 under Neurology care for further management. In MICU, under neurology, patient treated with piracetam, ASM, Cns stimulant drugs, physiotherapy and other supportive care, drugs by cardiologist continuid. I /v/o fever spikes blood cl's were sent and inj poly B was added , weaning off ventilator was tried but patient could not tolerate, hence continued mechanical ventilation. as the cl's turned out negative and fever subsided, Inj Meropenem and poly B stopped and inj. Zostum added after ID specialist review. patient had 5 episodes of loose stools, hence laxative stopped and treated with probiotics and redotil capsule. next day loose stools subsided. a day later there was abdominal distension and patient didn't pass stools. laxatives reintroduced and medical gastroenterology opinion (Dr. nitish pratap) taken and advise followed. Pulmonology consultation (Dr. mahesh gudelli) taken iv/o bleeding from tracheostomy tube, bronchoscopy done and clots removed. advise followed. on 11/12/2025 patient had hypotension, bradycardia, hence started on ionotrope support. nephrology consultation (Dr. susmitha) taken iv/o aki and severe metabolic acidosis and advise followed. 5 unit RDP, 5 unit RDP and 1 PRBC transfused on 12/12/25. in due course there was no improvement in patient condition despite optimal treatment. family has been counselled regarding the poor outcome, after understanding the patient condition, family opted DNR, consent given for the same. hence declared death on 12/12/25 at 10:57 am.",
+            "on_examination": {
+                "pulse_rate": "117/min",
+                "respiratory_rate": "20/min",
+                "blood_pressure": "170/100mmHg",
+                "spo2": "98% AT RA",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft",
+                "cns": "No FND"
+            },
+            "operative_details": {
+                "surgery": "IABP Assisted Primary PTCA stent to Proximal LCX 3.5 x 23mm ORSIRO DES (LOT: 04251832)",
+                "procedure_notes": "ECG s/o VT/VF 200J DC was given ROSC achieved after 8cycles of CPR Emergency intubation was done and kept on mechanical ventilator and loadind doses were given and started on Inotropes, IV Diuretics and shifted to ICCU .Emergency CAG was done on 01/12/2025 through right radial artery approach which was suggestive of Two vessel disease + Branch vessel disease , and IABP Assisted Primary PTCA stent to Proximal LCX 3.5 x 23mm ORSIRO DES (LOT: 04251832) with good result, no complications, TIMI III flow achieved . Post operative was uneventful. Iv/o uncontrolled sugars started on HAI infusion.Nephrology opinion(Dr.Sushmitha) taken and advised to start Inj.Meropenem. Iv/o fever spikes Infectious diseases opinion (Dr.Pratik) taken and advised to send blood cultures and ET secretions which was negative.Iv/o uncontrolled sugars Endocrinology opinion (Dr.Kiran) taken and advice followed. Iv/o poor GCS Neurology opinion (Dr.Subash kaul) taken and advised for Bedside EEG and MrI Brain. EEG was done s/o Grade 3 Encephalopathy and Neurology review taken and advised for MRI DWI. IABP was removed on 3/12/2025."
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [
+        {
+            "patient_name": "MR. Muthyale Aricenayim",
+            "age": "57",
+            "sex": "F",
+            "ip_no": "2526032000",
+            "unit": "Surgical Oncology",
+            "date": "09/12/2023",
+            "weight": "65",
+            "blood_group": "O",
+            "surgery_proposed": "Tumour Resection",
+            "anaesthesiologist": "Dr. K. V. S. H. E",
+            "surgeons": "Dr. N. Nagendra, Dr. K. V. S. H. E, Dr. Chandra Sekhar",
+            "pre_procedure_checklist": [
+                "ID Band",
+                "Questioning",
+                "Chart reviewed",
+                "Consent signed"
+            ],
+            "patient_safety_equipment": [
+                "Anaes Machine",
+                "Checked",
+                "Safety belt on",
+                "Axillary roll",
+                "Armboard restraints",
+                "Arms Tucked",
+                "Pressure points",
+                "Checked & Padded",
+                "Ointment",
+                "Saline",
+                "Taped",
+                "Pads"
+            ],
+            "pre_anaesthesia_state": "Awake",
+            "pre_induction": {
+                "pr": "118",
+                "bp": "120/70",
+                "others": "SpO2 100% on 160/02 by nebulizer"
+            },
+            "anaesthetic_technique": {
+                "technique_type": "General Anaesthesia",
+                "induction_route": "IV",
+                "intubation": "Oral",
+                "airway": "Oral",
+                "tubes": "Regular",
+                "tube_note": "ET tube in-situ",
+                "secured_at": "Cormack Lehane Grade I",
+                "throat_pack": "+",
+                "ventilator": "Controlled",
+                "ventilator_mode": "PCV-UCG",
+                "anaesthesia_start": "4:30 PM",
+                "procedure_start": "4:40 PM",
+                "patient_position": "Prone position"
+            },
+            "post_operative": {
+                "reversal": "Glycopyrrolate + Neostigmine",
+                "ra_catheter": "Left in-Situ",
+                "ett_lma": "Removed",
+                "recovery_status": "Awake"
+            },
+            "transferred_to": "Recovery room"
+        }
+    ],
+    "hemodialysis_charts": [
+        {
+            "patient_name": "Mr. VENUGOPAL RAO D",
+            "age": "70",
+            "ip_no": "PSE2627003593",
+            "date": "25/12/26",
+            "consultant": "Dr. RAJHU KISHORE GALLA",
+            "session_details": {
+                "machine_no": "214",
+                "diagnosis": "ARF/CRF",
+                "access": "IV",
+                "type_of_dialyser": "TFG60",
+                "dialyser_no_of_uses": "01",
+                "btubing_no_of_uses": "01",
+                "dialysis_starting_time": "12:30 AM",
+                "dialysis_closing_time": "4:30 PM",
+                "priming_done_by": "Ashraf",
+                "starting_done_by": "Ashraf",
+                "closing_done_by": "Ashraf"
+            },
+            "vitals": [
+                {
+                    "time": "STA-BP",
+                    "bp": "66/147",
+                    "blood_flow": "150",
+                    "v_pressure": "120",
+                    "heparin_flow": "20"
+                },
+                {
+                    "time": "15 min",
+                    "bp": "62/150"
+                }
+            ],
+            "doctor_orders": {
+                "heparin": "4000",
+                "blood_flow": "150 ml/min",
+                "dialysate_flow": "300 ml/min",
+                "duration": "4:30 PM",
+                "ultrafiltration": "150 ml/hr",
+                "dialysate_potassium": "Free / 2.0/"
+            }
+        }
+    ],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [
+        {
+            "results": [
+                {
+                    "date": "19/11/25",
+                    "parameters": [
+                        {
+                            "name": "Fluids",
+                            "value": "RL"
+                        },
+                        {
+                            "name": "Fluids",
+                            "value": "NS"
+                        },
+                        {
+                            "name": "Fluids",
+                            "value": "DNS"
+                        },
+                        {
+                            "name": "Fluids",
+                            "value": "Colloids"
+                        },
+                        {
+                            "name": "Fluids",
+                            "value": "Others"
+                        },
+                        {
+                            "name": "Blood Products",
+                            "value": "PRBC"
+                        },
+                        {
+                            "name": "Blood Products",
+                            "value": "Fresh Frozen Plasma"
+                        },
+                        {
+                            "name": "Blood Products",
+                            "value": "SDP/RDP"
+                        },
+                        {
+                            "name": "Blood Products",
+                            "value": "Cryo"
+                        },
+                        {
+                            "name": "Blood Products",
+                            "value": "Others"
+                        },
+                        {
+                            "name": "Urine Output",
+                            "value": "1000"
+                        },
+                        {
+                            "name": "Blood Loss",
+                            "value": "1000"
+                        },
+                        {
+                            "name": "Intra OP Complications",
+                            "value": "Reversal - Glycopyrrolate"
+                        },
+                        {
+                            "name": "Post Operative",
+                            "value": "Reversal - Glycopyrrolate"
+                        },
+                        {
+                            "name": "Post Operative",
+                            "value": "Neostigmine"
+                        },
+                        {
+                            "name": "Post Operative",
+                            "value": "SPO2 on Room Air"
+                        },
+                        {
+                            "name": "Post Operative",
+                            "value": "RA Catheter"
+                        },
+                        {
+                            "name": "Post Operative",
+                            "value": "Left in-Situ"
+                        },
+                        {
+                            "name": "Post Anaesthesia/Recovery",
+                            "value": "Awake"
+                        },
+                        {
+                            "name": "Transferred to",
+                            "value": "Recovery room"
+                        },
+                        {
+                            "name": "Transferred to",
+                            "value": "SICU/MICU/CTICU"
+                        },
+                        {
+                            "name": "Transferred to",
+                            "value": "Vitals Stable"
+                        },
+                        {
+                            "name": "H.R.",
+                            "value": "118"
+                        },
+                        {
+                            "name": "B.P.",
+                            "value": "120/70"
+                        },
+                        {
+                            "name": "SPO2",
+                            "value": "100"
+                        },
+                        {
+                            "name": "Post Operative Instructions",
+                            "value": "Sent to ICU for Lopinavir"
+                        },
+                        {
+                            "name": "Signature of Anaesthesiologist",
+                            "value": "L"
+                        },
+                        {
+                            "name": "Date",
+                            "value": "19/11/25"
+                        },
+                        {
+                            "name": "Time",
+                            "value": "5:45"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "investigation_records": [],
+    "treatment_charts": []
+}

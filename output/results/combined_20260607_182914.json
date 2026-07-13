@@ -1,0 +1,249 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "The patient was brought in with a history of PA banding for large PM VSD, ASD closure. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "procedure_notes": "The patient was brought in with a history of PA banding for large PM VSD, ASD closure. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding. The patient was found to have a large VSD and ASD. The patient was planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "re_exploration": "Re-exploration done from 8 PM to 9 PM."
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded.in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl.Tampla Ikshana",
+                "ip_no": "IPS2528080060",
+                "umr_no": "2",
+                "age_gender": "2 Years",
+                "doctor_name": "Dr.ANIL KUMAR D",
+                "ward": "PC10W"
+            },
+            "iv_fluids": [
+                {
+                    "date": "20/11/2021",
+                    "fluid_name": "DNS",
+                    "ml_per_hr": "9.8ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:45 pm",
+                    "nurse_sign": "K.S"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "20/11/2021",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "8pm",
+                    "end_time": "8:30 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2021",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "9:00 pm",
+                    "end_time": "10pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5:30 am",
+                    "end_time": "6:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. CEFUROXIME",
+                    "ml_per_hr": "15ml",
+                    "drops_per_min": "-",
+                    "start_time": "6:00 am",
+                    "end_time": "7:00 am",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "11:00 am",
+                    "end_time": "12 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. MECPENEM",
+                    "ml_per_hr": "20ml",
+                    "drops_per_min": "-",
+                    "start_time": "2:20 pm",
+                    "end_time": "3 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. FLUCONAZOLE",
+                    "ml_per_hr": "35",
+                    "drops_per_min": "-",
+                    "start_time": "3 pm",
+                    "end_time": "3:40 pm",
+                    "nurse_sign": "K.S"
+                },
+                {
+                    "date": "20/11/2025",
+                    "medication_name": "INJ. PARACETAMOL",
+                    "ml_per_hr": "10ml",
+                    "drops_per_min": "-",
+                    "start_time": "5 pm",
+                    "end_time": "6 pm",
+                    "nurse_sign": "K.S"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl. Tampula Ikshana",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "2 Y(0)Female",
+                "age_gender": "2 Y(0)Female",
+                "doctor_name": "DR. ANIL KUMAR",
+                "ward": "KIMS HOSPITALS"
+            },
+            "iv_medications": [
+                {
+                    "date": "23/11/2023",
+                    "medication_name": "Inj Fluconazole",
+                    "ml_per_hr": "10ml",
+                    "start_time": "7AM",
+                    "end_time": "8AM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "23/11/2023",
+                    "medication_name": "Inj Paracetamol",
+                    "ml_per_hr": "9.5ml",
+                    "start_time": "6AM",
+                    "end_time": "7AM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2023",
+                    "medication_name": "Inj Meropenem",
+                    "ml_per_hr": "10ml",
+                    "start_time": "6AM",
+                    "end_time": "7AM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2023",
+                    "medication_name": "Inj Fluconazole",
+                    "ml_per_hr": "10ml",
+                    "start_time": "7AM",
+                    "end_time": "8AM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2023",
+                    "medication_name": "Inj Paracetamol",
+                    "ml_per_hr": "9.5ml",
+                    "start_time": "6AM",
+                    "end_time": "7AM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2025",
+                    "medication_name": "END: INJ Paracetamol 9.5ml",
+                    "start_time": "9PM",
+                    "end_time": "10PM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2025",
+                    "medication_name": "Inj PCM",
+                    "ml_per_hr": "12ml",
+                    "start_time": "1PM",
+                    "end_time": "11:30PM",
+                    "nurse_sign": "Anu"
+                },
+                {
+                    "date": "24/11/2025",
+                    "medication_name": "Inj Meropenem 125mg",
+                    "start_time": "1PM",
+                    "end_time": "11:30PM",
+                    "nurse_sign": "Anu"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

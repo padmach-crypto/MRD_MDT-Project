@@ -1,0 +1,289 @@
+{
+    "prescriptions": [
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPSE2528030060",
+            "mrse_id": "MRSE2528055129",
+            "kims_id": "KIMS-CS/EF/03",
+            "date_time": "12-12-2025 12:41 PM",
+            "date": "19/11/2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "ip_number": "JPSE2526030060",
+            "mrse_number": "MRSE2526055129",
+            "kims_cse_number": "KIMS-CSF/03",
+            "date": "04/12/2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ipw": "IPSE2526030060",
+            "mrse": "MRSE2526055129",
+            "kims": "KIMS-ICS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPRIPSE25260300080",
+            "hospital_id": "MSE2526055129",
+            "hospital": "KIMS-CS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ip": "IPSE2526030060",
+            "mrse": "MRSE2526055129",
+            "kims": "KIMS-ICS/E/F/03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPK/PSE2528030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS-CS/EF/03",
+            "date": "19-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "ip_number": "IPSE2526030060",
+            "mrse_number": "MRSE2526055129",
+            "hospital": "KIMS/CS/EF/03"
+        },
+        {
+            "patient_name": "Baby G4 TAMPUA IKSHANA",
+            "patient_id": "IPK/IPSE25260300082 (MRS2526055129)",
+            "date_time": "12-2025 12:32 PM",
+            "lab_test": {
+                "blood_cells": {
+                    "metamyelocytes": "null",
+                    "band_forms": "null",
+                    "polymorphs": "85%",
+                    "lymphocytes": "90%",
+                    "eosinophils": "0%",
+                    "monocytes": "6%",
+                    "basophils": "%",
+                    "prolymphocytes": "0-2%",
+                    "abnormal_cells": "null",
+                    "plasma_cells": "null",
+                    "atypical_cells": "null",
+                    "reactive_lymphocytes": "null"
+                },
+                "arterial_blood_gases": {
+                    "ph": "7.35",
+                    "pco2": "37 mmHg",
+                    "po2": "179 mmHg",
+                    "cna+": "146 mmol/L",
+                    "ck+": "3.7 mmol/L",
+                    "ccl": "1.43 mmol/L",
+                    "cca++": "2.3 mmol/L",
+                    "clac": "4.1 mmol/L",
+                    "cthb": "g/dL",
+                    "so2": "100%",
+                    "hctc": "38%",
+                    "fo2hbe": "%",
+                    "fco2hbe": "%",
+                    "ca++": "1.40",
+                    "fmethb": "%",
+                    "fhhbe": "%",
+                    "ctbil": "null",
+                    "chco3(p.stc)": "21.3 mmol/L",
+                    "chco3(p)c": "20.4 mmol/L",
+                    "ctco2(b)c": "null",
+                    "ctco2(p)c": "null",
+                    "cto2e": "Vol%",
+                    "ch+c": "null",
+                    "ch+(t)c": "null",
+                    "thbc": "11.8 g/dL",
+                    "be(b)": "-4.7 mmol/L"
+                }
+            }
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "patient_id": "IP#IPSE2526030060",
+            "mrn": "MRSE2526055129",
+            "kims_id": "KIMS-ICS/EF/03",
+            "date": "20-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "ip_number": "IPSE2526030000",
+            "mrse_number": "MRSE2526055129",
+            "hospital": "KIMS/CS/EF/03",
+            "date": "21-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANAA",
+            "patient_id": "IP#PSE2528030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS-CS/EF/03",
+            "date": "21-11-2025"
+        },
+        {
+            "patient_name": "Baby Gut TAMPULA IKSHANA",
+            "ipf": "IPSE2526030090",
+            "mrs": "MRE2526055129",
+            "kims": "KIMS-ICS/EF03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "ip_number": "IPSE252030080",
+            "mrse_number": "MRSE2526055129",
+            "kims_icse_ef": "03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "patient_id": "IPk:IPSE2526030060 (MRSE25260055129)",
+            "hospital": "KIMS/ICS/EF/03"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "patient_id": "IPSE2526030080",
+            "mrn": "MRSE2526055129",
+            "hospital": "KIMS-CS/EF/03",
+            "date": "22-11-2025"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA KSHANA",
+            "patient_id": "IPkJPSE2526030060",
+            "mrn": "MRSE2526055129",
+            "kims": "KIMS/CS/EF/03",
+            "date_time": "1-12-2025 12:32 PM"
+        },
+        {
+            "patient_name": "Ikshana",
+            "age": "24",
+            "sex": "F",
+            "ip_no": "2526030060",
+            "ward": "12C",
+            "date": "07/11/20",
+            "chief_complaints": "hole of PA Bandy for Larynx VP VSD, Larynx Post ASD",
+            "history_of_present_illness": "A 24 yr old female child through Vag. She faints Hole of PA Bandy for Larynx VP VSD, Larynx Post ASD planned for Re-do sternotomy, VSD closure, PA banding & ASD closure. No Ulofow, CoCo, Weight loss, Bluish discoloration of lips",
+            "history_of_past_illness": {
+                "hypertension": "Nil Significant",
+                "heart_disease": "Rheum for 3 months",
+                "liver_disease": "Before",
+                "thyroid": "Anamcorda",
+                "any_other_specify": "hole of PA Bandy for Larynx VP VSD, Larynx Post ASD",
+                "known_case_of_pulmonary_TB": "Nil Significant",
+                "known_case_of_MRSA_VRE_Candida_auris_infection_fever_and_skin_rash": "Nil Significant",
+                "watery_stools": "Nil Significant",
+                "watery_red_eyes": "Nil Significant"
+            }
+        },
+        {
+            "PersonalHistory": {
+                "MaritalStatus": "Single",
+                "Habits": {
+                    "TobaccoUse": "No",
+                    "AlcoholUse": "No"
+                },
+                "Diet": "Veg",
+                "AnyOther": "Puu aep"
+            },
+            "FamilyHistory": {
+                "DiabetesDM": false,
+                "HypertensionHTN": false,
+                "AsthmaCOPD": false,
+                "TB": false,
+                "DrugAllergy": false,
+                "HeartDisease": false,
+                "KidneyDisease": false,
+                "LiverDiseases": false,
+                "Cancer": false,
+                "Stroke": false,
+                "Seizures": false,
+                "AnyOther": "J-mong-fogbn able to work with support"
+            },
+            "Allergies": {
+                "MedicationAllergy": false,
+                "Foods": "Clif wptPa Spn",
+                "AnyOther": "Bisfhe40a"
+            },
+            "OldMedicationReconciliation": {
+                "SourceOfPreviousMedicationList": {
+                    "PatientOldPrescription": false,
+                    "FamilyRecall": false,
+                    "PreviousDischargePapers": false,
+                    "Others": false,
+                    "ThisPatientIsNotOnAnyPrescriptions": true,
+                    "OverTheCounterMedicationsOrHerbalRemedies": false,
+                    "IncludedInTheTreatmentChart": false
+                }
+            },
+            "GeneralPhysicalExamination": {
+                "VitalSigns": {
+                    "PulseRate": "110",
+                    "HeartRate": "110",
+                    "BP": "98/60 mmHg",
+                    "RespRate": "27",
+                    "Temp": "98.6 F",
+                    "SpO2": "95",
+                    "Weight": "Kgs",
+                    "Built": "",
+                    "AnyOtherFindings": ""
+                },
+                "Appearance": {
+                    "PallorAnaemia": false,
+                    "Jaundice": false,
+                    "Cyanosis": false,
+                    "Edema": false,
+                    "Dyspnoea": false
+                },
+                "LNEnglargement": {
+                    "Cervical": false,
+                    "Axillary": false,
+                    "Inguinal": false,
+                    "OtherAreas": ""
+                }
+            }
+        },
+        {
+            "prescription_number": "1966",
+            "patient_name": "Giri Tampula Ikshana",
+            "ip_number": "E2526030060",
+            "date": "30/11/25",
+            "ward_department": "PITILU",
+            "drug_name": "INJ: FENTANYL",
+            "dosage": "50mcg",
+            "prescription_details": "prescribed_dosage: 300mcg | issued_dose: 300mcg"
+        },
+        {
+            "prescription_number": "1967",
+            "patient_name": "TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "100mcg",
+            "prescription_details": "10ml (1ampule)"
+        },
+        {
+            "prescription_number": "1964",
+            "patient_name": "Gh.TAMPULA IKSHANA",
+            "ip_number": "E2526030060",
+            "date": "26/11/25",
+            "ward_department": "PCTICU",
+            "drug_name": "INJ. FENTANYL",
+            "dosage": "50mcg",
+            "prescription_details": "prescribed_dosage: 500mcg | issued_dose: 500mcg"
+        },
+        {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+            "ip_no": "IPSE2526030060",
+            "umr_no": "MRSE2526055129",
+            "doctor_name": "DR. ANIL KUMAR. D",
+            "ward_room_bed": "PCTICU/PCTICU/BED-3",
+            "address": "25-8-620, SHANTHI NAGAR",
+            "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+            "_document_type": "death_summary",
+            "_ocr_text": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith",
+            "complete_document_text": "12202512:32PM NBbyAMPUKSHPPSE252603000RSE2526055129KMSCSF/03 Krishna Institute Of Medical Sciences Limited 1-8-31/1Minister RoadKrishna Nagar Colony KIMS Secunderabad SPITALS Phone/Fax:040-44885000/040-27840980 Email: assistance@kimshospitals.com || Website: www.kimshospitals.com DEPARTMENT TOF PAEDIATRIC CARDIOTHORACIC SURGERY DEATH SUMMARY PATIENT DETAILS Patient Name Baby Gir TAMPULA IKSHANA Age/Gender IP No. 2Ys4Ms)21Ds)/Female IPSE2526030060 Admn Date 15-11-2025 16:28 UMR No. MRSE2526055129 Death Date & 04-12-202507:24 Time Doctor Name DR.ANILKUMAR.D Specialization : PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/Bed:PCTICU/PCTICU/BED-3 Mobile No. Address 9948856831 25-8-620SHANTHINAGAR PRIMARY CONSULTANT DR.ANIL KUMAR DHARMAPURAM Paediatric Cardiothoracic Surgery consultant DIAGNOSIS Diagnosis: Large VSDASD,S/P PA Banding Surgery: Redo sternotomy. Redo ICR-PA Debanding,Intra cardiac repair of VSD/ASD done on 19/11/2025 CHIEF COMPLAINTS PRESENT HISTORY A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD,ASD closure,planned for Redo stemotomyVSD,ASD closure and PA Debanding PAST HISTORY 2 ycars 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur. Birth History DCDA.Twin 2 preterm34+2 week Emergency LSCS Abnormal dopplers/SGA-IUGR,Bt. Weight 1210 gram. H/o NlCU admission in view of preterm LBw care for 1 month.Later bad increased Rnwith"
+        }
+    ]
+}

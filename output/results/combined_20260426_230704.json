@@ -1,0 +1,506 @@
+{
+    "patient_details": {
+        "patient_name": "Anuaneylu Mutala, A",
+        "ip_no": "IP/PS/25/02/30000",
+        "umr_no": "UMR/0001/38702",
+        "age_gender": "57y(5) 5m(s) 7D(/Male",
+        "doctor_name": "DR. RAGHU KISHORE GALLA",
+        "ward_room_bed": "ICCU (E3)/E3CLICCUICLICCU7",
+        "address": "KIMS HOSPITALS",
+        "admission_date": "01-12-2025 07:09",
+        "death_date_time": "12/12/25 10:57 am",
+        "mobile_no": "9885091800",
+        "specialization": "CARDIOLOGY"
+    },
+    "investigations": [
+        {
+            "date": "01-12-2025",
+            "type": "ARTERIAL BLOOD GASES (ABG)",
+            "result": {
+                "PH": "7.13",
+                "PCO2": "60 mmHg",
+                "PO2": "52 mmHg",
+                "CNA+": "132 mmol/L",
+                "CK+": "4.0 mmol/L",
+                "CCL": "mmol/L",
+                "CCA++": "0.64 mmol/L",
+                "CLAC": "5.0 mmol/L",
+                "CGlu": "14.6 mmol/L"
+            }
+        },
+        {
+            "Parameter": "FO2HE",
+            "Result": "%",
+            "Normal_Range": "-.-%"
+        },
+        {
+            "Parameter": "FCOHB",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CA++(A)",
+            "Result": "0.57"
+        },
+        {
+            "Parameter": "FMETHB",
+            "Result": "%",
+            "Normal_Range": "-.-%"
+        },
+        {
+            "Parameter": "FHHBE",
+            "Result": "%",
+            "Normal_Range": "-.-%"
+        },
+        {
+            "Parameter": "CTBIL",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CHCO3(P,ST)C",
+            "Result": "16.4 mmol/L",
+            "Normal_Range": "-.- mmol/L"
+        },
+        {
+            "Parameter": "CHCO3-(P)C",
+            "Result": "20.0 mmol/L",
+            "Normal_Range": "22.0 - 28.0 mmol/L"
+        },
+        {
+            "Parameter": "CTCO2(B)C",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CTCO2(P)C",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CTOZE",
+            "Result": "Vol%",
+            "Normal_Range": "-.- Vd%"
+        },
+        {
+            "Parameter": "CHIC",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CHH(T)C",
+            "Result": "null"
+        },
+        {
+            "Parameter": "THBC",
+            "Result": "14.6 g/L",
+            "Normal_Range": "13.5 - 18.0 g/L"
+        },
+        {
+            "Parameter": "BE(B)",
+            "Result": "-10.0 mmol/L",
+            "Normal_Range": "-2.0 - 3.0 mmol/L"
+        },
+        {
+            "Parameter": "CBASE(B,OX)C",
+            "Result": "null"
+        },
+        {
+            "Parameter": "CBASE(ECF,OX)C",
+            "Result": "-9.2",
+            "Normal_Range": "null"
+        },
+        {
+            "parameter": "HBSAG",
+            "result": "Negative(0.09)",
+            "normal_range": "Negative : 0.0 - 0.89 Borderline : 0.90 - 0.99 Positive : >= 1.0"
+        },
+        {
+            "parameter": "ANTI HCV (IGG)",
+            "result": "Non-Reactive(0.07)",
+            "normal_range": "Non-Reactive: 0.0 - 0.89 Borderline: 0.90 - 0.99 Reactive: >= 1.0"
+        },
+        {
+            "parameter": "BLOOD GROUP",
+            "result": "G",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "RH (D) TYPING",
+            "result": "Positive(+ve)",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "HABNOGLOBIN",
+            "result": "10.5 gm%",
+            "normal_range": "13.0 - 17.0 gm%"
+        },
+        {
+            "parameter": "HABMATOCRIT(FCV)",
+            "result": "33.6 Vol%",
+            "normal_range": "40.0 - 50.0 Vol%"
+        },
+        {
+            "parameter": "RBC COUNT",
+            "result": "4.28 Millions/cumm",
+            "normal_range": "4.5 - 5.5 Millions/cumm"
+        },
+        {
+            "parameter": "WBC COUNT",
+            "result": "19,280 cells/cumm",
+            "normal_range": "4000 - 10000 cells/cumm"
+        },
+        {
+            "parameter": "PLATELET COUNT",
+            "result": "2.76 Lakhs/Cumm",
+            "normal_range": "1.5 - 4.1 Lakhs/Cumm"
+        },
+        {
+            "parameter": "MEAN CELL VOLUME (MCV)",
+            "result": "78.6",
+            "normal_range": "83 - 101"
+        },
+        {
+            "parameter": "MEAN CELL HEMOGLOBIN (MCH)",
+            "result": "24.5 pg",
+            "normal_range": "27 - 32 pg"
+        },
+        {
+            "parameter": "MEAN CELL HEMOGLOBIN CONCENTRATION (MCHC)",
+            "result": "31.3 g/l",
+            "normal_range": "31.5 - 34.5 g/l"
+        },
+        {
+            "parameter": "RDW-CV",
+            "result": "16.1 %",
+            "normal_range": "11.6 - 14.0 %"
+        },
+        {
+            "parameter": "BLASTS",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "PROMYELOCYTES",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "MYELOCYTES",
+            "result": "03",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "METAMYELOCYTES",
+            "result": "02",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "BAND FORMS",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "parameter": "POLYMORPHS",
+            "result": "72 %",
+            "normal_range": "40 - 80 %"
+        },
+        {
+            "parameter": "LYMPHOCYTES",
+            "result": "15 %",
+            "normal_range": "20 - 40 %"
+        },
+        {
+            "parameter": "EOSINOPHILS",
+            "result": "02 %",
+            "normal_range": "1.0 - 6.0 %"
+        },
+        {
+            "parameter": "MONOCYTES",
+            "result": "06 %",
+            "normal_range": "2.0 - 10.0 %"
+        },
+        {
+            "parameter": "BASOPHILS",
+            "result": "00",
+            "normal_range": "0 - 2 %"
+        },
+        {
+            "parameter": "PH",
+            "result": "7.056",
+            "normal_range": "7.350 - 7.450"
+        },
+        {
+            "parameter": "PCO2",
+            "result": "45.0 mmHg",
+            "normal_range": "32.0 - 45.0 mmHg"
+        },
+        {
+            "parameter": "PO2",
+            "result": "508 mmHg",
+            "normal_range": "75.0 - 100.0 mmHg"
+        },
+        {
+            "parameter": "CNA+",
+            "result": "132 mmol/L",
+            "normal_range": "134.0 - 146.0 mmol/L"
+        },
+        {
+            "parameter": "CK+",
+            "result": "3.3 mmol/L",
+            "normal_range": "3.5 - 5.5 mmol/L"
+        },
+        {
+            "parameter": "CCA++",
+            "result": "1.02 mmol/L",
+            "normal_range": "1.15 - 1.32 mmol/L"
+        },
+        {
+            "parameter": "CCL",
+            "result": "108 mmol/L",
+            "normal_range": "96 - 108 mmol/L"
+        },
+        {
+            "parameter": "CGW",
+            "result": "335 mmol/L",
+            "normal_range": "3.9 - 6.1 mmol/L"
+        },
+        {
+            "parameter": "CLAC",
+            "result": "14.4 mmol/L",
+            "normal_range": "0.5 - 1.6 mmol/L"
+        },
+        {
+            "parameter": "CCREA",
+            "result": "null"
+        },
+        {
+            "parameter": "CTHB",
+            "result": "10.6 g/dL",
+            "normal_range": "-. g/dL"
+        },
+        {
+            "parameter": "SO2",
+            "result": "99.4 %",
+            "normal_range": "-. %"
+        },
+        {
+            "parameter": "HCTC",
+            "result": "32.9 %",
+            "normal_range": "-. %"
+        },
+        {
+            "parameter": "FCOHB",
+            "result": "null"
+        },
+        {
+            "parameter": "FHHBE",
+            "result": "0.6 %",
+            "normal_range": "-. %"
+        },
+        {
+            "parameter": "FMETHB",
+            "result": "0.5 %",
+            "normal_range": "-. %"
+        },
+        {
+            "parameter": "FO2HE",
+            "result": "98.5 %",
+            "normal_range": "-. %"
+        },
+        {
+            "parameter": "CTBIL",
+            "result": "null"
+        },
+        {
+            "parameter": "CBASE(B)C",
+            "result": "-17.6 mmol/L",
+            "normal_range": "-. mmol/L"
+        },
+        {
+            "parameter": "CBASE(ECF)C",
+            "result": "-16.3 mmol/L",
+            "normal_range": "-. mmol/L"
+        },
+        {
+            "parameter": "CHCO3(P,ST)C",
+            "result": "11.4 mmol/L",
+            "normal_range": "-. mmol/L"
+        },
+        {
+            "parameter": "CTO2E",
+            "result": "16.1 Vd%",
+            "normal_range": "-. Vd%"
+        },
+        {
+            "parameter": "CHCO3(P)C",
+            "result": "22.0 - 28.0 mmol/L",
+            "normal_range": "-. mmol/L"
+        },
+        {
+            "parameter": "CTCO2(B)C",
+            "result": "null"
+        },
+        {
+            "parameter": "CTCO2(P)C",
+            "result": "null"
+        },
+        {
+            "parameter": "CTO2C",
+            "result": "null"
+        },
+        {
+            "parameter": "CPK-MB",
+            "result": "2.65 ng/ml",
+            "normal_range": "1.04 - 4.55 ng/ml"
+        },
+        {
+            "parameter": "TROPONIN-I",
+            "result": "17.76 pg/ml",
+            "normal_range": "0.5 - 12.0 pg/ml"
+        },
+        {
+            "parameter": "SODIUM",
+            "result": "136.9 mmol/L",
+            "normal_range": "137 - 145 mmol/L"
+        },
+        {
+            "parameter": "POTASSIUM",
+            "result": "4.0 mmol/L",
+            "normal_range": "3.5 - 5.1 mmol/L"
+        }
+    ],
+    "vitals": [
+        {
+            "date": "03-04-2021",
+            "time": "11:24 PM",
+            "BP": "170/100 mmHg",
+            "RR": "20/mh",
+            "SPO2": "98% AT RA",
+            "CVS": "S1S2+",
+            "RS": "BAE+",
+            "PIA": "Soft",
+            "CNS": "No FND"
+        },
+        {
+            "Parameter": "Parameter",
+            "Result": "Result",
+            "Normal_Range": "Normal Range"
+        },
+        {
+            "Parameter": "COLOUR",
+            "Result": "Light Yellow",
+            "Normal_Range": "Pale yellow to amber"
+        },
+        {
+            "Parameter": "APPEARANCE",
+            "Result": "Slightly turbid",
+            "Normal_Range": "Clear"
+        },
+        {
+            "Parameter": "REACTION (PH)",
+            "Result": "6.0",
+            "Normal_Range": "4.5 to 8.0"
+        },
+        {
+            "Parameter": "SPECIFIC GRAVITY",
+            "Result": "1.014",
+            "Normal_Range": "1.005 to 1.025"
+        },
+        {
+            "Parameter": "GLUCOSE",
+            "Result": "++",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "PROTEIN",
+            "Result": "++",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "KETONE BODIES",
+            "Result": "Negative",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "BILE SALTS",
+            "Result": "Normal",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "BILIRUBIN",
+            "Result": "Negative",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "NITRATE",
+            "Result": "null",
+            "Normal_Range": "null"
+        },
+        {
+            "Parameter": "UROBILINOGEN",
+            "Result": "Normal",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "BLOOD",
+            "Result": "Present",
+            "Normal_Range": "Negative"
+        },
+        {
+            "Parameter": "ERYTHELIAL CELLS",
+            "Result": "Nil",
+            "Normal_Range": "Negative or rare <= 2/HPF"
+        },
+        {
+            "Parameter": "PUS CELLS",
+            "Result": "25 - 30/HPF",
+            "Normal_Range": "Negative (=2/HPF)"
+        },
+        {
+            "Parameter": "R.B.C.",
+            "Result": "20 - 25/HPF",
+            "Normal_Range": "Negative or rare (<=2/HFF)"
+        },
+        {
+            "Parameter": "CASTS",
+            "Result": "Nil",
+            "Normal_Range": "0 - 5 hyaline casts/HPF"
+        },
+        {
+            "Parameter": "CRYSTALS",
+            "Result": "Nil",
+            "Normal_Range": "Negative - occasional"
+        },
+        {
+            "Parameter": "OTHERS",
+            "Result": "Bacteria present",
+            "Normal_Range": "null"
+        },
+        {
+            "Parameter": "NOTE",
+            "Result": "null",
+            "Normal_Range": "null"
+        },
+        {
+            "Parameter": "HV 1 & 2A antibody test",
+            "Result": "Non-Reactive(0.1Q)",
+            "Normal_Range": "Non-Reactive: 0.0 < 0.89; Borderline: 0.90 - 0.99; Reactive: >= 1.0"
+        },
+        {
+            "BP": "165/93 mmHg",
+            "HR": "113 BPM",
+            "Temp": "98.6 °F",
+            "Spo2": "89",
+            "RR": "20 RPM",
+            "Level of Consciousness": "Unresponsive",
+            "Weight": "130 Kg",
+            "Height": "160 cm",
+            "BMI": "Obese 50.78"
+        }
+    ],
+    "cause_of_death": {
+        "cardiorespiratory arrest": "Yes",
+        "septic shock": "Yes",
+        "acute kidney injury": "Yes",
+        "CAD-Posterior wall MI with ventricular fibrillation": "Yes",
+        "status post arrest revival hypoxic encephalopathy": "Yes",
+        "hypertension": "Yes",
+        "diabetes mellitus": "Yes"
+    }
+}

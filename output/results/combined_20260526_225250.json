@@ -1,0 +1,132 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Ramapula",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANNE RUMAR MD",
+                "department": "CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "receiving_details": {
+                "received_via": "Wheel-Chair",
+                "receiving_date_time": "15-11-2025 19:30",
+                "duty_doctor": "Dr P.Anil",
+                "ward_details": "15/11/2025 07:30"
+            },
+            "handing_of_valuables": "None",
+            "vitals": {
+                "blood_pressure": "100/56",
+                "blood_pressure_unit": "mmHg",
+                "spo2": "98",
+                "spo2_mode": "%RA",
+                "level_of_consciousness": "Alert",
+                "heart_rate": "112",
+                "heart_rate_unit": "BPM",
+                "temperature": "98.2",
+                "temperature_unit": "F",
+                "respiratory_rate": "30",
+                "respiratory_rate_unit": "RPM",
+                "weight": "6.4",
+                "weight_unit": "Kg",
+                "height": "74",
+                "height_unit": "cm",
+                "bmi": "Underweight 10.96"
+            },
+            "assessment": {
+                "orientation_to_patient": "Room, A/C, TV, Nurse call bell, F&B Service",
+                "speech": "Slurred",
+                "impairment_disability": "None",
+                "ability_to_eat": "Fully dependent",
+                "allergies_adverse_reactions": "None",
+                "medication_reconciliation": "NA",
+                "source_of_previous_medication": "NA",
+                "sleeping_pattern": "Normal",
+                "respiration_breathing_pattern": "Normal",
+                "gastrointestinal_condition": "Normal",
+                "bowel": "Regular",
+                "bladder": "Normal",
+                "skin": "Warm",
+                "pressure_sore": "None",
+                "fluid_intake_process": "NA",
+                "appetite": "NA",
+                "diet": "NA",
+                "intake_mode": "NA",
+                "coping_mechanism": "NA",
+                "family_needs": "NA",
+                "spiritual_needs": "NA",
+                "language_spoken": "Telugu",
+                "pain_assessment": "No Pain(0)"
+            },
+            "completed_by": "KIMS HOSPITALS",
+            "task_completed_time": "NA"
+        },
+        {
+            "vitals": {
+                "blood_pressure_unit": "mmHg",
+                "spo2_mode": "%RA",
+                "heart_rate_unit": "BPM",
+                "temperature_unit": "F",
+                "respiratory_rate_unit": "RPM",
+                "weight_unit": "Kg",
+                "height_unit": "cm"
+            },
+            "completed_by": "G Manisree",
+            "task_completed_time": "15-11-2025 19:45"
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

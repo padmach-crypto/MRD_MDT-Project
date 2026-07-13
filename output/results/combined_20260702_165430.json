@@ -1,0 +1,269 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mr Venu Gopal Rao D",
+                "age_gender": "73Y(s) 4M(s) 25D(s)/Male",
+                "ip_no": "IPSE2627003593",
+                "umr_no": "UMR0001145015",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "ICCU (B3)/B3CLICCU/CLICCU3",
+                "address": "3-6-36/ 11 HEMAYATH NAGAR",
+                "mobile_no": "8008953245",
+                "admission_date": "26-04-2026 18:33",
+                "death_date_time": "29-04-2026 02:20"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant Cardiologist"
+                },
+                {
+                    "name": "Dr Sumitha",
+                    "specialization": "Nephrology"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "TPI"
+            },
+            "clinical_information": {
+                "chief_complaints": "Chest pain since morning 11am.",
+                "present_history": "A patient is a known case of HTN, DM, CKD presented with complaints of chest pain associated with sweating & SOB since morning 11am. Altered sensorium went to local hospital found to have ECG changes BP=80/60 →HR= 65bpm, Tab Clopilab 300mg, Tab Ecosprin 300mg, Tab Rosuvos 40mg, start given 2D Echo RWMA in LAD severe LV Dysfunction, Moderate MR advised CAG + revascularized. Admitted for further evaluation and management.",
+                "past_history": "HTN, DM, CAG"
+            },
+            "cause_of_death": {
+                "immediate": "Multiple episodes of ventricular tachycardia → 200 J DC shock → TPI dependent",
+                "antecedent": "Acute kidney injury",
+                "underlying": "CAD-Posterior wall MI ventricular fibrillation"
+            },
+            "death_summary": {
+                "death_declared_on": "29-04-2026",
+                "death_declared_time": "02:20"
+            },
+            "course_in_hospital": "Patient presented with above mentioned complaints on evaluation diagnosis as CAD - ACS - QRBBB AWMI, Primary AV block with severe LV dysfunction, Severe MR, ADHF FC-IV, Cardiogenic shock SCAI-C, Severe Lactic acidosis, Intubated in view of respiratory distress and kept mechanical ventilation. Emergency IABP + TPI done on 26/04/2026. Nephrology (Dr. Sumitha) consultation taken in view of Metabolic acidosis and hyperkalemia, advised CVV HDF. HD catheter placed at right IJV and CVV HDF started. During IABP and TPI patient had multiple VTS reverted to SR with I.V. cordarone, Betaloc and D. C Shock (200 J x 5 times). During hospital stay patient treated with I.V. Antibiotics (Magnex forte 1.5 gm), antiplatelets, statins, anticoagulants, antiarrhythmic, inotropes, betablockers and other supportive medications. TPI removed on 27/04/2026. Patient had bradycardia, ECG - CHB, TPI done on 27/04/2026, CAG showed Triple vessel disease, POBA to LAD & D1 done on 27/04/2026. CVV HDF continued USG abdomen showed right minimal",
+            "on_examination": {
+                "pulse_rate": "76/min",
+                "respiratory_rate": "18/min",
+                "blood_pressure": "70/50mmHg",
+                "spo2": "90% AT RA",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft",
+                "cns": "No FND"
+            }
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "29/04/2026 02:29",
+            "measurements": {
+                "rate": "143",
+                "pr": "123",
+                "qrsd": "124",
+                "qt": "329",
+                "qtc": "508"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "144",
+                "t": "-34"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "Analysis Error (70)"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "0.15",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "measurements": {
+                "rate": "70",
+                "pr": "234",
+                "qrsd": "166",
+                "qt": "500",
+                "qtc": "539"
+            },
+            "axis": {
+                "p": "73",
+                "qrs": "94",
+                "t": "96"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "Ventricular paced rhythm",
+                "No further analysis attempted due to paced rhythm"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "25",
+                "limb_mm_per_mv": "19.0",
+                "chest_mm_per_mv": "18.0"
+            }
+        },
+        {
+            "date_time": "28/04/2026 05:06",
+            "measurements": {
+                "rate": "64",
+                "pr": "172",
+                "qrsd": "172",
+                "qt": "341",
+                "qtc": "529"
+            },
+            "axis": {
+                "p": "64",
+                "qrs": "64",
+                "t": "94"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "ABNORMAL ECG - UNCONFIRMED DIAGNOSIS",
+            "interpretation_notes": [
+                "No further analysis attempted due to paced rhythm",
+                "Baseline wander in lead(s) I III AVL aVL V4 V6"
+            ]
+        },
+        {
+            "date_time": "27/04/2026 05:28",
+            "measurements": {
+                "rate": "78",
+                "pr": "137",
+                "qrsd": "189",
+                "qt": "382",
+                "qtc": "436"
+            },
+            "axis": {
+                "p": "74",
+                "qrs": "-60",
+                "t": "87"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "ABNORMAL ECG",
+            "interpretation_notes": [
+                "SIMS rhythm, consider left anterior fascicular block",
+                "QRS >100, T 100, Q 175",
+                "Q 382, ST >0.5mV, ST >0.8mV, II III AVF"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "1 cm to 2 cm per sec",
+                "limb_mm_per_mv": "1 cm to 2 cm per sec",
+                "chest_mm_per_mv": "1 cm to 2 cm per sec"
+            }
+        },
+        {
+            "date_time": "26-Apr-26 06:26:51 PM",
+            "measurements": {
+                "rate": "167",
+                "pr": "50",
+                "qrsd": "224",
+                "qt": "573",
+                "qtc": "573"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "141",
+                "t": "-35"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed ECG",
+            "interpretation_notes": [
+                "Sinus rhythm.",
+                "Ventricular premature complex.",
+                "Probable left atrial enlargement.",
+                "Nonspecific intraventricular conduction delay.",
+                "Probable ischemia, anterolateral 1ds.",
+                "Baseline wander in leads I,II,III,AVL,AVF."
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "20",
+                "limb_mm_per_mv": "0.1",
+                "chest_mm_per_mv": "0.1"
+            }
+        },
+        {
+            "date_time": "26/04/2026 19:04",
+            "measurements": {
+                "rate": "12",
+                "pr": "154",
+                "qrsd": "141",
+                "qt": "476",
+                "qtc": "56"
+            },
+            "axis": {
+                "p": "56",
+                "qrs": "-61",
+                "t": "84"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "UNCONFIRMED DIAGNOSIS",
+            "interpretation_notes": [
+                "Sinus rhythm",
+                "Prolonged PR interval",
+                "Probable left atrial enlargement",
+                "Microsystolic fraction (acute LAB)",
+                "Baseline number in Leads II III aVL"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "10",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        },
+        {
+            "date_time": "26/04/2026 21:06",
+            "measurements": {
+                "rate": "70",
+                "pr": "195",
+                "qrsd": "171",
+                "qt": "488",
+                "qtc": "526"
+            },
+            "axis": {
+                "p": "-9",
+                "qrs": "-72",
+                "t": "93"
+            },
+            "lead_placement": "12 Leads; Standard Placement",
+            "diagnosis": "ABNORMAL ECG - Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "Ventricular-paced rhythm",
+                "No further analysis attempted due to paced rhythm",
+                "Baseline wander in leads(s) V1 V2 V3 V5 V6"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "10",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

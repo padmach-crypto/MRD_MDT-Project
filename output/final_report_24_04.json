@@ -1,0 +1,286 @@
+{
+    "patient_details": {
+        "patient_name": "Baby Girl TAMPULA IKSHANA",
+        "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+        "ip_no": "IPSE2526030060",
+        "umr_no": "MRSE2526055129",
+        "doctor_name": "DR. ANIL KUMAR. D",
+        "ward_room_bed": "PCTICU/PCTICU/BED-3",
+        "address": "25-8-620, SHANTHI NAGAR",
+        "mobile_no": "9948856831",
+        "ip_number": "IP2526030060",
+        "mrse_number": "MRSE2528055129",
+        "kims_cs_ef": "03",
+        "mr_number": "MR2526055129",
+        "kims": "KIMS-ICS/EF/03",
+        "kims_icsef": "03"
+    },
+    "sections": {
+        "diagnosis": "Large VSD, ASD, S/P PA Banding",
+        "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+        "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+        "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+        "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+        "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD with features",
+        "death_summary": {
+            "death_date": "04-12-2025",
+            "time_of_death": "07:24",
+            "cause_of_death": {
+                "immediate_cause": "ARDS",
+                "antecedent_cause": "Sepsis with shock",
+                "underlying_cause": "S/p VSD, ASD, S/p PA Debanding"
+            }
+        },
+        "inpatient_assessment_record": {
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pr": "112/min",
+                "rr": "29/min",
+                "bp": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvss": "S1S2+",
+                "rs": "B/L AE+, clear",
+                "p_a": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "abdominal_distension": "Baby had abdominal distension not passing stools screening USG abdomen done s/o gaseous distension of bowel loops with fecal loaded large intestine.",
+            "x_ray_ect_abdomen": "X-ray erect abdomen was done s/o pneumoperitoneum.",
+            "paediatric_surgeon_opinion": "paediatric surgeon opinion was taken and baby was taken for exploratory laporotomy with resection of gangrenous bowel and ileostomy was done.",
+            "clinical_deterioration": "In view of clinical deterioration repeat blood culture, serial ABG were sent.",
+            "blood_culture_acinetobacter_baumannii": "Blood culture suggestive of Acinetobacter Baumannii, infectious diseases specialist reconsultation done, antibiotics were upgraded according to sensitivity.",
+            "hemodynamics": "Baby had difficulty in maintaining saturations and hemodynamics (BP) required escalation of inotropic and ventilatory support.",
+            "desaturation_with_bradycardia": "Baby had frequent episodes of desaturation with bradycardia on 04/12/2025 requiring escalation of inotropes (Inj. Adrenaline and bag and tube ventilation followed by maximal ventilatory and inotropic support).",
+            "ph": "7.47",
+            "pco2": "29 mmHg",
+            "po2": "227 mmHg",
+            "cna+": "137 mmol/L",
+            "ck+": "3.7 mmol/L",
+            "ccl": "mmol/L",
+            "cca++": "0.73 mmol/L",
+            "clac": "1.7 mmol/L",
+            "cglu": "4.8 mmol/L",
+            "cthb": "g/dL",
+            "so2": "100%",
+            "hctc": "33%",
+            "fo2hbe": "%",
+            "fcohb": null,
+            "ca++": "0.75",
+            "fmethb": "%",
+            "fhhbe": "%",
+            "ctbil": null,
+            "chco3_p_st_c": "23.6 mmol/L",
+            "chco3_p_c": "21.1 mmol/L",
+            "ctco2_b_c": null,
+            "ctco2_p_c": null,
+            "cto2e": "Vol%",
+            "ch_c": null,
+            "ch_t_c": null,
+            "thbc": "10.2 g/dL",
+            "be_b": "-1.8 mmol/L",
+            "cbase_b_ox_c": null,
+            "cbase_ecf_ox_c": "-2.6"
+        },
+        "discharge_summary": {
+            "operation_notes": {
+                "diagnosis": "Large VSD/ASD. S/p PA Banding"
+            },
+            "surgery": "Redo sternotomy and Redo ICR-PA Debanding. Intra cardiac repair of VSD/ASD (19/11/2025)",
+            "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+            "procedure": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch. TV tested, found competent. ASD repaired with a pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done.",
+            "course_in_the_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure. Planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+            "investigations": [
+                {
+                    "datetime": "19/11/2025",
+                    "description": "Redo sternotomy and Redo ICR-PA Debanding. Intra cardiac repair of VSD/ASD"
+                },
+                {
+                    "datetime": "20/11/2025",
+                    "description": "Electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, seizures. Baby was re-intubated and continued on mechanical ventilation support. Started on Inj. Phenobarbitone. Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj. Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. In due course baby had persistent hypokalemia potassium"
+                }
+            ],
+            "resuscitative_efforts": "Despite all resuscitative efforts and maximal supportive management, the baby could not be revived and was declared dead at 07:24 AM on 4th December 2025.",
+            "ph": "7.48",
+            "pco2": "25 mmHg",
+            "po2": "247 mmHg"
+        },
+        "doctor_notes": {
+            "corrections_given": "given and maintenance was continued.",
+            "central_line_reinserted": "On 26th November 2025, reinserted central line under all aseptic conditions.",
+            "baby_shifted_to_picu": "Later baby was shifted to PICU.",
+            "baby_on_mechanical_ventilatory_support": "Baby was continued on mechanical ventilatory support.",
+            "cto2e": "Vol%",
+            "ch_c": null,
+            "ch_t_c": null,
+            "thbc": "15.2 g/dL",
+            "be_b": "-4.4 mmol/L",
+            "cbase_b_ox_c": null,
+            "cbase_ecf_ox_c": "-4.3"
+        }
+    },
+    "investigations": [
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "PH",
+            "result": "7.30",
+            "normal_range": "7.350-7.450"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "PCO2",
+            "result": "45 mmHg",
+            "normal_range": "32.0-45.0 mmHg"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "PO2",
+            "result": "64 mmHg",
+            "normal_range": "75.0-100.0 mmHg"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CNA+",
+            "result": "135 mmol/L",
+            "normal_range": "134.0-146.0 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CK+",
+            "result": "3.8 mmol/L",
+            "normal_range": "3.5-5.5 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CCL",
+            "result": "mmol/L",
+            "normal_range": "96-108 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CCA++",
+            "result": "1.18 mmol/L",
+            "normal_range": "1.15-1.32 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CLAC",
+            "result": "0.8 mmol/L",
+            "normal_range": "0.5-1.6 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CGLU",
+            "result": "3.9 mmol/L",
+            "normal_range": "3.9-6.1 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CTHB",
+            "result": "g/dL",
+            "normal_range": "-.- g/dL"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "SO2",
+            "result": "90%",
+            "normal_range": "-.- %"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "HCTC",
+            "result": "49%",
+            "normal_range": "-.- %"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "FO2HBE",
+            "result": "-.- %",
+            "normal_range": "-.- %"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "FCOHB",
+            "result": "-.- %",
+            "normal_range": "-.- %"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CA++(7.4)",
+            "result": "1.13",
+            "normal_range": "null"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "FMETHB",
+            "result": "%",
+            "normal_range": "null"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "FHHBE",
+            "result": "%",
+            "normal_range": "-.- %"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CTBIL",
+            "result": "-.- %",
+            "normal_range": "null"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CHCO3(P.ST)C",
+            "result": "21.3 mmol/L",
+            "normal_range": "-.- mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CHCO3-(P)C",
+            "result": "22.1 mmol/L",
+            "normal_range": "22.0-28.0 mmol/L"
+        },
+        {
+            "datetime": "19-11-2025 09:57",
+            "parameter": "CTCO2(B)C",
+            "result": "null",
+            "normal_range": "null"
+        },
+        {
+            "datetime": "19-11-2025 13:13",
+            "ph": "7.47",
+            "pco2": "29 mmHg",
+            "po2": "227 mmHg",
+            "cna+": "137 mmol/L",
+            "ck+": "3.7 mmol/L",
+            "ccl": "mmol/L",
+            "cca++": "0.73 mmol/L",
+            "clac": "1.7 mmol/L",
+            "cglu": "4.8 mmol/L",
+            "cthb": "g/dL",
+            "so2": "100%",
+            "hctc": "33%",
+            "fo2hbe": "%",
+            "fcohb": null,
+            "ca++": "0.75",
+            "fmethb": "%",
+            "fhhbe": "%",
+            "ctbil": null,
+            "chco3_p_st_c": "23.6 mmol/L",
+            "chco3_p_c": "21.1 mmol/L",
+            "ctco2_b_c": null,
+            "ctco2_p_c": null,
+            "cto2e": "Vol%",
+            "ch_c": null,
+            "ch_t_c": null,
+            "thbc": "10.2 g/dL",
+            "be_b": "-1.8 mmol/L",
+            "cbase_b_ox_c": null,
+            "cbase_ecf_ox_c": "-2.6"
+        },
+        {
+            "datetime": "19-11-2025 14:18",
+            "ph": "7.48",
+            "pco2": "25 mmHg",
+            "po2": "247 mmHg"
+        }
+    ]
+}

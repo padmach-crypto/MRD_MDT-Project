@@ -1,0 +1,511 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025."
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "operative_details": {
+                "operation_diagnosis": "Large VSD, ASD, S/P PA Banding",
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "findings": "Not specified",
+                "procedure_notes": "Not specified",
+                "re_exploration": "Not specified"
+            },
+            "cause_of_death": {
+                "immediate": "ARDS",
+                "antecedent": "Sepsis with shock",
+                "underlying": "S/p VSD, ASD, S/p PA Debanding"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium correctonsweregivenand maintenancawas. continud.Onz6thNovember 2025 reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg: abdomen: done: s/o gaseous distensjono. paediaic. surgeon. opinonwastaken. andbabywas. taken. forexoloratony aporotonywh. resectono gangrenousboweland ostomywas. done InywofdinicaldeterioraonrepatbloodculuresonalABG were-sent Bood. cuifuresuggestiveof Acinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere: upgradedaccording fo-sensity. Babyhad. dffcuynmainaningsatrtonsand hemodynamics(Bp)requred. escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes. pt desaturaionwthbradycadiaono/2/205 regurng. escalation. ofinotropesn Adrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement. the babycoud. notbetevved and wasdeclared. deacar 0724 AMon 4thDecember/2025"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [
+        {
+            "summary_period": "16/11/2025 7:00AM to 17/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "07:55",
+                    "notes": [
+                        "HAND OVER TAKEN NOTES",
+                        "CASE OF PABONDING",
+                        "BED SIDE ROUND DONE",
+                        "VITLAS STBLE",
+                        "NO FEVER SPOKEN",
+                        "MEDICARION GIVEN",
+                        "NO FRESH COMPLAINTS"
+                    ]
+                },
+                {
+                    "documented_by": "Britha",
+                    "documented_on": "16-11-2025",
+                    "time": "08:04",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MARY"
+                    ]
+                },
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "13:44",
+                    "notes": [
+                        "BED SIDE ROUND DONE",
+                        "VITALS STABLE",
+                        "NO FEVER SPIKEN",
+                        "MEDICATION GIVEN",
+                        "DOCTOR ROUNDDONE",
+                        "NO FRESH COMPLAINTS"
+                    ]
+                },
+                {
+                    "documented_by": "Mary",
+                    "documented_on": "16-11-2025",
+                    "time": "18:16",
+                    "notes": [
+                        "BED SIDE ROUND DONE",
+                        "VITALS STABLE",
+                        "NO FEVER SPIKEN",
+                        "MEDICATION GIVEN",
+                        "NEB GIVEN",
+                        "NO FRESH COMPLSINTS",
+                        "HAND OVER GIVEN BY RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "16-11-2025",
+                    "time": "20:48",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN MARY",
+                        "VISITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "15/11/2025 7:00AM to 16/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "15-11-2025",
+                    "time": "19:47",
+                    "notes": [
+                        "CASE RECEIVED FROM ML TO 12THC",
+                        "VISITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "INITIAL ASSESSMENT DONE",
+                        "ROOM ORIENTATION DONE",
+                        "MOUTH WASH AND BODY WASH EXPLAINED",
+                        "CASE HAND OVER GIVEN TO RN BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "15-11-2025",
+                    "time": "20:35",
+                    "notes": [
+                        "CASE HAND OVER GIVEN RN MANISRE",
+                        "CASE OF PA BONDING",
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES"
+                    ]
+                }
+            ]
+        },
+        {
+            "summary_period": "17/11/2025 7:00AM to 18/11/2025 7:00AM",
+            "progress_notes": [
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "07:22",
+                    "notes": [
+                        "NEBULIZATION GIVEN AS PER CHART",
+                        "NO FEVER SPIKE",
+                        "CASE HAND OVER GIVEN TO RN BRINTHA"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "10:28",
+                    "notes": [
+                        "and over given m manisree",
+                        "case of pa bonding",
+                        "vitals stable",
+                        "medication given",
+                        "soft diet"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "17:58",
+                    "notes": [
+                        "VITALS STABLE",
+                        "MEDICATION GIVEN",
+                        "NO FREASH COMPAINTES"
+                    ]
+                },
+                {
+                    "documented_by": "Brintha",
+                    "documented_on": "17-11-2025",
+                    "time": "20:01",
+                    "notes": [
+                        "VITALS STABLE",
+                        "NO FRESH COMPLAINTES",
+                        "HAND OVER GIVEN RN MANISREE"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "17-11-2025",
+                    "time": "20:54",
+                    "notes": [
+                        "CASE HAND OVER GIVEN BY RN BRINTHA",
+                        "VIITED CHILD BED SIDE",
+                        "ASSESS THE CHILD GENERAL CONDITION",
+                        "CHILD IS CONSCIOUS,COHERENT",
+                        "CONTINUE SAME TREATMENT"
+                    ]
+                },
+                {
+                    "documented_by": "G Manisree",
+                    "documented_on": "18-11-2025",
+                    "time": "01:05",
+                    "notes": [
+                        "NEBULIZATIONS GIVEN AS PER CHART",
+                        "CHILD IS SLEEPING WELL",
+                        "NO FEVER SPIKES"
+                    ]
+                }
+            ]
+        },
+        {
+            "progress_notes": [
+                {
+                    "notes": "Date: | ProgrmenMan20202.08 | WAITNGFOR SURGERY | WO.FEVEASPIKES | CHILDISSLEEPINGWELC. | i,l"
+                }
+            ]
+        },
+        {
+            "summary_period": "04-12-2025 to 20-11-2025",
+            "progress_notes": [
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "08:00",
+                    "notes": [
+                        "CASE HAND OVER TAKEN FROM RN RN SAMHITHA",
+                        "CASE VENTRICULAR SEPTAL DEFECT = PULMONARY ARTERY BANDING",
+                        "SURGERY VENTRICULAR SEPTAL DEFECT = PULMONARY ARTERY RE BANDING",
+                        "ASSESS THE GENERAL CONDITION OF THE BABY",
+                        "BABY WAS SEMICOUNICOUS",
+                        "BABY WAS VENTILATOR SUPPORT",
+                        "VCV MODE",
+                        "FIO2 60",
+                        "TV 60",
+                        "RATE 30",
+                        "I:E 1:2",
+                        "PEEP 5",
+                        "PMAX 30",
+                        "DOS 19/11/25",
+                        "POD 1 ST",
+                        "ACCESS",
+                        "CENTRAL LINE",
+                        "ARTERIAL LINE",
+                        "PERIPHERAL LINE",
+                        "LAM LINE",
+                        "FOLEY'S CATHER",
+                        "ICD DRAINS RP=M",
+                        "ET TUBE 5 UNCUFFED",
+                        "INOTROPES SUPPORT",
+                        "INJ ADRENALINE 0.8 ML/HR ON FLOW",
+                        "INJ MILRONINE 0.7 ML/HR ON FLOW",
+                        "INJ CALCIUM 2 ML/HR ON FLOW",
+                        "INJ FRUSEMIDE 0.4 ML/HR ON FLOW",
+                        "IVF 20 ML/HR ON FLOW",
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "PERIPHERAL LINE FLUSHED",
+                        "PLAN FOR EXTRUBATION"
+                    ]
+                },
+                {
+                    "documented_by": "Vanaja",
+                    "documented_on": "20-11-2025",
+                    "time": "10:00",
+                    "notes": [
+                        "MONITERED THE VITALS AND RECORDED POST OPAERTIVE CARDIAC THEROIC CHART",
+                        "DRAINS MEASURED",
+                        "BABY HAVE FEVER SPIKES",
+                        "COLD SPONGE WAS GIVEN",
+                        "DR ANIL KUMAR SIR ROUNDS FOLLOWING"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2528055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "03/12/2025 7:00AM to 04/12/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 08:00",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "Samhitha",
+                    "documented_on": "03-12-2025 12:00",
+                    "assessment": "Risk for fall related to NOT KEEPING SIDE RAILS",
+                    "intervention": "Assess the patient physical and mental status and modified fall risk assessment. Educate the patient and family for prevention of fall/injury Orient the patient on room facility and nurse call bell",
+                    "evaluation": "Patient is prevented from fall"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526030050",
+                "ip_no": "IP#IPSE2526030050"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "03-12-2025 22:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis. *Monitor oxygen saturation using pulse oximetry. *Monitor arterial blood gases (ABGs) as indicated. *Assess the client's heart rate and blood pressure. *Assess the ventilator settings and alarm system every hour. *Maintain client in a High-Fowler's position as tolerated. Frequently check the position.",
+                    "rationale": "*Increasing Paco2 and decreasing PaO2 indicates respiratory failure. If the client's condition begins to fail, the respiratory rate and depth decreases and Paco2 begin to rise. *Assessment ensures that settings are accurate and alarms are functional. *Correct ET tube placement is important for effective mechanical ventilation. *Assessment ensures that settings are accurate and alarms are functional.",
+                    "evaluation": "*Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "04-12-2025 00:17",
+                    "assessment": "Risk for infections relate to invasive linesand colostomy site",
+                    "intervention": "Assess the skin condition of the patient. Encourage more oral fluids to maintain hydration Handle the patient for procedures with aseptic technique. Administer medications as advised by the consultant.",
+                    "rationale": "To prevent infection.",
+                    "evaluation": "Protected patient from getting infection"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR. D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "27/11/2025 7:00AM to 28/11/2025 7:00AM",
+            "care_plans": [
+                {
+                    "documented_by": "jayalakshmi",
+                    "documented_on": "27-11-2025 09:44",
+                    "assessment": "Impaired Spontaneous Ventilation(Mechanical ventilation.) related to surgery",
+                    "intervention": "*Observe for changes in the level of consciousness. *Assess the client's respiratory rate, depth, and pattern, including the use of accessory muscles. *Auscultate the lung for normal or adventitious breath sounds. *Assess the skin color, examine the lips and nailbeds for cyanosis.",
+                    "rationale": "*Early signs of hypoxia include disorientation, irritability, and restlessness. While lethargy, stupor, and somnolence are considered as late signs.",
+                    "evaluation": "*Client will maintain normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                },
+                {
+                    "documented_by": "vijayalakshmi",
+                    "documented_on": "27-11-2025 12:59",
+                    "assessment": "Risk for infection related to surgery",
+                    "intervention": "Maintain proper aseptic precautions and hand hygiene during dressing. Encourage increased oral intake. Administer antibiotics.",
+                    "rationale": "To prevent SSI Helps in wound healing To prevent infections",
+                    "evaluation": "There is no signs of Surgical site infection Wound is healthy"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "IPSE2528030080",
+                "ip_no": "MRSE2626055129"
+            },
+            "care_plans": [
+                {
+                    "documented_by": "SARASWATHI",
+                    "documented_on": "21-11-2025 00:06",
+                    "assessment": "Pain related to surgery pain 4/12 score",
+                    "intervention": "Provide comfortable position Administer analgesic as per the advice Educate deep breathing exercise",
+                    "rationale": "To relieve pain of the patient",
+                    "evaluation": "Patient got relieved from pain 3/12 scored in"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "ARTERIAL BLOOD GASES (ABGs)",
+                    "date_time": "30-11-2025 00:00",
+                    "parameters": [
+                        {
+                            "name": "pH",
+                            "result": "7.45",
+                            "unit": "unit",
+                            "normal_range": "7.35-7.45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PCO2",
+                            "result": "38",
+                            "unit": "mmHg",
+                            "normal_range": "35-45",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "PO2",
+                            "result": "95",
+                            "unit": "mmHg",
+                            "normal_range": "80-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SaO2",
+                            "result": "98",
+                            "unit": "%",
+                            "normal_range": "95-100",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "HCO3",
+                            "result": "24",
+                            "unit": "mmol/L",
+                            "normal_range": "22-28",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "BE",
+                            "result": "1",
+                            "unit": "mmol/L",
+                            "normal_range": "-2 to +2",
+                            "status": "normal"
+                        }
+                    ],
+                    "impression": "Client will maintain spontaneous gas exchange resulting in reduced dyspnea, normal oxygen saturation, normal arterial blood gases (ABGs) within client parameters."
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IP#IPSE2526030060",
+                "umr_no": "MRSE2526055129"
+            },
+            "iv_fluids": [
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "Dextrose",
+                    "ml_per_hr": "25 4 ml per"
+                },
+                {
+                    "date": "21-11-2025",
+                    "fluid_name": "iv fluid DNS",
+                    "ml_per_hr": "15 ml per hour"
+                }
+            ],
+            "iv_medications": [
+                {
+                    "date": "21-11-2025",
+                    "medication_name": "Adrenaline",
+                    "ml_per_hr": "0.8 ml hr"
+                },
+                {
+                    "date": "21-11-2025",
+                    "medication_name": "Mimizone",
+                    "ml_per_hr": "0.7 ml"
+                },
+                {
+                    "date": "21-11-2025",
+                    "medication_name": "Fenta",
+                    "ml_per_hr": "0.6 ml per hour"
+                },
+                {
+                    "date": "21-11-2025",
+                    "medication_name": "Inj Meropenem"
+                }
+            ]
+        }
+    ],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

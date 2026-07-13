@@ -1,0 +1,126 @@
+[
+    {
+        "image_name": "KIMSCSF73",
+        "data": {
+            "document_title": "Medical Certificate of Cause of Death",
+            "demographics": {
+                "name": "TAMPULA IKKHANA",
+                "age": "2 years",
+                "gender": "Male",
+                "uhid": "9835065690",
+                "ip_no": "R",
+                "doctor": "Prathik",
+                "hospital": "Krishna Institute of Medical Sciences Ltd."
+            },
+            "clinical": {
+                "cause_of_death": "ARDS (a) Septic Shock",
+                "immediate_cause": "Acidosis",
+                "antecedent_cause": "Septicemia",
+                "other_significant_conditions": "Ventricular Septal Defect, JVP, PA Banding",
+                "manner_of_death": "Natural",
+                "how_injury_occurred": "Pending Investigation"
+            }
+        }
+    },
+    {
+        "image_name": "04122025 1154AM",
+        "data": {
+            "document_title": "Nurse's Progress Notes",
+            "patient_name": "BABY GIRL TAMPULA IKSHANA",
+            "age": "2Y",
+            "gender": "FEMALE",
+            "uhid": "MRSE2526055129",
+            "ip_no": "IPSE2526030060",
+            "doctor": "ANIL KUMAR.D",
+            "hospital": "KIMS",
+            "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+            "room": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+            "date": "28/11/2025 7:00AM to 29/11/2025 7:00AM",
+            "notes": [
+                "MONITERED THE VITALS AND RECORED POST OPERTIVE CARDIAC THEROIC CHART",
+                "GRBS CHECKED",
+                "ET OS SUCTION DONE",
+                "ABG REPORT COLLCTED",
+                "INJ KCL 1.6 ML CORRECTION GIVEN",
+                "RT POSITION CHECKED",
+                "RT FEEDS 12 ML GIVEN ADDED PROTEIN POWDER",
+                "LIMB EXCRESES DONE",
+                "MGSO4 APPLIED LEG AND HAND",
+                "ADMINISTRATION THE MEDICATION AS PER DOCTOR ORDER",
+                "INJ MEROPENUM IV GIVEN",
+                "INJ PARACETOMAL IV GIVEN",
+                "INJ PANTOPRAZOLE IV GIVEN",
+                "INJ FLUCONOZOLE IV GIVEN",
+                "CASE HAND OVER GIVEN TO RN AARTHI"
+            ]
+        }
+    },
+    {
+        "image_name": "MEDICAL RECORDS CASE SHEET CHECKLIST",
+        "data": {
+            "document_title": "Medical Records Case Sheet Checklist",
+            "patient_name": "Baby Giri TAMPULA IKHANA",
+            "age": "60",
+            "gender": "F",
+            "uhid": "2626030060",
+            "ip_no": "3030060",
+            "doctor": "NA",
+            "hospital": "KIMS Hospitals"
+        }
+    },
+    {
+        "image_name": "es Section",
+        "data": {
+            "document_title": "Nursing Notes"
+        }
+    },
+    {
+        "image_name": "692625 1241",
+        "data": {
+            "document_title": "Operation Notes"
+        }
+    },
+    {
+        "image_name": "support",
+        "data": {
+            "document_title": "Death Summary",
+            "patient_details": {
+                "uhid": "K001234567890",
+                "ip_no": "1234567890",
+                "doctor": "Dr. Smith",
+                "hospital": "ABC Hospital"
+            }
+        }
+    },
+    {
+        "image_name": "593885 241 P",
+        "data": {
+            "document_title": "Lab Report"
+        }
+    },
+    {
+        "image_name": "DEATH SUMMARY",
+        "data": {
+            "document_title": "Death Summary",
+            "patient_details": {
+                "name": "Baby Girl TAMPULA IKSHANA",
+                "age": "2Y(s) 4M(s) 21D(s)",
+                "gender": "Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR.ANIL KUMAR.D",
+                "ward": "PCTICU",
+                "room": "PCTICU",
+                "bed": "BED-3",
+                "address": "25-8-620, SHANTHINAGAR",
+                "mobile_no": "9948856831"
+            },
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo stenotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+            "birth_history": "DCDA Twin 2 preterm 34+2 week Emergency LSCS (Abnormal dopplers/SGA/UGR). Birth weight 1210 gram. H/o NICU admission in view of problem LBW care for 1 month. Later had increased BP with 4 week."
+        }
+    }
+]

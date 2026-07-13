@@ -1,0 +1,511 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "diagnosis": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025"
+            },
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bl. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features of VSD found at KIMS Hospital."
+            },
+            "on_examination": {
+                "weight": "6.4 kg",
+                "pulse_rate": "112/min",
+                "respiratory_rate": "29/min",
+                "blood_pressure": "98/60 mm Hg",
+                "spo2": "95% on room air",
+                "cvs": "S1S2+",
+                "respiratory_system": "B/L AE+, clear",
+                "per_abdomen": "Soft. BS+. No organomegaly",
+                "cns": "NAD"
+            },
+            "course_in_hospital": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding. After sending required investigations baby was taken for VSD closure with PA Debanding on 19th November 2025, was electively intubated and after surgery shifted to CTICU with ET in situ on mechanical ventilation support. Inotropes, IV fluids, IV antibiotics were continued. Closed monitoring of vitals along with GRBS, urine output, chest tube drain were done. Ventilatory support gradually tapered and shifted to Venti-CPAP and later to HFNC support. On 4th POD baby had abnormal movements, Seizures baby was re-intubated and continued on mechanical ventilation support. started on Inj. Phenobarbitone, Paediatric Neurologist opinion was taken, advised to start LD and MD of Inj.Levipil. On Investigations suggestive of baby having persistent thrombocytopenia and dull look, tachycardia, hypoglycemia features suggestive of sepsis. Platelets and PRBC transfusions were given. Blood cultures were sent, infectious diseases specialist opinion was taken and antibiotics were upgraded. in due course baby had persistent hypokalemia potassium"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [
+        {
+            "patient_details": {
+                "patient_name": "Babyytrh T. Prshang",
+                "age": "2u",
+                "sex": "fem",
+                "umr_no": "25260 53129",
+                "ip_no": "25260 30260",
+                "diagnosis": "CHD: VSP+Rebanding of PA"
+            },
+            "sessions": [
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "2nd POD",
+                    "lines_in": "Descr in",
+                    "time": "9am",
+                    "pre_vitals": {
+                        "bp": "93/59",
+                        "hr": "150 bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "110/64",
+                        "hr": "184 bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibration given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "2nd POD",
+                    "lines_in": "Descr in",
+                    "time": "3pm",
+                    "pre_vitals": {
+                        "bp": "13/63",
+                        "hr": "145bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "100/64",
+                        "hr": "174bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "4th POD",
+                    "lines_in": "Descr in",
+                    "time": "8:30am",
+                    "pre_vitals": {
+                        "bp": "16/52",
+                        "hr": "140bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "118/62",
+                        "hr": "138bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory",
+                        "Chest percussions given",
+                        "Tracheal tickling done",
+                        "Spirited cough-not productive Good effect",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                },
+                {
+                    "date": "22/11/25",
+                    "post_op_day": "4th POD",
+                    "lines_in": "Descr in",
+                    "time": "3:30am",
+                    "pre_vitals": {
+                        "bp": "15/4",
+                        "hr": "138bpm",
+                        "spo2": "100%"
+                    },
+                    "post_vitals": {
+                        "bp": "80/55",
+                        "hr": "164bpm",
+                        "spo2": "100%"
+                    },
+                    "treatment": [
+                        "Chest vibrations given & vibratory in",
+                        "BLS side lying position",
+                        "Suction done",
+                        "Positioning done"
+                    ],
+                    "physiotherapist": "Navi (Navica) 90108935"
+                }
+            ]
+        }
+    ],
+    "family_counselling": [
+        {
+            "counselling_entries": [
+                {
+                    "date": "18/11/25",
+                    "time": "@6pm",
+                    "information_provided": "3/1 NS web: Zincovit drops",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "19/11/25",
+                    "information_provided": "Parents came to ICU visited the mother baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "20/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "21/11/25",
+                    "information_provided": "Parents visited the child",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "21/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "24/11/25",
+                    "information_provided": "Parents visited the baby",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                },
+                {
+                    "date": "24/11/25",
+                    "information_provided": "Parents visited the baby in ICU",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "G"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [
+        {
+            "date_time": "12:29:04 PM",
+            "measurements": {
+                "rate": "143",
+                "pr": "123",
+                "qrsd": "124",
+                "qt": "329",
+                "qtc": "508"
+            },
+            "axis": {
+                "p": "49",
+                "qrs": "144",
+                "t": "-34"
+            },
+            "lead_placement": "Standard Placement",
+            "diagnosis": "Unconfirmed Diagnosis",
+            "interpretation_notes": [
+                "No further analysis is attempted",
+                "Missing lead(s): V1, V2, V3, V4, V5, V6",
+                "Not enough leads could be measured"
+            ],
+            "filter_settings": {
+                "speed_mm_per_sec": "2.5",
+                "limb_mm_per_mv": "10",
+                "chest_mm_per_mv": "10"
+            }
+        }
+    ],
+    "surgical_safety_checklists": [
+        {
+            "date": "19/10/23",
+            "sign_in": {
+                "time": "09:00",
+                "patient_confirmed_identity": "Yes",
+                "patient_confirmed_site": "Yes",
+                "patient_confirmed_procedure": "Yes",
+                "patient_confirmed_consent": "Yes",
+                "surgeon_confirmed_marking": "Yes",
+                "anaesthetist_confirmed_completeness": "Yes",
+                "anaesthetist_confirmed_pulse_oximeter": "Yes",
+                "anaesthetist_confirmed_following": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_aspiration_risk": "No",
+                "risk_of_blood_loss": "No",
+                "diathermy_pad_electrosurgical": "No",
+                "surgical_profile_virology": "No",
+                "warmers_present": "Yes",
+                "hair_removal_checked": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introductions_confirmed": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_patient": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_site": "Yes",
+                "surgeon_anaes_nurse_verbally_confirmed_procedure": "Yes",
+                "surgeon_reviewed_critical_steps": "Yes",
+                "anaesthesia_team_reviewed_concerns": "Yes",
+                "nursing_team_confirmed_sterility": "Yes",
+                "antibiotic_prophylaxis_given": "No",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "12:00",
+                "procedure_name_recorded": "Yes",
+                "instrument_sponge_needle_counts_correct": "Yes",
+                "specimen_labelling_confirmed": "Yes",
+                "equipment_problems_addressed": "Yes",
+                "surgeon_anaes_nurse_reviewed_recovery_concerns": "Yes"
+            },
+            "surgeon_name": "Dr. A. A. A.",
+            "anaesthetist_name": "Dr. A. A. A.",
+            "coordinator_nurse_name": "S. K. A.",
+            "time_final": "12:00"
+        }
+    ],
+    "ward_transfer_records": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IPSE25260300000",
+                "age": "2 Y/o/Female",
+                "sex": "Female",
+                "ward": "12"
+            },
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "ML",
+                    "to_ward": "12TC",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "12TC",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "7th OT",
+                    "to_ward": "PICU",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. Sudhindu VCPT"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "consultant_name": "Dr. P / Dr. Q"
+                },
+                {
+                    "sno": "03",
+                    "date_time": "01/12/25",
+                    "consultant_name": "Dr. S Avinash Reddy / Dr. Manoj"
+                }
+            ]
+        },
+        {
+            "ward_transfers": [
+                {
+                    "sno": "1",
+                    "from_ward": "12TC",
+                    "to_ward": "ICU",
+                    "date": "15/11/25",
+                    "time": "7:30PM"
+                },
+                {
+                    "sno": "2",
+                    "from_ward": "PCTICU",
+                    "to_ward": "7th OT",
+                    "date": "19/11/25",
+                    "time": "8am"
+                },
+                {
+                    "sno": "3",
+                    "from_ward": "7th OT",
+                    "to_ward": "ML",
+                    "date": "19/11/25",
+                    "time": "6:30PM"
+                }
+            ],
+            "consultant_visits": [
+                {
+                    "sno": "01",
+                    "date_time": "22/11/25 9am",
+                    "room_bed_no": "WARD-NAME Bed No.01",
+                    "consultant_name": "Dr. XYZ ABC"
+                },
+                {
+                    "sno": "02",
+                    "date_time": "22/11/25 9:00 AM",
+                    "room_bed_no": "ICU Bed No.1",
+                    "consultant_name": "Dr. P / Dr. Q"
+                }
+            ]
+        }
+    ],
+    "pre_op_checklists": [
+        {
+            "vitals": {
+                "bp": "90/42",
+                "pulse": "92",
+                "respiratory_rate": "30",
+                "spo2": "97",
+                "temperature": "98.2"
+            },
+            "checklist": [
+                {
+                    "item_no": 1,
+                    "description": "Preoperative preparation documented"
+                },
+                {
+                    "item_no": 2,
+                    "description": "Vital Signs Recorded"
+                },
+                {
+                    "item_no": 3,
+                    "description": "AM Care / Sponge / Level of Consciousness"
+                },
+                {
+                    "item_no": 4,
+                    "description": "Urinary Output Amount / Time / On Catheter"
+                },
+                {
+                    "item_no": 5,
+                    "description": "Enema / Bowel wash / Laxatives"
+                },
+                {
+                    "item_no": 6,
+                    "description": "Pre-op medication given"
+                },
+                {
+                    "item_no": 7,
+                    "description": "Skin preparation"
+                },
+                {
+                    "item_no": 8,
+                    "description": "NBM",
+                    "time": "2am"
+                },
+                {
+                    "item_no": 9,
+                    "description": "Consent for surgery"
+                },
+                {
+                    "item_no": 10,
+                    "description": "Marking of site"
+                },
+                {
+                    "item_no": 11,
+                    "description": "Patient UHID/IP number & band numbers identification"
+                },
+                {
+                    "item_no": 12,
+                    "description": "Medication profile on chart"
+                },
+                {
+                    "item_no": 13,
+                    "description": "Allergies"
+                },
+                {
+                    "item_no": 14,
+                    "description": "Dentures/Partial Plates on chart"
+                },
+                {
+                    "item_no": 15,
+                    "description": "Hearing aids"
+                },
+                {
+                    "item_no": 16,
+                    "description": "False eye (L/R)"
+                },
+                {
+                    "item_no": 17,
+                    "description": "Prosthesis removed"
+                },
+                {
+                    "item_no": 18,
+                    "description": "Jewellery/other metal removed"
+                },
+                {
+                    "item_no": 19,
+                    "description": "High risk Consent"
+                },
+                {
+                    "item_no": 20,
+                    "description": "Blood requirement",
+                    "details": "3PCU 2 confirm by 2FFP S Balakrishna"
+                },
+                {
+                    "item_no": 21,
+                    "description": "X Rays, CT Scan & MRI film sent"
+                },
+                {
+                    "item_no": 22,
+                    "description": "Total no. of films sent to OT",
+                    "details": "0 CT 0 MRI 1 X RAY"
+                },
+                {
+                    "item_no": 23,
+                    "description": "PAC Done"
+                }
+            ],
+            "done_by": "Maniske",
+            "done_by_date_time": "19/11/25",
+            "handed_over": "Sowmya",
+            "handed_over_date_time": "19/11/25"
+        }
+    ],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": []
+}

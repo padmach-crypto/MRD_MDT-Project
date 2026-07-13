@@ -1,0 +1,545 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "age_gender": "2Y(s) 4M(s) 21D(s)/Female",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "doctor_name": "DR. ANIL KUMAR. D",
+                "primary_consultant": "DR. ANIL KUMAR DHARMAPURAM",
+                "specialization": "Paediatric Cardiothoracic Surgery",
+                "ward_room_bed": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831",
+                "admission_date": "15-11-2025 16:28",
+                "death_date_time": "04-12-2025 07:24"
+            },
+            "consultants": [
+                {
+                    "name": "DR. ANIL KUMAR DHARMAPURAM",
+                    "specialization": "Paediatric Cardiothoracic Surgery",
+                    "role": "consultant"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+                "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo sternotomy, VSD, ASD closure and PA Debanding.",
+                "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+                "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR , Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBW care for 1 month. Later had increased RD with features",
+                "diagnosis": "Large VSD, ASD, S/P PA Banding"
+            },
+            "operative_details": {
+                "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ ASD done on 19/11/2025.",
+                "procedures_done": [
+                    "Redo sternotomy",
+                    "Redo ICR-PA Debanding",
+                    "Intra cardiac repair of VSD/ASD"
+                ],
+                "findings": "Cardiomegaly with dilated RA/RV. Adhesion present over heart, great arteries. PA band in situ. Large Sub aortic VSD with aortic override. Large ASD+.",
+                "procedure_notes": "Redo sternotomy done. Adhesion released, CPB established, PA band dissected. Cooled to 28 C. LV vented. Aorta cross clamped, root plegia given. RA opened, VSD repaired with pericardial patch to route LV to aorta. RVOT muscle bundle incised. PA band dissected, removed. PA opened, repaired by making a separate posterior wall and augmented anteriorly at pericardial patch. TV tested, found competent. ASD repaired with a pericardial patch leaving a central PFO. RA closure done. Aortic cross clamp released, heart reverted to NSR. Heart weaned off CPB with stable hemodynamics, SPO2 and acceptable LAP. Decannulation done. Hemostasis checked. Chest closure done."
+            },
+            "investigations_by_date": [
+                {
+                    "date": "19/11/2025",
+                    "investigations": [
+                        {
+                            "investigation_name": "Blood Cultures"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IPHPSE252603050",
+                "umr_no": "MRSE2526055129"
+            },
+            "doctor_notes": [
+                {
+                    "date": "28-11-2025",
+                    "time": "21:09",
+                    "consultants": [
+                        "Dr. Anil Kumar Dhamapuram"
+                    ],
+                    "raw_note": "NG Feed / RT Feed / NJ Feed",
+                    "diagnosis": [
+                        "GRBS"
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "GRBS",
+                            "value": "10 PERCENT DEXTROSE BOLUS"
+                        }
+                    ]
+                },
+                {
+                    "date": "27-11-2025",
+                    "time": "16:20",
+                    "consultants": [
+                        "Dr. Anil Kumar Dhamapuram"
+                    ],
+                    "raw_note": "Liquid Fasting Diet",
+                    "diagnosis": [
+                        "GRBS"
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "GRBS",
+                            "value": "NIL"
+                        }
+                    ]
+                },
+                {
+                    "date": "26-11-2025",
+                    "time": "11:32",
+                    "consultants": [
+                        "Dr. Anil Kumar Dhamapuram"
+                    ],
+                    "raw_note": "Liquid Random Diet",
+                    "diagnosis": [
+                        "GRBS"
+                    ],
+                    "lab_values": [
+                        {
+                            "test": "GRBS",
+                            "value": "Detrose going on"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "ip_no": "IPSE2526030060",
+                "umr_no": "MRSE2526055129",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "ANIL KUMAR, D",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "grbs_readings": [
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "02:00",
+                    "grbs_value": "123",
+                    "diet": "Clear Liquid Fasting Diet",
+                    "meal_status": "Clear Liquid Fasting Diet",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "05:00",
+                    "grbs_value": "186",
+                    "diet": "Clear Liquid Fasting Diet",
+                    "meal_status": "Clear Liquid Fasting Diet",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "11:00",
+                    "grbs_value": "199",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "4",
+                    "date": "01-12-2025",
+                    "time": "12:57",
+                    "grbs_value": "186",
+                    "submitted_by": "Vijaya",
+                    "source": "Nutritional Reassessment Form"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "00:00",
+                    "grbs_value": "117",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "01:30",
+                    "grbs_value": "167",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "04:00",
+                    "grbs_value": "200",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "07:00",
+                    "grbs_value": "208",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "13:04",
+                    "grbs_value": "80",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "16:00",
+                    "grbs_value": "180",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Vanaja",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "3",
+                    "date": "02-12-2025",
+                    "time": "22:00",
+                    "grbs_value": "28",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 15 ML",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "00:00",
+                    "grbs_value": "103",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Samhitha",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "02:00",
+                    "grbs_value": "192",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "06:00",
+                    "grbs_value": "266",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "25%d 1ml/hr going on flow",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "13:00",
+                    "grbs_value": "71",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Shima",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "16:30",
+                    "grbs_value": "143",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "Shima",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "2",
+                    "date": "03-12-2025",
+                    "time": "22:00",
+                    "grbs_value": "179",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "03:00",
+                    "grbs_value": "66",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "Increased 25%",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "09:00",
+                    "grbs_value": "45",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "10DBOLUS GIVEN 12ML",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "16:45",
+                    "grbs_value": "54",
+                    "diet": "NBM Random",
+                    "meal_status": "NBM Random",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                },
+                {
+                    "sno": "1",
+                    "date": "04-12-2025",
+                    "time": "21:00",
+                    "grbs_value": "140",
+                    "diet": "NBM Fasting",
+                    "meal_status": "NBM Fasting",
+                    "informed_to": "Dr. Anil Kumar Dharmapuram",
+                    "urine_sugar": "NA",
+                    "ketones": "NA",
+                    "remarks": "NIL",
+                    "submitted_by": "vijayalakshmi",
+                    "source": "GRBS"
+                }
+            ],
+            "total_readings": 21
+        }
+    ],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [
+        {
+            "counselling_entries": [
+                {
+                    "date": "18/11/25",
+                    "time": "@6pm",
+                    "information_provided": "3% NS web: Zincovit drops",
+                    "to_whom": "Attender",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "97331"
+                },
+                {
+                    "date": "19/11/25",
+                    "information_provided": "Parents came to ICU visited the mother baby",
+                    "to_whom": "Mother",
+                    "patient_attendant_name": "Anu",
+                    "counselor_name": "97331"
+                },
+                {
+                    "date": "20/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Father",
+                    "patient_attendant_name": "Rajababu",
+                    "counselor_name": "Hari"
+                },
+                {
+                    "date": "21/11/25",
+                    "information_provided": "Parents visited the child",
+                    "to_whom": "Father",
+                    "patient_attendant_name": "Rajababu",
+                    "counselor_name": "97331"
+                },
+                {
+                    "date": "21/11/25",
+                    "information_provided": "Parents came to ICU visited the baby",
+                    "to_whom": "Father",
+                    "patient_attendant_name": "Rajababu",
+                    "counselor_name": "97331"
+                },
+                {
+                    "date": "24/11/25",
+                    "information_provided": "Parents visited the baby",
+                    "to_whom": "Father",
+                    "patient_attendant_name": "Rajababu",
+                    "counselor_name": "97331"
+                },
+                {
+                    "date": "24/11/25",
+                    "information_provided": "Parents visited the baby in ICU",
+                    "to_whom": "Mother",
+                    "patient_attendant_name": "Rajababu",
+                    "counselor_name": "97331"
+                }
+            ]
+        }
+    ],
+    "blood_transfusion_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [
+        {
+            "patient_name": "Baby Girl - Ikshana",
+            "ip_no": "2526030060",
+            "age": "2yrs",
+            "sex": "Female",
+            "date": "19/11/25",
+            "sign_in": {
+                "time": "09:22",
+                "identity_confirmed": "Yes",
+                "procedure_confirmed": "Yes",
+                "consent_confirmed": "Yes",
+                "site_marking_confirmed": "Yes",
+                "anaesthesia_safety_check_complete": "Yes",
+                "pulse_oximeter_functioning": "Yes",
+                "known_allergy": "No",
+                "difficult_airway_risk": "No",
+                "risk_of_blood_loss_500ml": "No",
+                "iv_access_fluids_planned": "No",
+                "is_diathermy_pad_used": "No",
+                "warmers_present": "No",
+                "hair_removal_checked": "No",
+                "surgery_profile_virology": "No",
+                "diabetes_glycemic_index_control": "No"
+            },
+            "time_out": {
+                "time": "10:55",
+                "team_introduced_by_name_role": "Yes",
+                "patient_identity_confirmed": "Yes",
+                "site_confirmed": "Yes",
+                "procedure_confirmed": "Yes",
+                "critical_events_reviewed_surgeon": "Yes",
+                "critical_events_reviewed_anaesthesia": "Yes",
+                "critical_events_reviewed_nursing": "Yes",
+                "nursing_team_sterility_confirmed": "Yes",
+                "indicator_results_reviewed": "Yes",
+                "antibiotic_prophylaxis_given_60min": "Yes",
+                "dvt_prophylaxis_given": "No",
+                "diabetes_glycemic_control": "No",
+                "essential_imaging_displayed": "No"
+            },
+            "sign_out": {
+                "time": "6:00",
+                "name_of_procedure_recorded": "Yes",
+                "instrument_sponge_needle_counts_correct": "Yes",
+                "specimen_labelling_correct": "Yes",
+                "equipment_problems_to_address": "No",
+                "surgeon_reviewed_key_concerns": "Yes"
+            },
+            "surgeon_name": "Dr. Anil Kumar",
+            "anaesthetist_name": "Dr. Anil Kumar",
+            "nurse_coordinator_name": "Srikanth",
+            "circulatory_nurse_name": "Srikanth"
+        }
+    ],
+    "ward_transfer_records": []
+}

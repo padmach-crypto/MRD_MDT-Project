@@ -1,0 +1,99 @@
+{
+    "prescription_number": "1966",
+    "date": "30/11/125",
+    "department": "HOSPITALS",
+    "first_time_prescription": "Yes",
+    "drug_name": "INJ: FENTANYL",
+    "prescribed_dosage": "500 mcg",
+    "issued_dose": "500 mcg",
+    "issued_by": {
+        "name": "Dr.Mouniks",
+        "id": "6814"
+    },
+    "received_by": {
+        "name": "Dr.Aarthi",
+        "id": "810"
+    },
+    "authorised_medical_practitioner_name": "Dr. ragav",
+    "list_of_narcotic_opioid_drugs": [
+        "1. INJ. VERFEN 50 mcg / 10 ml (Fentanyl)",
+        "2. INJ. VERFEN 50 mcg / 2 ml (Fentanyl)",
+        "3. INJ. VERMOR 10 mg / 1 ml (Morphine Sulphate)",
+        "4. TAB. VERMOR 10 mg (Morphine Sulphate)",
+        "5. FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch)",
+        "6. FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch)",
+        "1. INJ.VERFEN 50 mcg/10 ml (Fentanyl)",
+        "2. INJ.VERFEN 50 mcg/2 ml (Fentanyl)",
+        "3. INJ.VERMOR 10 mg/1 ml (Morphine Sulphate)",
+        "4. TAB.VERMOR 10 mg (Morphine Sulphate)"
+    ],
+    "form_number": "3E",
+    "note_1": "This record shall be retained for two years from the date of last entry.",
+    "note_2": "This record shall be produced before the concerned authorised officers whenever called upon during the course of their inspection/investigation.",
+    "hospital": "KIMS",
+    "document_type": "HOSPITAL",
+    "document_number": "2MIX",
+    "patient_name": "Gh.TAMPULA IKSHANA",
+    "patient_id": "MR0R 00ITAI8D83A9",
+    "prescription_date": "2011/02",
+    "prescription_time": "10:15",
+    "prescription_type": "Free",
+    "prescription_details": {
+        "drug_name": "Emsgund",
+        "dosage": "300mg",
+        "frequency": "Twice a day",
+        "duration": "3 months"
+    },
+    "prescriber_name": "IssibeM bsahodtuA",
+    "prescriber_signature": "apnG baiqCoosto teu",
+    "prescriber_address": "smsenoitosi9",
+    "prescriber_phone": "yrnCgm.cavv..",
+    "prescriber_email": "emScoV..S",
+    "prescriber_notes": "3nm0.RMR",
+    "prescriber_notes_2": "ogeH",
+    "prescriber_notes_3": "(6s/iqi noM)em.0iAM9v.EA",
+    "prescriber_notes_4": "rots imobaraT kynctnadota.pomtaRouon",
+    "prescriber_notes_5": "amete",
+    "prescriber_notes_6": "ssm snn a psA",
+    "prescriber_notes_7": "OHWMO3E",
+    "prescriber_notes_8": "R",
+    "prescriber_notes_9": "coizzeqrn.dmeiTAoulenpie",
+    "prescriber_notes_10": "dunanoow neisq lc zabbs.iciacg.eialamo",
+    "prescriber_notes_11": "evuslsrtJneliag.sdito",
+    "prescriber_notes_12": "ezenll.enttonouqioeendsna",
+    "prescriber_notes_13": "exsmo",
+    "prescriber_notes_14": "COIOM",
+    "prescriber_notes_15": "loatob.odfmo",
+    "prescriber_notes_16": "Protososiltar",
+    "authorized_medical_practitioner_name": "DR.R.NAGARAJA",
+    "signature": "DR.R.NAGARAJAN",
+    "reg_no": "2584",
+    "patient_age": "2",
+    "patient_gender": "Female",
+    "prescribed_drug": {
+        "name": "INJ.FENTANYL",
+        "dosage": "500mcg",
+        "unit": "Ampule"
+    },
+    "prescribed_dose": "500mcg",
+    "authorised_practitioner": {
+        "name": "Dr.SATHVIKA",
+        "signature": "Dr.NAGARAJAN",
+        "reg_no": "241",
+        "stamp": "241"
+    },
+    "narcotic_drugs_list": [
+        "INJ.VERFEN 50 mcg/10 ml (Fentanyl)",
+        "INJ.VERFEN 50 mcg/2 ml (Fentanyl)",
+        "INJ.VERMOR 10 mg/1 ml (Morphine Sulphate)",
+        "VERMOR 10 mg (Morphine Sulphate)",
+        "FENTOUCH 50 mcg Patch (Fentanyl Transdermal Patch)",
+        "FENSPAR 25 mcg Patch (Fentanyl Transdermal Patch)"
+    ],
+    "postal_address": "Billed",
+    "illness_description": "Uma 6814",
+    "note": [
+        "This record shall be retained for two years from the date of last entry.",
+        "This record shall be produced before the concerned authorised officers whenever called upon during the course of their inspection/investigation."
+    ]
+}

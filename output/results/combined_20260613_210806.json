@@ -1,0 +1,39 @@
+{
+    "death_summaries": [
+        {
+            "course_in_hospital": "Krishna Institute Of MedicalSclences.Limilted Phpne/ax0404885000/p40-27840980 Emallassstante@kmshpsptalscom |lwebste www.kimshospas.com DEPARTMENTOP PAEDIATRICCARDIOTHORACIC SURGERY DEATH SUMMARY MRSE2526055129 DoathDate& 0412-20250724 Time DoctorName: DR.ANILKUMARD Specialzation PAEDIATRIC CARDIOTHORACIC SURGERY Ward/Room/BedPcTicU/e.cncU/eED-3 MobileNo 9948856833 Adaress, 258620SHANTHNAGAR PRIMARY CONSUETANT DRANILKUMARDHARMAPURAM PaedaticCardiomoracie Surgery consujlant DIAGNOSIS Birn History DCDA.TnpretemweeKmergency.scs.Abnormardopplers/sAJuRWeght210 gam.HoNicoamissionjnviewof.preterm.Bw.careormonth.Laterhadin RVTmusclebundencisedPAbanddissededremoved.PA opaned,tepaired.bymakinga.separale posterot.wallandaugmentdantenoyat.pericardalpachTtestedfoynd.competentsreparedwth Remostasis:chocked Chestclosure done. Reexploration.done troms.Pmtog.eM Altersending.reguiredinyestigatlons.baby wastakenforvsDiclosurevjhPA.Debandng ongthNovemben 2025.aselecivelyntybated.andater surgeryshiedtoCicuhinstonmochanioalyentlaton supporJotropessnbiswere.continuedClosedmoniongsaongwRS uneoutpulchesttubedrain/weredone.VentiatorysuppartgraduallyfaparedandshntedsfoVontcPAP ndatorto/HENCsuppontOndh.PDbabyhadkabnormamovementsSeizures/babyasrenubated andconnd n mhnesuppostaed oPhnobafonPadaNuro opinionwastakenadyisedtostat.andMDotneyillonnvestlgationssuggestiyeobabyhaving persisfent thombocyopenia and dull look tachycardahypoglycemia teatressuggestiveofseps Platelsandtanusonse gieBloodcturwreentinfocosissespecraltopinion was k niswereraddn duecourbayhpestet hypoa pasim correctonsweregivenand maintenancawas.continud.Onz6thNovember2025reinsertedcenrarne Baby had ahdomnardistensonnot passing stools screening Usg:abdomen:done:s/o gaseous distensjono. paediaic.surgeon.opinonwastaken.andbabywas.taken.forexoloratony aporotonywh.resectono gangrenousboweland ostomywas.doneInywofdinicaldeterioraonrepatbloodculuresonalABG were-sentBood.cuifuresuggestiveofAcinetobacter Baumann nechousdiseasesspecalirreconslaton doneanubioicswere:upgradedaccording fo-sensity. Babyhad.dffcuynmainaningsatrtonsand hemodynamics(Bp)requred.escalationotinolropicandventlatorysupport Baby/hadfrequentepisodes.pt desaturaionwthbradycadiaono/2/205regurng.escalation.ofinotropesnAdrenalin)andbagand Despite alresusciative efforsandmaxmasupportivemanagement.the babycoud.notbetevved and wasdeclared.deacar0724AMon4thDecember/2025",
+            "cause_of_death": {
+                "causes": [
+                    "Jmmodlate.causeofDeathARDS",
+                    "Antecedent cause of DeathSepsis wotnshod",
+                    "INVESTIGATIONS DONEDURING THECOURSE OR STAY"
+                ],
+                "immediate": "ARDS",
+                "antecedent": "Sepsis wotnshod"
+            },
+            "on_examination": {
+                "per_abdomen": "done:s/o gaseous distensjono"
+            },
+            "consultants": []
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}

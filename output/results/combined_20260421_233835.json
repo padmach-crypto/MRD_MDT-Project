@@ -1,0 +1,199 @@
+[
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "document_type": "Discharge Summary",
+            "patient_details": {
+                "name": "Baby Girl TAMPULA IKSHANA",
+                "age": "2Y(s) 4M(s) 21D(s)",
+                "gender": "Female",
+                "uhid": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "doctor": "DR. ANIL KUMAR, D",
+                "hospital": "Krishna Institute Of Medical Sciences Limited",
+                "ward": "PCTICU/PCTICU/BED-3",
+                "address": "25-8-620, SHANTHI NAGAR",
+                "mobile_no": "9948856831"
+            },
+            "diagnosis": "Large VSD, ASD, S/P PA Banding",
+            "surgery": "Redo sternotomy, Redo ICR-PA Debanding, Intra cardiac repair of VSD/ASD done on 19/11/2025",
+            "chief_complaints": "Follow up case of PA banding, came for large PM VSD, ASD closure. Admitted for further management.",
+            "present_history": "A 2 years old female child brought by the parents is a follow up case of PA Banding for Large PM VSD, ASD closure, planned for Redo stemotomy, VSD, ASD closure and PA Debanding.",
+            "past_history": "2 years 3 months old female baby underwent PA Banding and PDA closure at 1-1/2 month of age at KIMS Kondapur.",
+            "birth_history": "DCDA, Twin 2 preterm, 34+2 week Emergency LSCS (Abnormal dopplers) /SGA-IUGR, Bt. Weight 1210 gram. H/o NICU admission in view of preterm LBw care for 1 month. Later had increased RD with features"
+        }
+    },
+    {
+        "image_name": "support",
+        "data": {
+            "error": "Invalid JSON",
+            "raw": "{\n  \"document_type\": \"Discharge Summary\",\n  \"patient_details\": {\n    \"name\": \"Baby Girl TAMPULA KSHANNA\",\n    \"age\": \"0\",\n    \"gender\": \"Female\",\n    \"uhid\": \"MRSE2526030060\",\n    \"ip_no\": \"JPSE2526055129\",\n    \"doctor\": \"KIMS-ICS/EF/03\",\n    \"hospital\": \"KIMS\"\n  },\n  \"diagnosis\": [\n    {\n      \"date\": \"26th November 2025\",\n      \"description\": \"Reinserted central line under all aseptic conditions\"\n    },\n    {\n      \"date\": \"04/12/2025\",\n      \"description\": \"Frequent episodes of desaturation with bradycardia requiring escalation of inotropes and ventilatory support\"\n    }\n  ],\n  \"cause_of_death\": {\n    \"immediate\": \"ARDS\",\n    \"antecedent\": \"Sepsis with shock\",\n    \"underlying\": \"S/p VSD, ASD, S/p PA Debanding\"\n  },\n  \"investigations\": {\n    \"arterial_blood_gases\": {\n      \"date\": \"19-11-2025 09:57\",\n      \"parameters\": {\n        \"PH\": 7.30,\n        \"PCO2\": 45 mmHg,\n        \"PO2\": 64 mmHg,\n        \"CNA+\": 135 mmol/L,\n        \"CK+\": 3.8 mmol/L,\n        \"CCL\": \"mmol/L\",\n        \"CCA++\": 1.18 mmol/L,\n        \"CLAC\": 0.8 mmol/L,\n        \"CGLU\": 3.9 mmol/L,\n        \"CTHB\": \"g/dL\",\n        \"SO2\": 90%,\n        \"HCTC\": 49%,\n        \"FO2HBE\": \"-\",\n        \"FCOHB\": \"-\",\n        \"CA++\": 1.13,\n        \"FMETHB\": \"-\",\n        \"FHHBE\": \"-\",\n        \"CTBIL\": \"-\",\n        \"CHCO3(P.ST)C\": 21.3 mmol/L,\n        \"CHCO3-(P)C\": 22.1 mmol/L,\n        \"CTCO2(B)C\": \"mmol/L\"\n      }\n    }\n  },\n  \"demographics\": {\n    \"name\": \"Baby Girl TAMPULA KSHANNA\",\n    \"age\": \"0\",\n    \"gender\": \"Female\",\n    \"uhid\": \"MRSE2526030060\",\n    \"ip_no\": \"JPSE2526055129\",\n    \"doctor\": \"KIMS-ICS/EF/03\",\n    \"hospital\": \"KIMS\"\n  },\n  \"discharge_summary\": {\n    \"date\": \"04/12/2025\",\n    \"time\": \"07:24 AM\",\n    \"discharge_status\": \"Deceased\"\n  },\n  \"death_summary\": {\n    \"date\": \"04/12/2025\",\n    \"time\": \"07:24 AM\",\n    \"cause_of_death\": {\n      \"immediate\": \"ARDS\",\n      \"antecedent\": \"Sepsis with shock\",\n      \"underlying\": \"S/p VSD, ASD, S/p PA Debanding\"\n    }\n  }\n}"
+        }
+    },
+    {
+        "image_name": "11220251241PM",
+        "data": {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "age": null,
+            "gender": "Female",
+            "uhid": "MRSE2526055129",
+            "ip_no": "IPSE2526030060",
+            "doctor": null,
+            "hospital": null,
+            "discharge_summary": {
+                "date": "19-11-2025",
+                "time": "14:18",
+                "arterial_blood_gases": {
+                    "ph": 7.48,
+                    "pco2": 25,
+                    "po2": 246,
+                    "cna+": null,
+                    "ck+": null,
+                    "ccl": null,
+                    "cca++": null,
+                    "clac": null,
+                    "cglu": null,
+                    "cthb": null,
+                    "so2": null,
+                    "hctc": null,
+                    "fo2hbe": null,
+                    "fcohb": null,
+                    "ca++": null,
+                    "fmethb": null,
+                    "fhhbe": null,
+                    "ctbil": null,
+                    "chco3(p.st)c": null,
+                    "chco3(p)c": null,
+                    "ctco2(b)c": null,
+                    "ctco2(p)c": null,
+                    "cto2e": null,
+                    "ch+c": null,
+                    "ch+(t)c": null,
+                    "thbc": null,
+                    "be(b)": null,
+                    "cbase(b,ox)c": null,
+                    "cbase(ecf,ox)c": null
+                }
+            }
+        }
+    },
+    {
+        "image_name": "1220251232PM",
+        "data": {
+            "error": "Invalid JSON",
+            "raw": "{\n  \"patient_name\": \"Baby Gil TAMPULA IKSHANA\",\n  \"age\": null,\n  \"gender\": null,\n  \"uhid\": \"MRSE2526055129\",\n  \"ip_no\": \"IPKIPSE2526030080\",\n  \"doctor\": null,\n  \"hospital\": \"KIMS-ICS/EF/03\",\n  \"discharge_summary\": {\n    \"date\": \"14-12-2025\",\n    \"time\": \"12:32 PM\",\n    \"investigations\": [\n      {\n        \"parameter\": \"CNA+\",\n        \"result\": \"140 mmol/L\",\n        \"normal_range\": \"134.0 - 146.0 mmol/L\"\n      },\n      {\n        \"parameter\": \"CK+\",\n        \"result\": \"3.7 mmol/L\",\n        \"normal_range\": \"3.5 - 5.5 mmol/L\"\n      },\n      {\n        \"parameter\": \"CCL\",\n        \"result\": \"mmol/L\",\n        \"normal_range\": \"96 - 108 mmol/L\"\n      },\n      {\n        \"parameter\": \"CCA++\",\n        \"result\": \"0.77 mmol/L\",\n        \"normal_range\": \"1.15 - 1.32 mmol/L\"\n      },\n      {\n        \"parameter\": \"CLAC\",\n        \"result\": \"2.2 mmol/L\",\n        \"normal_range\": \"0.5 - 1.6 mmol/L\"\n      },\n      {\n        \"parameter\": \"CGLU\",\n        \"result\": \"5.1 mmol/L\",\n        \"normal_range\": \"3.9 - 6.1 mmol/L\"\n      },\n      {\n        \"parameter\": \"CTHB\",\n        \"result\": \"g/dL\",\n        \"normal_range\": \"- - g/dL\"\n      },\n      {\n        \"parameter\": \"SO2\",\n        \"result\": \"100%\",\n        \"normal_range\": \"- - %\"\n      },\n      {\n        \"parameter\": \"HCTC\",\n        \"result\": \"33%\",\n        \"normal_range\": \"- - %\"\n      },\n      {\n        \"parameter\": \"FO2HBE\",\n        \"result\": \"%\",\n        \"normal_range\": \"- - %\"\n      },\n      {\n        \"parameter\": \"FCOHB\",\n        \"result\": \"- - %\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CA++(7.4)\",\n        \"result\": \"0.80\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"FMETHB\",\n        \"result\": \"- - %\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"FHHBE\",\n        \"result\": \"- - %\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CTBIL\",\n        \"result\": \"- - %\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CHCO3(P.ST)C\",\n        \"result\": \"22.0 mmol/L\",\n        \"normal_range\": \"- - mmol/L\"\n      },\n      {\n        \"parameter\": \"CHCO3-(P)C\",\n        \"result\": \"18.6 mmol/L\",\n        \"normal_range\": \"22.0 - 28.0 mmol/L\"\n      },\n      {\n        \"parameter\": \"CTCO2(B)C\",\n        \"result\": \"null\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CTCO2(P)C\",\n        \"result\": \"null\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CTO2E\",\n        \"result\": \"Vol%\",\n        \"normal_range\": \"- - Vol%\"\n      },\n      {\n        \"parameter\": \"CH+C\",\n        \"result\": \"null\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CH+(T)C\",\n        \"result\": \"null\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"THBC\",\n        \"result\": \"10.2 g/dL\",\n        \"normal_range\": \"13.5 - 18.0 g/dL\"\n      },\n      {\n        \"parameter\": \"BE(B)\",\n        \"result\": \"-3.8 mmol/L\",\n        \"normal_range\": \"-2.0 - 3.0 mmol/L\"\n      },\n      {\n        \"parameter\": \"CBASE(B.OX)C\",\n        \"result\": \"null\",\n        \"normal_range\": null\n      },\n      {\n        \"parameter\": \"CBASE(ECF.OX)C\",\n        \"result\": \"-4.9\",\n        \"normal_range\": null\n      }\n    ],\n    \"arterial_blood_gases\": {\n      \"date\": \"19-11-2025\",\n      \"time\": \"15:33\",\n      \"parameter\": \"PH\",\n      \"result\": \"7.44\",\n      \"normal_range\": \"7.350 - 7.450\"\n    },\n    \"parameter\": \"PCO2\",\n    \"result\": \"35 mmHg\",\n    \"normal_range\": \"32.0 - 45.0 mmHg\"\n    },\n    \"parameter\": \"PO2\",\n    \"result\": \"199 mmHg\",\n    \"normal_range\": \"75.0 - 100.0 mmHg\"\n    },\n    \"parameter\": \"CNA+\",\n    \"result\": \"147 mmol/L\",\n    \"normal_range\": \"134.0 - 146.0 mmol/L\"\n    },\n    \"parameter\": \"CK+\",\n    \"result\": \"3.3 mmol/L\",\n    \"normal_range\": \"3.5 - 5.5 mmol/L\"\n    },\n    \"parameter\": \"CCL\",\n    \"result\": \"mmol/L\",\n    \"normal_range\": \"96 - 108 mmol/L\"\n    },\n    \"parameter\": \"CCA++\",\n    \"result\": \"0.86 mmol/L\",\n    \"normal_range\": \"1.15 - 1.32 mmol/L\"\n    },\n    \"parameter\": \"CLAC\",\n    \"result\": \"3.3 mmol/L\",\n    \"normal_range\": \"0.5 - 1.6 mmol/L\"\n    },\n    \"parameter\": \"CGLU\",\n    \"result\": \"5.8 mmol/L\",\n    \"normal_range\": \"3.9 - 6.1 mmol/L\"\n    },\n    \"parameter\": \"CTHB\",\n    \"result\": \"g/dL\",\n    \"normal_range\": \"- - g/dL\"\n    },\n    \"parameter\": \"SO2\",\n    \"result\": \"100%\",\n    \"normal_range\": \"- - %\"\n    },\n    \"parameter\": \"HCTC\",\n    \"result\": \"42%\",\n    \"normal_range\": \"- - %\"\n    },\n    \"parameter\": \"FO2HBE\",\n    \"result\": \"%\",\n    \"normal_range\": \"- - %\"\n    },\n    \"parameter\": \"FCOHB\",\n    \"result\": \"- - %\",\n    \"normal_range\": null\n    },\n    \"parameter\": \"CA++(7.4)\",\n    \"result\": \"0.87\",\n    \"normal_range\": null\n    }\n  }\n}"
+        }
+    },
+    {
+        "image_name": "122025241PM",
+        "data": {
+            "patient_name": "Baby Girl TAMPULA IKSHANA",
+            "age": null,
+            "gender": "Female",
+            "uhid": "MRSE2526055129",
+            "ip_no": "IPSE2526030060",
+            "doctor": null,
+            "hospital": null,
+            "discharge_summary": {
+                "date": "12-12-2025",
+                "time": "12:41 PM",
+                "investigations": [
+                    {
+                        "parameter": "FHHBE",
+                        "result": "25.0 mmol/L",
+                        "normal_range": "22.0 - 28.0 mmol/L"
+                    },
+                    {
+                        "parameter": "CHCO3(P,ST)C",
+                        "result": "25.0 mmol/L",
+                        "normal_range": "22.0 - 28.0 mmol/L"
+                    },
+                    {
+                        "parameter": "CHCO3-(P)C",
+                        "result": "23.8 mmol/L",
+                        "normal_range": "22.0 - 28.0 mmol/L"
+                    },
+                    {
+                        "parameter": "CTCO2(B)C",
+                        "result": null,
+                        "normal_range": null
+                    },
+                    {
+                        "parameter": "CTCO2(P)C",
+                        "result": null,
+                        "normal_range": null
+                    },
+                    {
+                        "parameter": "CTO2E",
+                        "result": "Vol%",
+                        "normal_range": "Vol%"
+                    },
+                    {
+                        "parameter": "CH+C",
+                        "result": null,
+                        "normal_range": null
+                    },
+                    {
+                        "parameter": "CH+(T)C",
+                        "result": null,
+                        "normal_range": null
+                    },
+                    {
+                        "parameter": "THBC",
+                        "result": "13.0 g/dL",
+                        "normal_range": "13.5 - 18.0 g/dL"
+                    },
+                    {
+                        "parameter": "BE(B)",
+                        "result": "0.0 mmol/L",
+                        "normal_range": "-2.0 - 3.0 mmol/L"
+                    },
+                    {
+                        "parameter": "CBASE(B.OX)C",
+                        "result": null,
+                        "normal_range": null
+                    },
+                    {
+                        "parameter": "CBASE(ECF.OX)C",
+                        "result": "-0.4",
+                        "normal_range": null
+                    }
+                ],
+                "arterial_blood_gases": {
+                    "date": "19-11-2025",
+                    "time": "16:39",
+                    "parameter": {
+                        "PH": "7.33",
+                        "PCO2": "49 mmHg",
+                        "PO2": "120 mmHg",
+                        "CNA+": "143 mmol/L",
+                        "CK+": "2.6 mmol/L",
+                        "CCL": "mmol/L",
+                        "CCA++": "0.79 mmol/L",
+                        "CLAC": "2.3 mmol/L",
+                        "CGLU": "11.8 mmol/L",
+                        "CTHB": "g/dL",
+                        "SO2": "98%",
+                        "HCTC": "36%",
+                        "FO2HBE": "%",
+                        "FCOHB": null,
+                        "CA++(7.4)": "0.77",
+                        "FMETHB": "%",
+                        "FHHBE": "%",
+                        "CTBIL": null,
+                        "CHCO3(P.ST)C": "24.5 mmol/L",
+                        "CHCO3-(P)C": "25.8 mmol/L",
+                        "CTCO2(B)C": null,
+                        "CTCO2(P)C": null,
+                        "CTO2E": "Vol%",
+                        "CH+C": null,
+                        "CH+(T)C": null,
+                        "THBC": "11.2 g/dL",
+                        "BE(B)": "-0.6 mmol/L",
+                        "CBASE(B.OX)C": null
+                    }
+                }
+            }
+        }
+    }
+]

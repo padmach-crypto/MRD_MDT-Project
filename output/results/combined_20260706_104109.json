@@ -1,0 +1,71 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [
+        {
+            "receiving_details": {
+                "received_via": "Wheel-Chair",
+                "doc_date": "01/12/2025",
+                "receiving_date_time": "12-12-2025 10:57",
+                "duty_doctor": "DR. RAGHU KISHORE"
+            },
+            "handing_of_valuables": "None",
+            "assessment": {
+                "orientation_to_patient": "Room/A/C/TV/Nurse call bell/F&B Service",
+                "speech": "Normal",
+                "ability_to_eat": "Independent",
+                "ability_to_bath": "Independent",
+                "sleeping_pattern": "Normal",
+                "respiration_breathing_pattern": "Normal",
+                "gastrointestinal_condition": "Normal",
+                "bowel": "Regular",
+                "bladder": "Normal",
+                "skin": "Warm",
+                "pressure_sore": "None",
+                "fluid_intake_process": "Oral",
+                "appetite": "Good",
+                "diet": "Yes",
+                "intake_mode": "Oral",
+                "family_needs": "No",
+                "spiritual_needs": "No",
+                "language_spoken": "Telugu",
+                "pain_assessment": "No Pain(0)"
+            },
+            "completed_by": "Nurse Name",
+            "task_completed_time": "12-12-2025 10:57",
+            "vitals": {
+                "blood_pressure": "170/100mmHg",
+                "spo2": "98% at RA",
+                "level_of_consciousness": "S1S2+",
+                "heart_rate": "117/min",
+                "respiratory_rate": "20/min"
+            }
+        }
+    ],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

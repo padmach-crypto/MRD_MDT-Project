@@ -1,0 +1,256 @@
+{
+    "death_summaries": [
+        {
+            "patient_details": {
+                "patient_name": "Mr Venu Gopal Rao D",
+                "age_gender": "73Y(s) 4M(s) 25D(s)/Male",
+                "ip_no": "IPSE2627003593",
+                "umr_no": "UMR0001145015",
+                "doctor_name": "DR. RAGHU KISHORE GALLA",
+                "primary_consultant": "DR. RAGHU KISHORE",
+                "specialization": "CARDIOLOGY",
+                "ward_room_bed": "ICCU (B3)/B3CLICCU/CLICCU3",
+                "address": "3-6-36/ 11 HEMAYATH NAGAR",
+                "mobile_no": "8008953245",
+                "admission_date": "26-04-2026 18:33",
+                "death_date_time": "29-04-2026 02:20"
+            },
+            "consultants": [
+                {
+                    "name": "DR. RAGHU KISHORE",
+                    "specialization": "CARDIOLOGY",
+                    "role": "Consultant Cardiologist"
+                },
+                {
+                    "name": "Dr. Sumitha",
+                    "specialization": "Nephrology"
+                }
+            ],
+            "clinical_information": {
+                "chief_complaints": "Chest pain since morning 11am.",
+                "present_history": "A patient is a known case of HTN, DM, CKD presented with complaints of chest pain associated with sweating & SOB since morning 11am. Altered sensorium went to local hospital found to have ECG changes BP =80/60 →HR= 65bpm, Tab Clopitab 300mg, Tab Ecosprin 300mg, Tab Rosuvas 40mg, start given 2D Echo RWMA in LAD severe LV Dysfunction, Moderate MR advised CAG + revascularized. Admitted for further evaluation and management.",
+                "past_history": "HTN\nDM\nCAG"
+            },
+            "on_examination": {
+                "pulse_rate": "76/min",
+                "respiratory_rate": "18/min",
+                "blood_pressure": "70/50mmHg",
+                "spo2": "90% AT RA",
+                "cvs": "S1S2+",
+                "respiratory_system": "BAE+",
+                "per_abdomen": "Soft",
+                "cns": "No FND"
+            },
+            "cause_of_death": {
+                "immediate": "Cardiogenic shock SCAI-C, Severe Lactic acidosis, Intubated in view of respiratory distress and kept mechanical ventilation",
+                "antecedent": "Emergency Intubation, IABP + Emergency TPI",
+                "underlying": "DM - Uncontrolled, HTN, CAD - S/P PTCA ? details, Poor Drug compliance, (26/04/2026) CAD - ACS - QRBBB, AWMI, First-degree AV Block, Severe LV dysfunction, Severe MR, MULTIPLE EPISODES OF VENTRICULAR TACHYCARDIA → 200 J DC SHOCK → TPI DEPENDENT"
+            },
+            "death_summary": {
+                "death_declared_on": "29-04-2026",
+                "death_declared_time": "02:20"
+            },
+            "document_metadata": {
+                "started_on": "02/05/2026"
+            },
+            "course_in_hospital": "patient presented with above mentioned complaints on evaluation diagnosis as CAD - ACS - QRBBB AWMI, Primary AV block with severe LV dysfunction, Severe MR, ADHF FC-IV, Cardiogenic shock SCAI-C, Severe Lactic acidosis, Intubated in view of respiratory distress and kept mechanical ventilation. Emergency IABP + TPI done on 26/04/2026. Nephrology (Dr. Sumitha) consultation taken in view of Metabolic acidosis and hyperkalemia, advised CVV HDF. HD catheter placed at right UV and CVV HDF started. During IABP and TPI patient had multiple VTS reverted to SR with I.V cordarone, Betaloc and D. C Shock (200 J x 5 times). During hospital stay patient treated with I.V Antibiotics (Magnex forte 1.5 gm), antplatelets, statins, anticoagulants, antiarrhythmic, inotropes, betablockers and other supportive medications. TPI removed on 27/04/2026. Patient had bradycardia, ECG - CHB, TPI done on 27/04/2026, CAG showed Triple vessel disease, POBA to LAD & D1 done on 27/04/2026. CVV HDF continued USG abdomen showed right minimal"
+        }
+    ],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [
+        {
+            "lab_sections": [
+                {
+                    "section_type": "Creatinine",
+                    "parameters": [
+                        {
+                            "name": "Creatinine",
+                            "specimen": "Serum",
+                            "result": "0.80",
+                            "unit": "mg/dl",
+                            "normal_range": "0.66 - 1.25",
+                            "method": "Enzymatic Sarcosine Oxidase",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "eGFR",
+                    "parameters": [
+                        {
+                            "name": "eGFR",
+                            "result": "-",
+                            "unit": "mL/min/1.73m2",
+                            "normal_range": "> 85",
+                            "method": "Calculation by CKD - EPI"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "TSH",
+                    "parameters": [
+                        {
+                            "name": "TSH",
+                            "result": "0.87",
+                            "unit": "uIU/ml",
+                            "normal_range": "0.5 - 8.9",
+                            "method": "CLIA",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "Blood Urea",
+                    "parameters": [
+                        {
+                            "name": "Blood Urea",
+                            "result": "18.0",
+                            "unit": "mg/dl",
+                            "normal_range": "20.0 - 43.0",
+                            "method": "Urease",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "Electrolytes",
+                    "parameters": [
+                        {
+                            "name": "Sodium",
+                            "result": "133.6",
+                            "unit": "mmol/L",
+                            "normal_range": "137 - 145",
+                            "method": "Direct ISE",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Potassium",
+                            "result": "3.7",
+                            "unit": "mmol/L",
+                            "normal_range": "3.5 - 5.1",
+                            "method": "Direct ISE",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Chloride",
+                            "result": "101.8",
+                            "unit": "mmol/L",
+                            "normal_range": "98.0 - 107.0",
+                            "method": "Direct ISE",
+                            "status": "normal"
+                        }
+                    ]
+                },
+                {
+                    "section_type": "Liver Function Test with Proteins",
+                    "parameters": [
+                        {
+                            "name": "Total Bilirubin",
+                            "result": "2.2",
+                            "unit": "mg/dl",
+                            "normal_range": "0.2 - 1.3",
+                            "method": "Diphylline- diazonium salt, azobilirubin chmophase",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Direct Bilirubin",
+                            "result": "1.1",
+                            "unit": "mg/dl",
+                            "normal_range": "0.01 - 0.4",
+                            "method": "Calculated",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Indirect Bilirubin",
+                            "result": "1.1",
+                            "unit": "mg/dl",
+                            "normal_range": "0.01 - 1.1",
+                            "method": "Sodium benzoate, caffeine cationic mordant",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Alkaline Phosphatase",
+                            "result": "143",
+                            "unit": "U/L",
+                            "normal_range": "56 - 119",
+                            "method": "IFCC AMP buffer",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "SGPT/ALT",
+                            "result": "4676",
+                            "unit": "U/L",
+                            "normal_range": "4 - 50",
+                            "method": "IFCC with PSP",
+                            "status": "high"
+                        },
+                        {
+                            "name": "SGOT/AST",
+                            "result": "5095",
+                            "unit": "U/L",
+                            "normal_range": "17.0 - 59.0",
+                            "method": "IFCC with PSP",
+                            "status": "high"
+                        },
+                        {
+                            "name": "Total Protein",
+                            "result": "6.5",
+                            "unit": "g/dl",
+                            "normal_range": "6.4 - 8.3",
+                            "method": "Biuret",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Albumin",
+                            "result": "3.6",
+                            "unit": "g/dl",
+                            "normal_range": "3.5 - 5.0",
+                            "method": "BCG Dye Binding",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "Globulin",
+                            "result": "2.9",
+                            "unit": "g/dl",
+                            "normal_range": "2.0 - 3.5",
+                            "method": "Calculation",
+                            "status": "normal"
+                        },
+                        {
+                            "name": "A/G Ratio",
+                            "result": "1.2",
+                            "status": "normal"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "anaesthesia_records": [],
+    "hemodialysis_charts": [],
+    "rt_feed_charts": [],
+    "intensive_care_charts": [],
+    "iabp_charts": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": [],
+    "pre_op_checklists": [],
+    "intraoperative_nursing_records": [],
+    "investigation_result_charts": [],
+    "investigation_records": [],
+    "treatment_charts": []
+}

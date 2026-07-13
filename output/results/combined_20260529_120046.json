@@ -1,0 +1,180 @@
+{
+    "death_summaries": [],
+    "prescriptions": [],
+    "doctor_notes": [],
+    "nurse_progress_notes": [],
+    "nursing_care_plans": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl Tampula Ikshana",
+                "umr_no": "MRSE2526055129",
+                "ip_no": "IPSE2526030060",
+                "age_gender": "2Y/FEMALE",
+                "doctor_name": "Dr. P.M RANGANAYAKULU",
+                "department": "PAEDIATRIC CARDIOTHORACIC SURGERY",
+                "ward_room_bed": "B3 7TH PAEDIATRIC CTICU WING/PCTICU/BED-3",
+                "admission_date": "15/11/2025 16:28"
+            },
+            "summary_period": "24Hr Summary (21/11/2025 11:15 to 21/11/2025 20:00) of Nursing Care Plan",
+            "care_plans": [
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "21-11-2025 11:15",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Assess respiratory status every 2 hours\n*Monitor oxygen saturation continuously\n*Administer supplemental oxygen as per protocol\n*Ensure proper positioning of endotracheal tube\n*Assess for signs of respiratory distress",
+                    "rationale": "*Early signs of hypoxia include disorientation, tachypnea, and restlessness\n*Assessment of respiratory status helps in timely intervention\n*Continuous monitoring of oxygen saturation ensures adequate oxygenation\n*Proper positioning of endotracheal tube prevents airway obstruction\n*Signs of respiratory distress may indicate need for further intervention",
+                    "evaluation": "*Client will maintain spontaneous gas exchange"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "21-11-2025 12:32",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Assess respiratory status every 2 hours\n*Monitor oxygen saturation continuously\n*Administer supplemental oxygen as per protocol\n*Ensure proper positioning of endotracheal tube\n*Assess for signs of respiratory distress",
+                    "rationale": "*Early signs of hypoxia include disorientation, tachypnea, and restlessness\n*Assessment of respiratory status helps in timely intervention\n*Continuous monitoring of oxygen saturation ensures adequate oxygenation\n*Proper positioning of endotracheal tube prevents airway obstruction\n*Signs of respiratory distress may indicate need for further intervention",
+                    "evaluation": "*Client will maintain spontaneous gas exchange"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "21-11-2025 16:55",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Assess respiratory status every 2 hours\n*Monitor oxygen saturation continuously\n*Administer supplemental oxygen as per protocol\n*Ensure proper positioning of endotracheal tube\n*Assess for signs of respiratory distress",
+                    "rationale": "*Early signs of hypoxia include disorientation, tachypnea, and restlessness\n*Assessment of respiratory status helps in timely intervention\n*Continuous monitoring of oxygen saturation ensures adequate oxygenation\n*Proper positioning of endotracheal tube prevents airway obstruction\n*Signs of respiratory distress may indicate need for further intervention",
+                    "evaluation": "*Client will maintain spontaneous gas exchange"
+                },
+                {
+                    "documented_by": "Care Plan Documented By",
+                    "documented_on": "21-11-2025 20:00",
+                    "assessment": "*Impaired Spontaneous Ventilation(Mechanical ventilation.) RELATED TO SURGERY",
+                    "intervention": "*Assess respiratory status every 2 hours\n*Monitor oxygen saturation continuously\n*Administer supplemental oxygen as per protocol\n*Ensure proper positioning of endotracheal tube\n*Assess for signs of respiratory distress",
+                    "rationale": "*Early signs of hypoxia include disorientation, tachypnea, and restlessness\n*Assessment of respiratory status helps in timely intervention\n*Continuous monitoring of oxygen saturation ensures adequate oxygenation\n*Proper positioning of endotracheal tube prevents airway obstruction\n*Signs of respiratory distress may indicate need for further intervention",
+                    "evaluation": "*Client will maintain spontaneous gas exchange"
+                }
+            ]
+        }
+    ],
+    "ventilator_bundles": [],
+    "nursing_initial_assessments": [],
+    "nursing_notes": [],
+    "lab_reports": [],
+    "iv_infusion_charts": [],
+    "grbs_charts": [],
+    "preanesthetic_evaluations": [],
+    "cardio_pulmonary_rehab": [],
+    "family_counselling": [],
+    "blood_transfusion_records": [],
+    "regular_prescriptions": [
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA IKSHANA",
+                "ip_no": "IP2526030060",
+                "umr_no": "MRSE2526055129"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. PAN",
+                    "dose": "100mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr's Name & Sign"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ. MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr's Name & Sign"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "TAB. UDILIV",
+                    "dose": "300mg",
+                    "route": "P/O",
+                    "start_date": "29/12/25",
+                    "frequency": "TID",
+                    "doctor_name": "Dr's Name & Sign"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPULA KSHANAA",
+                "ip_no": "IP#IPSE252030060",
+                "umr_no": "MRSE2520055129"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. PAN",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr. P.M. RANGANAYAKULU"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ. MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr. P.M. RANGANAYAKULU"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "TAB. UDILIV",
+                    "dose": "300mg",
+                    "route": "P/O",
+                    "frequency": "TID",
+                    "additional_instructions": "6am 12pm 6pm",
+                    "doctor_name": "Dr. P.M. RANGANAYAKULU"
+                }
+            ]
+        },
+        {
+            "patient_details": {
+                "patient_name": "Baby Girl TAMPUA KSHANA",
+                "ip_no": "IPSE252603000",
+                "umr_no": "MRSE2526055129"
+            },
+            "medications": [
+                {
+                    "sno": "1",
+                    "drug_name": "INJ. PAN",
+                    "dose": "40mg",
+                    "route": "IV",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr's Name & Sign"
+                },
+                {
+                    "sno": "2",
+                    "drug_name": "INJ. MEROPENEM",
+                    "dose": "500mg",
+                    "route": "IV",
+                    "frequency": "TID",
+                    "additional_instructions": "in 100ml/NS, 6am to 6pm",
+                    "doctor_name": "Dr's Name & Sign"
+                },
+                {
+                    "sno": "3",
+                    "drug_name": "TAB. UDILIV",
+                    "dose": "300mg",
+                    "route": "P/O",
+                    "frequency": "TID",
+                    "doctor_name": "Dr's Name & Sign"
+                }
+            ]
+        }
+    ],
+    "drug_prescription_records": [],
+    "ecg_reports": [],
+    "surgical_safety_checklists": [],
+    "ward_transfer_records": []
+}
